@@ -3,6 +3,7 @@ import { AlertTriangle, Check, Minus, Package, Plus, ShieldCheck, X } from 'luci
 import {
   BaseProduct,
   BaseUser,
+  formatCurrency,
   Language,
   PricingContext,
   PricingTier,
@@ -292,7 +293,7 @@ export function ProductDetailModal({
                             </td>
                             <td className="py-3 px-4 font-mono tabular-nums">{rangeText}</td>
                             <td className="py-3 px-4 text-right font-mono font-bold tabular-nums text-neutral-950">
-                              ${tierInfo.unitPrice.toFixed(2)}
+                              {formatCurrency(tierInfo.unitPrice, language)}
                             </td>
                             <td className="py-3 px-4 text-right font-mono font-semibold tabular-nums">
                               {tierInfo.savingsPercent > 0 ? (
@@ -382,17 +383,17 @@ export function ProductDetailModal({
                       {t.productModal.liveTotal}
                     </p>
                     <p className="text-xs font-mono text-neutral-500 tabular-nums">
-                      {packs} × ${previewLine.unitPrice.toFixed(2)} / {t.catalog.perPack}
+                      {packs} × {formatCurrency(previewLine.unitPrice, language)} / {t.catalog.perPack}
                     </p>
                     {previewLine.lineSavings > 0 && (
                       <p className="text-xs font-mono font-semibold text-orange-600 tabular-nums">
-                        {t.productModal.savingsApplied}: -${previewLine.lineSavings.toFixed(2)}
+                        {t.productModal.savingsApplied}: -{formatCurrency(previewLine.lineSavings, language)}
                       </p>
                     )}
                   </div>
 
                   <p className="text-3xl font-extrabold font-mono tabular-nums text-neutral-950">
-                    ${previewLine.lineTotal.toFixed(2)}
+                    {formatCurrency(previewLine.lineTotal, language)}
                   </p>
                 </div>
 
@@ -417,7 +418,7 @@ export function ProductDetailModal({
                     <>
                       <Plus className="w-4 h-4" aria-hidden="true" />
                       <span>
-                        {t.catalog.addToCart} · ${previewLine.lineTotal.toFixed(2)}
+                        {t.catalog.addToCart} · {formatCurrency(previewLine.lineTotal, language)}
                       </span>
                     </>
                   )}

@@ -34,16 +34,18 @@ async function main() {
   });
 
   console.log('2/2 Packing distributable @titanz/core tarball into release/...');
+  const npmCmd = process.platform === 'win32' ? 'npm.cmd' : 'npm';
   const packedFilename = execFileSync(
-    'npm',
+    npmCmd,
     ['pack', '--pack-destination', releaseDir],
     {
       cwd: packageDir,
       encoding: 'utf8',
+      shell: process.platform === 'win32',
     }
   )
     .trim()
-    .split('\n')
+    .split(/\r?\n/)
     .pop();
 
   const finalArchive = path.join(releaseDir, packedFilename || 'titanz-core-1.0.0.tgz');

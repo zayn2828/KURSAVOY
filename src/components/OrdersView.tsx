@@ -1,6 +1,6 @@
 import { FormEvent, useEffect, useState } from 'react';
 import { Building2, Check, FileText, Printer, RotateCcw, User, X } from 'lucide-react';
-import { Language, OrderRecord, OrderStatus, validateTaxId } from '../core';
+import { formatCurrency, formatDate, Language, OrderRecord, OrderStatus, validateTaxId } from '../core';
 import { TranslationDictionary } from '../i18n/translations';
 import { BuyerType, CompanyProfile } from '../state/useStorefront';
 
@@ -252,7 +252,7 @@ export function OrdersView({
                       {order.id}
                     </td>
                     <td className="py-3.5 px-4 font-mono text-xs text-neutral-600 tabular-nums whitespace-nowrap">
-                      {new Date(order.createdAt).toLocaleDateString()}
+                      {formatDate(order.createdAt, language)}
                     </td>
                     <td className="py-3.5 px-4">
                       <p className="font-semibold text-neutral-950">
@@ -276,7 +276,7 @@ export function OrdersView({
                       {t.statuses[order.status]}
                     </td>
                     <td className="py-3.5 px-4 text-right font-mono font-bold tabular-nums text-neutral-950 whitespace-nowrap">
-                      ${order.total.toFixed(2)}
+                      {formatCurrency(order.total, language)}
                     </td>
                     <td className="py-3.5 px-4 text-right whitespace-nowrap">
                       <div className="inline-flex items-center gap-2">
@@ -392,10 +392,10 @@ export function OrdersView({
                       </td>
                       <td className="py-3 text-right font-mono tabular-nums">{item.packs}</td>
                       <td className="py-3 text-right font-mono tabular-nums">
-                        ${item.unitPrice.toFixed(2)}
+                        {formatCurrency(item.unitPrice, language)}
                       </td>
                       <td className="py-3 text-right font-mono font-semibold tabular-nums">
-                        ${item.lineTotal.toFixed(2)}
+                        {formatCurrency(item.lineTotal, language)}
                       </td>
                     </tr>
                   ))}
@@ -406,27 +406,27 @@ export function OrdersView({
                 <div className="flex justify-between text-neutral-600">
                   <span>{t.cart.subtotal}</span>
                   <span className="font-mono tabular-nums">
-                    ${selectedInvoice.subtotal.toFixed(2)}
+                    {formatCurrency(selectedInvoice.subtotal, language)}
                   </span>
                 </div>
                 {selectedInvoice.totalSavings > 0 && (
                   <div className="flex justify-between text-orange-600 font-semibold">
                     <span>{t.cart.bulkSavings}</span>
                     <span className="font-mono tabular-nums">
-                      -${selectedInvoice.totalSavings.toFixed(2)}
+                      -{formatCurrency(selectedInvoice.totalSavings, language)}
                     </span>
                   </div>
                 )}
                 <div className="flex justify-between text-neutral-600">
                   <span>{t.cart.vat}</span>
                   <span className="font-mono tabular-nums">
-                    ${selectedInvoice.vatAmount.toFixed(2)}
+                    {formatCurrency(selectedInvoice.vatAmount, language)}
                   </span>
                 </div>
                 <div className="flex justify-between text-base font-bold text-neutral-950 pt-2 border-t border-neutral-200">
                   <span>{t.cart.total}</span>
                   <span className="font-mono tabular-nums">
-                    ${selectedInvoice.total.toFixed(2)}
+                    {formatCurrency(selectedInvoice.total, language)}
                   </span>
                 </div>
               </div>

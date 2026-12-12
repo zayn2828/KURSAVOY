@@ -1,4 +1,5 @@
 import { ShoppingBag } from 'lucide-react';
+import titanzMarkUrl from '../../resources/icons/titanz-mark.svg';
 import { StorefrontSection } from '../state/useStorefront';
 import { TranslationDictionary } from '../i18n/translations';
 
@@ -34,9 +35,17 @@ export function StorefrontHeader({
         <button
           type="button"
           onClick={() => onNavigate('home')}
-          className="text-lg font-extrabold tracking-tight text-neutral-950 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 cursor-pointer"
+          className="inline-flex items-center gap-2.5 text-lg font-extrabold tracking-tight text-neutral-950 whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-orange-500 cursor-pointer"
         >
-          Titanz <span className="text-orange-500">Ambalaj</span>
+          <img
+            src={titanzMarkUrl}
+            alt=""
+            aria-hidden="true"
+            className="w-7 h-7 rounded-sm shrink-0"
+          />
+          <span>
+            Titanz <span className="text-orange-500">Ambalaj</span>
+          </span>
         </button>
 
         {/* Zone 2: Multi-Page Customer Navigation Links */}

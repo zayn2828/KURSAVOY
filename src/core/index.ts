@@ -9,6 +9,7 @@ export * from './models/Order';
 export * from './patterns/PricingStrategy';
 export * from './patterns/InventoryRepository';
 export * from './validation/validators';
+export * from './i18n/formatters';
 export * from './logging/Logger';
 export * from './serialization/StoreSerializer';
 export * from './data/seedData';

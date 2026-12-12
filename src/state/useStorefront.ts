@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
+import appConfig from '../../resources/config/app.config.json';
 import {
   BaseProduct,
   BaseUser,
@@ -94,7 +95,7 @@ function getInitialSection(): StorefrontSection {
 }
 
 export function useStorefront() {
-  const pricingRef = useRef(new PricingContext());
+  const pricingRef = useRef(new PricingContext(undefined, appConfig.vatRate));
   const demoUsersRef = useRef(createDemoUsers());
 
   const [language, setLanguageState] = useState<Language>(getInitialLanguage);
