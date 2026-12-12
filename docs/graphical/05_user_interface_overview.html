@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8" />
+<title>Лист 5 — Интерфейс пользователя: публичная витрина (:3000) и локальная панель управления (:3001)</title>
+<style>
+  @page { size: A4 landscape; margin: 0; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1400px; height: 990px; background: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; color: #111827; overflow: hidden; }
+  .sheet { width: 1400px; height: 990px; padding: 24px; display: flex; flex-direction: column; }
+  .frame { flex: 1; border: 2px solid #111827; display: flex; flex-direction: column; background: #fff; }
+  .header { padding: 12px 18px; border-bottom: 2px solid #111827; display: flex; justify-content: space-between; align-items: center; background: #f9fafb; }
+  .header-title { font-size: 18px; font-weight: 700; color: #0a0a0a; }
+  .header-sub { font-size: 12px; color: #4b5563; margin-top: 2px; }
+  .header-badge { font-family: Consolas, monospace; font-size: 12px; font-weight: 700; color: #ea580c; border: 1.5px solid #ea580c; padding: 4px 10px; border-radius: 4px; background: #fff7ed; }
+  .canvas { flex: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 8px; }
+  .footer { height: 44px; border-top: 2px solid #111827; display: grid; grid-template-columns: 2.2fr 1.6fr 1.2fr 0.8fr; font-size: 11px; }
+  .footer > div { padding: 5px 10px; border-right: 1.5px solid #111827; display: flex; flex-direction: column; justify-content: center; }
+  .footer > div:last-child { border-right: none; text-align: center; }
+  .f-lbl { font-size: 9px; text-transform: uppercase; color: #6b7280; letter-spacing: 0.4px; }
+  .f-val { font-weight: 700; color: #111827; margin-top: 1px; }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <div class="frame">
+    <div class="header">
+      <div>
+        <div class="header-title">Интерфейс пользователя: публичная витрина (:3000) и локальная панель управления (:3001)</div>
+        <div class="header-sub">Адаптивный интерфейс B2C/B2B, модальное окно 3 уровней цен, очередь оператора, склад, логи и сериализация</div>
+      </div>
+      <div class="header-badge">TITANZ AMBALAJ · @titanz/core</div>
+    </div>
+    <div class="canvas">
+      <svg viewBox="0 0 1320 830" width="1320" height="830" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Panel 1: Public Storefront (:3000) -->
+  <rect x="20" y="16" width="630" height="400" rx="8" fill="#ffffff" stroke="#111827" stroke-width="1.8"/>
+  <rect x="20" y="16" width="630" height="34" rx="6" fill="#0a0a0a"/>
+  <circle cx="40" cy="33" r="5" fill="#ef4444"/><circle cx="56" cy="33" r="5" fill="#f59e0b"/><circle cx="72" cy="33" r="5" fill="#22c55e"/>
+  <text x="335" y="38" text-anchor="middle" font-size="12" font-family="Consolas, monospace" fill="#ffffff">http://localhost:3000 — Витрина покупателя (B2C / B2B)</text>
+
+  <!-- Storefront Header mockup -->
+  <rect x="34" y="62" width="602" height="36" fill="#f9fafb" stroke="#e5e7eb"/>
+  <rect x="44" y="69" width="22" height="22" rx="4" fill="#0a0a0a"/>
+  <text x="55" y="85" text-anchor="middle" font-size="13" font-weight="800" fill="#fff">T</text>
+  <text x="74" y="85" font-size="13" font-weight="800" fill="#0a0a0a">Titanz <tspan fill="#f97316">Ambalaj</tspan></text>
+  <text x="230" y="84" font-size="11" font-weight="600" fill="#111827">Главная · Каталог · Корзина · Заказы</text>
+  <rect x="526" y="68" width="100" height="24" rx="4" fill="#0a0a0a"/>
+  <text x="576" y="84" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">Корзина · 10</text>
+
+  <!-- Toolbar mockup -->
+  <rect x="34" y="102" width="602" height="28" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="46" y="120" font-size="10.5" font-weight="700" fill="#9a3412">Режим: [Розница B2C] / [Корпоративный B2B −5%]</text>
+  <text x="515" y="120" font-size="10.5" font-family="Consolas, monospace" font-weight="700" fill="#111827">Язык: TR | EN | RU</text>
+
+  <!-- Catalog cards mockup -->
+  <text x="38" y="152" font-size="12" font-weight="700" fill="#111827">Каталог одноразовой упаковки (26 SKU · 6 категорий · поиск и 5 фильтров)</text>
+  <g transform="translate(36,164)">
+    <rect width="190" height="236" rx="6" fill="#fff" stroke="#d1d5db"/>
+    <rect x="10" y="10" width="170" height="86" rx="4" fill="#f3f4f6" stroke="#e5e7eb"/>
+    <text x="95" y="50" text-anchor="middle" font-size="10.5" font-weight="700" fill="#374151">TIT-FC-101</text>
+    <text x="95" y="68" text-anchor="middle" font-size="9.5" fill="#6b7280">Контейнер PP 1000 мл</text>
+    <text x="12" y="116" font-size="11" font-weight="700">Ланч-бокс 2-секц. PP</text>
+    <text x="12" y="132" font-size="9.5" fill="#6b7280">PP · 1000 мл · 50 шт/уп</text>
+    <text x="12" y="154" font-size="10" fill="#374151">Розница: <tspan font-weight="700">16,50 $</tspan></text>
+    <text x="12" y="170" font-size="10" fill="#ea580c">Опт 10+: <tspan font-weight="700">12,80 $</tspan></text>
+    <text x="12" y="186" font-size="10" fill="#166534">Опт 50+: <tspan font-weight="700">11,20 $</tspan></text>
+    <rect x="12" y="198" width="166" height="28" rx="4" fill="#f97316"/>
+    <text x="95" y="216" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">+ В корзину</text>
+  </g>
+  <g transform="translate(240,164)">
+    <rect width="190" height="236" rx="6" fill="#fff" stroke="#d1d5db"/>
+    <rect x="10" y="10" width="170" height="86" rx="4" fill="#f3f4f6" stroke="#e5e7eb"/>
+    <text x="95" y="50" text-anchor="middle" font-size="10.5" font-weight="700" fill="#374151">TIT-PC-201</text>
+    <text x="95" y="68" text-anchor="middle" font-size="9.5" fill="#6b7280">Стакан крафт 250 мл</text>
+    <text x="12" y="116" font-size="11" font-weight="700">Двухслойный стакан</text>
+    <text x="12" y="132" font-size="9.5" fill="#6b7280">FSC Крафт · 250 мл · 50 шт</text>
+    <text x="12" y="154" font-size="10" fill="#374151">Розница: <tspan font-weight="700">11,00 $</tspan></text>
+    <text x="12" y="170" font-size="10" fill="#ea580c">Опт 10+: <tspan font-weight="700">8,50 $</tspan></text>
+    <text x="12" y="186" font-size="10" fill="#166534">Опт 50+: <tspan font-weight="700">7,40 $</tspan></text>
+    <rect x="12" y="198" width="166" height="28" rx="4" fill="#0a0a0a"/>
+    <text x="95" y="216" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">Подробнее (Модал)</text>
+  </g>
+  <g transform="translate(444,164)">
+    <rect width="190" height="236" rx="6" fill="#fff" stroke="#f97316" stroke-width="1.5"/>
+    <rect x="10" y="10" width="170" height="86" rx="4" fill="#fff7ed" stroke="#fed7aa"/>
+    <text x="95" y="45" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9a3412">МОДАЛЬНОЕ ОКНО ТОВАРА</text>
+    <text x="95" y="64" text-anchor="middle" font-size="9.5" fill="#374151">Технические хар-ки + ГОСТ/EU</text>
+    <text x="95" y="80" text-anchor="middle" font-size="9.5" fill="#374151">Таблица 3 уровней скидок</text>
+    <text x="12" y="116" font-size="10" font-weight="700">Уровень 1 (1–9 уп): 16,50 $</text>
+    <text x="12" y="134" font-size="10" font-weight="700" fill="#ea580c">Уровень 2 (10–49): 12,16 $</text>
+    <text x="12" y="152" font-size="10" font-weight="700" fill="#166534">Уровень 3 (50+):   10,64 $</text>
+    <text x="12" y="176" font-size="9.5" fill="#4b5563">Живой расчёт: [1×] [10×] [50×]</text>
+    <rect x="12" y="198" width="166" height="28" rx="4" fill="#16a34a"/>
+    <text x="95" y="216" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Итого: 532,00 $ (Экон. −35%)</text>
+  </g>
+
+  <!-- Panel 2: Cart, Checkout & Orders Invoice -->
+  <rect x="20" y="434" width="630" height="380" rx="8" fill="#ffffff" stroke="#111827" stroke-width="1.8"/>
+  <rect x="20" y="434" width="630" height="32" rx="6" fill="#334155"/>
+  <text x="335" y="455" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">Оформление заказа, Regex-валидация и счёт-фактура (CartCheckoutView / OrdersView)</text>
+
+  <rect x="38" y="482" width="290" height="314" rx="6" fill="#f9fafb" stroke="#d1d5db"/>
+  <text x="52" y="505" font-size="12" font-weight="700">Корзина и стратегия расчёта</text>
+  <text x="52" y="526" font-size="10" font-family="Consolas, monospace" fill="#ea580c">WholesalePricingStrategy</text>
+  <line x1="52" y1="538" x2="314" y2="538" stroke="#d1d5db"/>
+  <text x="52" y="560" font-size="10.5">TIT-FC-101 · 10 уп × 12,16 $</text>
+  <text x="255" y="560" font-size="10.5" font-weight="700">121,60 $</text>
+  <text x="52" y="582" font-size="10.5">TIT-MG-301 · 15 уп × 14,25 $</text>
+  <text x="255" y="582" font-size="10.5" font-weight="700">213,75 $</text>
+  <line x1="52" y1="606" x2="314" y2="606" stroke="#d1d5db"/>
+  <text x="52" y="628" font-size="10.5" fill="#4b5563">Подытог (Subtotal):</text>
+  <text x="255" y="628" font-size="10.5" font-family="Consolas, monospace">335,35 $</text>
+  <text x="52" y="648" font-size="10.5" fill="#ea580c">Оптовая экономия:</text>
+  <text x="255" y="648" font-size="10.5" font-family="Consolas, monospace" fill="#ea580c">−98,40 $</text>
+  <text x="52" y="668" font-size="10.5" fill="#4b5563">НДС (20% из app.config):</text>
+  <text x="255" y="668" font-size="10.5" font-family="Consolas, monospace">67,07 $</text>
+  <line x1="52" y1="684" x2="314" y2="684" stroke="#111827"/>
+  <text x="52" y="708" font-size="13" font-weight="800">ИТОГО К ОПЛАТЕ:</text>
+  <text x="242" y="708" font-size="13" font-weight="800" font-family="Consolas, monospace">402,42 $</text>
+  <rect x="52" y="732" width="262" height="44" rx="5" fill="#eff6ff" stroke="#93c5fd"/>
+  <text x="64" y="751" font-size="10" font-weight="700" fill="#1e3a8a">История заказов и печать счёта:</text>
+  <text x="64" y="767" font-size="9.5" fill="#1e40af">Дата Intl (08.12.2026) · Повтор заказа в 1 клик</text>
+
+  <rect x="344" y="482" width="290" height="314" rx="6" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="358" y="505" font-size="12" font-weight="700">Форма доставки (Regex проверка)</text>
+  <rect x="358" y="520" width="262" height="30" rx="4" fill="#f9fafb" stroke="#cbd5e1"/>
+  <text x="368" y="539" font-size="10" fill="#374151">ФИО / Компания: Horizon Hospitality</text>
+  <rect x="358" y="560" width="262" height="30" rx="4" fill="#f0fdf4" stroke="#22c55e"/>
+  <text x="368" y="579" font-size="10" font-family="Consolas, monospace" fill="#166534">Email: buyer@company.com ✓</text>
+  <rect x="358" y="600" width="262" height="30" rx="4" fill="#f0fdf4" stroke="#22c55e"/>
+  <text x="368" y="619" font-size="10" font-family="Consolas, monospace" fill="#166534">Телефон: +375291234567 ✓</text>
+  <rect x="358" y="640" width="262" height="30" rx="4" fill="#f0fdf4" stroke="#22c55e"/>
+  <text x="368" y="659" font-size="10" font-family="Consolas, monospace" fill="#166534">Код компании/ИНН: HHG-482910 ✓</text>
+  <rect x="358" y="680" width="262" height="30" rx="4" fill="#f9fafb" stroke="#cbd5e1"/>
+  <text x="368" y="699" font-size="10" fill="#374151">Слот: 09:00–12:00 · Безналичный расчёт</text>
+  <rect x="358" y="732" width="262" height="44" rx="5" fill="#f97316"/>
+  <text x="489" y="759" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">Оформить заказ · 402,42 $</text>
+
+  <!-- Panel 3: Local Admin Panel (:3001) -->
+  <rect x="670" y="16" width="630" height="798" rx="8" fill="#ffffff" stroke="#111827" stroke-width="1.8"/>
+  <rect x="670" y="16" width="630" height="34" rx="6" fill="#111827"/>
+  <circle cx="690" cy="33" r="5" fill="#ef4444"/><circle cx="706" cy="33" r="5" fill="#f59e0b"/><circle cx="722" cy="33" r="5" fill="#22c55e"/>
+  <text x="985" y="38" text-anchor="middle" font-size="12" font-family="Consolas, monospace" fill="#fb923c">http://127.0.0.1:3001 — Локальная панель управления (AdminApp)</text>
+
+  <!-- Admin Header -->
+  <rect x="686" y="62" width="598" height="36" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="700" y="85" font-size="12" font-weight="800">Titanz Ambalaj / <tspan fill="#ea580c">Операционная панель</tspan></text>
+  <text x="970" y="84" font-size="11" font-weight="700" fill="#111827">Заказы · Склад · Аналитика и Система</text>
+
+  <!-- Section A: Operator Queue -->
+  <rect x="686" y="112" width="598" height="146" rx="6" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="702" y="134" font-size="12" font-weight="700" fill="#9a3412">1. Очередь заказов оператора (OperatorView)</text>
+  <rect x="702" y="146" width="566" height="96" rx="5" fill="#ffffff" stroke="#e5e7eb"/>
+  <text x="716" y="168" font-size="11" font-family="Consolas, monospace" font-weight="700">ORD-2026-1043 · B2B · Horizon Hospitality Group — 402,42 $</text>
+  <text x="716" y="186" font-size="10" fill="#4b5563">Статус: Ожидает подтверждения (PENDING) · Позиций: 2</text>
+  <rect x="716" y="200" width="210" height="28" rx="4" fill="#f97316"/>
+  <text x="821" y="218" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">✓ Подтвердить (списать склад)</text>
+  <rect x="940" y="200" width="130" height="28" rx="4" fill="#111827"/>
+  <text x="1005" y="218" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">Отгрузить</text>
+  <rect x="1084" y="200" width="100" height="28" rx="4" fill="#fff" stroke="#dc2626"/>
+  <text x="1134" y="218" text-anchor="middle" font-size="10.5" font-weight="700" fill="#dc2626">Отменить</text>
+
+  <!-- Section B: Warehouse CRUD & Low-Stock Observer -->
+  <rect x="686" y="274" width="598" height="176" rx="6" fill="#f8fafc" stroke="#cbd5e1"/>
+  <text x="702" y="296" font-size="12" font-weight="700" fill="#0f172a">2. Управление складом и каталогом (WarehouseView)</text>
+  <rect x="702" y="308" width="566" height="32" rx="4" fill="#fef3c7" stroke="#f59e0b"/>
+  <text x="714" y="328" font-size="10.5" font-weight="700" fill="#92400e">⚠ LowStockAlertObserver: Низкий остаток SKU · TIT-MG-304 (8/15) / TIT-TB-602 (11/20)</text>
+  <rect x="702" y="348" width="566" height="88" rx="4" fill="#fff" stroke="#e5e7eb"/>
+  <text x="714" y="368" font-size="10" font-family="Consolas, monospace" font-weight="700">SKU          Товар                     Цены (R/W1/W2)       Остаток  Действия</text>
+  <line x1="702" y1="376" x2="1268" y2="376" stroke="#e5e7eb"/>
+  <text x="714" y="396" font-size="10" font-family="Consolas, monospace">TIT-FC-101   Ланч-бокс PP 1000 мл      16,50 / 12,80 / 11,20   84    [+10] [-5] [Ред.]</text>
+  <text x="714" y="418" font-size="10" font-family="Consolas, monospace" fill="#b45309">TIT-MG-304   Нитрил. перчатки M        19,00 / 15,20 / 13,50    8 ⚠  [+10] [-5] [Удал.]</text>
+
+  <!-- Section C: Analytics, Logs, Binary Serialization & Regex Tester -->
+  <rect x="686" y="466" width="598" height="332" rx="6" fill="#ffffff" stroke="#111827" stroke-width="1.4"/>
+  <text x="702" y="488" font-size="12" font-weight="700">3. Аналитика и системные инструменты (AdminView — 5 вкладок)</text>
+
+  <!-- Tabs bar -->
+  <rect x="702" y="500" width="102" height="24" rx="4" fill="#111827"/>
+  <text x="753" y="516" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">Аналитика</text>
+  <rect x="810" y="500" width="96" height="24" rx="4" fill="#e5e7eb"/>
+  <text x="858" y="516" text-anchor="middle" font-size="10" font-weight="700">Журнал (.log)</text>
+  <rect x="912" y="500" width="128" height="24" rx="4" fill="#f97316"/>
+  <text x="976" y="516" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">JSON / Binary (.bin)</text>
+  <rect x="1046" y="500" width="108" height="24" rx="4" fill="#e5e7eb"/>
+  <text x="1100" y="516" text-anchor="middle" font-size="10" font-weight="700">ООП / Паттерны</text>
+  <rect x="1160" y="500" width="108" height="24" rx="4" fill="#e5e7eb"/>
+  <text x="1214" y="516" text-anchor="middle" font-size="10" font-weight="700">Regex Тестер</text>
+
+  <!-- KPI Cards -->
+  <rect x="702" y="538" width="134" height="58" rx="4" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="712" y="556" font-size="9.5" fill="#6b7280">Общая выручка</text>
+  <text x="712" y="582" font-size="15" font-weight="800" font-family="Consolas, monospace">4 892,50 $</text>
+  <rect x="846" y="538" width="134" height="58" rx="4" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="856" y="556" font-size="9.5" fill="#6b7280">Доля B2B / B2C</text>
+  <text x="856" y="582" font-size="15" font-weight="800" font-family="Consolas, monospace">74% / 26%</text>
+  <rect x="990" y="538" width="134" height="58" rx="4" fill="#f9fafb" stroke="#e5e7eb"/>
+  <text x="1000" y="556" font-size="9.5" fill="#6b7280">Активные SKU</text>
+  <text x="1000" y="582" font-size="15" font-weight="800" font-family="Consolas, monospace">26 SKU</text>
+  <rect x="1134" y="538" width="134" height="58" rx="4" fill="#fff7ed" stroke="#fed7aa"/>
+  <text x="1144" y="556" font-size="9.5" fill="#9a3412">Низкий остаток</text>
+  <text x="1144" y="582" font-size="15" font-weight="800" font-family="Consolas, monospace" fill="#ea580c">2 алерта</text>
+
+  <!-- Log & Binary Hex Console Preview -->
+  <rect x="702" y="610" width="566" height="86" rx="5" fill="#0a0a0a"/>
+  <text x="714" y="629" font-size="10" font-family="Consolas, monospace" fill="#9ca3af">[08.12.2026, 14:32] <tspan fill="#fb923c">[AUDIT]</tspan> [ORDER:ORDER_CONFIRMED] Admin confirmed ORD-2026-1043</text>
+  <text x="714" y="648" font-size="10" font-family="Consolas, monospace" fill="#9ca3af">[08.12.2026, 14:32] <tspan fill="#facc15">[WARN]</tspan>  [INVENTORY:LOW_STOCK_ALERT] TIT-MG-304: 8 packs left</text>
+  <text x="714" y="667" font-size="10" font-family="Consolas, monospace" fill="#9ca3af">[08.12.2026, 14:35] <tspan fill="#34d399">[INFO]</tspan>  [SERIALIZATION:EXPORT_BINARY] TTNZ frame (42 238 bytes)</text>
+  <text x="714" y="686" font-size="10" font-family="Consolas, monospace" fill="#f97316">HEX: 54 54 4E 5A 00 01 00 00 A4 F0 7C 9A 21 0B 7B 22 73 63 68 65 6D 61 ...</text>
+
+  <!-- Action buttons -->
+  <rect x="702" y="712" width="178" height="32" rx="4" fill="#111827"/>
+  <text x="791" y="732" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">↓ Экспорт JSON (.json)</text>
+  <rect x="896" y="712" width="182" height="32" rx="4" fill="#f97316"/>
+  <text x="987" y="732" text-anchor="middle" font-size="10.5" font-weight="700" fill="#fff">↓ Экспорт TTNZ (.bin)</text>
+  <rect x="1094" y="712" width="174" height="32" rx="4" fill="#fff" stroke="#111827"/>
+  <text x="1181" y="732" text-anchor="middle" font-size="10.5" font-weight="700" fill="#111827">↓ Скачать журнал (.log)</text>
+
+  <text x="702" y="776" font-size="10.5" fill="#4b5563">Безопасность: защита от несанкционированного доступа (loopback 127.0.0.1 + scrypt + Bearer)</text>
+</svg>
+    </div>
+    <div class="footer">
+      <div><span class="f-lbl">Тема курсового проекта</span><span class="f-val">Информационная система интернет-магазина одноразовых изделий</span></div>
+      <div><span class="f-lbl">Обучающийся / Группа</span><span class="f-val">Зюбейир Абай, гр. 10701224 (БНТУ, ФИТР)</span></div>
+      <div><span class="f-lbl">Руководитель</span><span class="f-val">Ошуковская О.Э. · 2026</span></div>
+      <div><span class="f-lbl">Лист</span><span class="f-val">5 из 5</span></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
