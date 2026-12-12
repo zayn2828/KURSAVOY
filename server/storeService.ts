@@ -1,5 +1,6 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import appConfig from '../resources/config/app.config.json';
 import {
   AuditLogObserver,
   CartItem,
@@ -31,9 +32,10 @@ import {
 
 const DATA_DIR = path.resolve(process.cwd(), 'data');
 const STORE_FILE = path.resolve(DATA_DIR, 'store.json');
+const LOG_FILE = path.resolve(DATA_DIR, 'system.log');
 
-if (!STORE_FILE.startsWith(DATA_DIR + path.sep)) {
-  throw new Error('Store snapshot path must remain inside data directory');
+if (!STORE_FILE.startsWith(DATA_DIR + path.sep) || !LOG_FILE.startsWith(DATA_DIR + path.sep)) {
+  throw new Error('Store and log paths must remain inside data directory');
 }
 
 /**
@@ -57,7 +59,7 @@ export class SharedStoreService {
     this.lowStockObserver.syncFromProducts(this.repo.getAll());
     this.repo.subscribe(this.lowStockObserver);
     this.repo.subscribe(new AuditLogObserver(this.logger));
-    this.pricing = new PricingContext();
+    this.pricing = new PricingContext(undefined, appConfig.vatRate);
     this.orders = initial.orders.map((record) => Order.fromRecord(record));
     this.persist();
   }
@@ -74,7 +76,7 @@ export class SharedStoreService {
     return {
       schemaVersion: 1,
       exportedAt: new Date().toISOString(),
-      storeName: 'Titanz Ambalaj',
+      storeName: appConfig.storeName,
       products: INITIAL_PRODUCTS,
       orders: INITIAL_ORDERS,
       logs: INITIAL_LOGS,
@@ -85,6 +87,7 @@ export class SharedStoreService {
     fs.mkdirSync(DATA_DIR, { recursive: true });
     const snapshot = this.buildSnapshot();
     fs.writeFileSync(STORE_FILE, StoreSerializer.serializeToJson(snapshot), 'utf-8');
+    fs.writeFileSync(LOG_FILE, this.logger.exportAsLogFile(), 'utf-8');
   }
 
   public getProducts(): ProductDTO[] {
@@ -323,7 +326,7 @@ export class SharedStoreService {
     return {
       schemaVersion: 1,
       exportedAt: new Date().toISOString(),
-      storeName: 'Titanz Ambalaj',
+      storeName: appConfig.storeName,
       products: this.repo.getAllDTOs(),
       orders: this.getOrders(),
       logs: this.logger.getEntries(),

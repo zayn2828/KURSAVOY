@@ -4,6 +4,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createServer as createViteServer, type ViteDevServer } from 'vite';
+import appConfig from './resources/config/app.config.json';
 import { OrderStatus, StoreSerializer } from './src/core/index';
 import { extractBearerToken, LocalAdminAuthService, requireLoopback } from './server/auth';
 import { SharedStoreService } from './server/storeService';
@@ -22,9 +23,11 @@ function parseValidPort(raw: string | undefined, fallback: number): number {
   return parsed;
 }
 
-// Zero-config defaults: Storefront always runs on 3000, Local Admin Panel always runs on 127.0.0.1:3001
-const STOREFRONT_PORT = isProd ? parseValidPort(process.env.PORT, 3000) : 3000;
-const ADMIN_PORT = 3001;
+// Default ports loaded from external /resources/config/app.config.json
+const STOREFRONT_PORT = isProd
+  ? parseValidPort(process.env.PORT, appConfig.ports.publicStorefront)
+  : appConfig.ports.publicStorefront;
+const ADMIN_PORT = appConfig.ports.localAdminPanel;
 const ADMIN_HOST =
   process.env.ALLOW_DOCKER_BRIDGE_ADMIN === 'true' ? '0.0.0.0' : '127.0.0.1';
 
