@@ -1,5 +1,6 @@
 import { FormEvent, useState } from 'react';
 import { Lock, LogOut, RefreshCw } from 'lucide-react';
+import titanzMarkUrl from '../resources/icons/titanz-mark.svg';
 import { Language } from './core';
 import { TRANSLATIONS } from './i18n/translations';
 import { useAdminStore } from './state/useAdminStore';
@@ -89,9 +90,12 @@ export default function AdminApp() {
       <div className="min-h-screen bg-neutral-50 text-neutral-950 flex flex-col">
         <header className="h-16 bg-white border-b border-neutral-200 px-4 sm:px-6 lg:px-8 flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <span className="w-8 h-8 bg-neutral-950 text-white font-mono font-extrabold text-sm flex items-center justify-center rounded-sm">
-              T
-            </span>
+            <img
+              src={titanzMarkUrl}
+              alt=""
+              aria-hidden="true"
+              className="w-8 h-8 rounded-sm shrink-0"
+            />
             <span className="font-bold tracking-tight text-neutral-950 text-base">
               {t.brand}
             </span>
@@ -219,9 +223,12 @@ export default function AdminApp() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
           {/* Left: Brand + Local Operations Label */}
           <div className="flex items-center gap-2.5 shrink-0">
-            <span className="w-8 h-8 bg-neutral-950 text-white font-mono font-extrabold text-sm flex items-center justify-center rounded-sm">
-              T
-            </span>
+            <img
+              src={titanzMarkUrl}
+              alt=""
+              aria-hidden="true"
+              className="w-8 h-8 rounded-sm shrink-0"
+            />
             <span className="font-bold tracking-tight text-neutral-950 text-base whitespace-nowrap">
               {t.brand}
             </span>
