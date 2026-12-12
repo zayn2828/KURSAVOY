@@ -1,0 +1,313 @@
+import enJson from '../../resources/i18n/en.json';
+import ruJson from '../../resources/i18n/ru.json';
+import trJson from '../../resources/i18n/tr.json';
+import { Language, OrderStatus, PaymentMethod, ProductCategory } from '../core';
+
+/**
+ * Strongly typed localization dictionary loaded from `/resources/i18n/{en,tr,ru}.json`.
+ */
+export interface TranslationDictionary {
+  brand: string;
+  storefrontNav: {
+    home: string;
+    catalog: string;
+    cart: string;
+    orders: string;
+    cartButton: string;
+  };
+  customerTypes: {
+    label: string;
+    individual: string;
+    corporate: string;
+    b2bActiveNotice: string;
+    switchToCorporate: string;
+    switchToRetail: string;
+  };
+  adminPortal: {
+    brandSubtitle: string;
+    navOperator: string;
+    navWarehouse: string;
+    navAnalytics: string;
+    signOut: string;
+    loginTitle: string;
+    loginSubtitle: string;
+    setupTitle: string;
+    setupSubtitle: string;
+    usernameLabel: string;
+    passwordLabel: string;
+    confirmPasswordLabel: string;
+    signInButton: string;
+    setupButton: string;
+    localhostBadge: string;
+    syncNotice: string;
+    refreshData: string;
+    deleteProduct: string;
+    confirmDelete: string;
+  };
+  languageLabel: string;
+  categories: Record<ProductCategory | 'all', string>;
+  statuses: Record<OrderStatus, string>;
+  payments: Record<PaymentMethod, string>;
+  hero: {
+    kicker: string;
+    title: string;
+    subtitle: string;
+    ctaPrimary: string;
+    ctaSecondary: string;
+    ctaSwitchBack: string;
+    statPacks: string;
+    statDiscount: string;
+    statDispatch: string;
+  };
+  home: {
+    categoriesHeading: string;
+    categoriesSubtitle: string;
+    exploreCategory: string;
+    skuCountLabel: string;
+    pricingHeading: string;
+    pricingSubtitle: string;
+    tierRetailTitle: string;
+    tierRetailDesc: string;
+    tierBulk1Title: string;
+    tierBulk1Desc: string;
+    tierBulk2Title: string;
+    tierBulk2Desc: string;
+    b2bBannerTitle: string;
+    b2bBannerBody: string;
+    openCart: string;
+  };
+  catalog: {
+    heading: string;
+    searchPlaceholder: string;
+    materialFilter: string;
+    allMaterials: string;
+    volumeFilter: string;
+    allVolumes: string;
+    colorFilter: string;
+    allColors: string;
+    packQtyFilter: string;
+    allPackQtys: string;
+    stockOnly: string;
+    resultsCount: string;
+    retailPrice: string;
+    wholesalePrice: string;
+    b2bRateLabel: string;
+    b2bTier2Hint: string;
+    wholesaleHint: string;
+    perPack: string;
+    pcsPerPack: string;
+    inStock: string;
+    lowStock: string;
+    outOfStock: string;
+    addToCart: string;
+    added: string;
+    noProducts: string;
+    resetFilters: string;
+    viewDetails: string;
+  };
+  productModal: {
+    specificationsTitle: string;
+    tierPricingTitle: string;
+    b2bContractBadge: string;
+    material: string;
+    dimensions: string;
+    color: string;
+    packQuantity: string;
+    cartonQuantity: string;
+    safetyRating: string;
+    compliance: string;
+    packsPerCarton: string;
+    tierHeader: string;
+    packsRangeHeader: string;
+    unitPriceHeader: string;
+    savingsHeader: string;
+    retailTierName: string;
+    tier1Name: string;
+    tier2Name: string;
+    activeTier: string;
+    quantityLabel: string;
+    liveTotal: string;
+    savingsApplied: string;
+    closeModal: string;
+    standardRate: string;
+  };
+  cart: {
+    title: string;
+    subtitle: string;
+    emptyTitle: string;
+    emptySubtitle: string;
+    browseCatalog: string;
+    pricingTier: string;
+    retailTier: string;
+    wholesaleTier: string;
+    wholesaleTier2: string;
+    packs: string;
+    remove: string;
+    subtotal: string;
+    vat: string;
+    bulkSavings: string;
+    total: string;
+    checkoutHeading: string;
+    buyerType: string;
+    fullName: string;
+    companyName: string;
+    companyNameOptional: string;
+    email: string;
+    phone: string;
+    taxId: string;
+    taxIdOptional: string;
+    deliveryAddress: string;
+    deliverySlot: string;
+    paymentMethod: string;
+    placeOrder: string;
+    placingOrder: string;
+    orderSuccessTitle: string;
+    orderSuccessBody: string;
+    viewOrders: string;
+    continueShopping: string;
+    b2bNote: string;
+    submitError: string;
+  };
+  account: {
+    sectionTitle: string;
+    modeLabel: string;
+    b2cDesc: string;
+    b2bDesc: string;
+    companyDetailsTitle: string;
+    companyDetailsHint: string;
+    saveProfile: string;
+    profileSaved: string;
+  };
+  orders: {
+    heading: string;
+    subtitle: string;
+    historyHeading: string;
+    orderId: string;
+    date: string;
+    customer: string;
+    type: string;
+    status: string;
+    total: string;
+    actions: string;
+    viewInvoice: string;
+    reorder: string;
+    empty: string;
+    invoiceTitle: string;
+    invoiceNo: string;
+    waybillNo: string;
+    taxNumber: string;
+    billTo: string;
+    delivery: string;
+    payment: string;
+    itemCol: string;
+    qtyCol: string;
+    unitCol: string;
+    lineTotalCol: string;
+    printInvoice: string;
+    close: string;
+  };
+  operator: {
+    heading: string;
+    subtitle: string;
+    pendingQueue: string;
+    activeOrders: string;
+    confirmOrder: string;
+    markShipped: string;
+    cancelOrder: string;
+    stockDeductedNotice: string;
+    errorPrefix: string;
+    noPending: string;
+  };
+  warehouse: {
+    heading: string;
+    subtitle: string;
+    addProduct: string;
+    editProduct: string;
+    lowStockBanner: string;
+    sku: string;
+    product: string;
+    specs: string;
+    stock: string;
+    threshold: string;
+    pricing: string;
+    actions: string;
+    restock10: string;
+    deduct5: string;
+    edit: string;
+    saveProduct: string;
+    cancel: string;
+    nameEn: string;
+    nameTr: string;
+    nameRu: string;
+    category: string;
+    material: string;
+    sizeVolume: string;
+    color: string;
+    packQty: string;
+    cartonQtyLabel: string;
+    safetyRatingLabel: string;
+    retailPriceLabel: string;
+    wholesalePriceLabel: string;
+    wholesaleTier2PriceLabel: string;
+    stockCountLabel: string;
+    lowThresholdLabel: string;
+  };
+  admin: {
+    heading: string;
+    subtitle: string;
+    totalRevenue: string;
+    confirmedOrders: string;
+    activeSkus: string;
+    lowStockSkus: string;
+    revenueByCategory: string;
+    channelSplit: string;
+    b2bShare: string;
+    b2cShare: string;
+    lowStockPriority: string;
+    allStockHealthy: string;
+  };
+  system: {
+    tabAnalytics: string;
+    tabArchitecture: string;
+    tabValidation: string;
+    tabLogs: string;
+    tabSerialization: string;
+    oopTitle: string;
+    patternsTitle: string;
+    activeStrategy: string;
+    observerCount: string;
+    validatorTitle: string;
+    testEmail: string;
+    testPhone: string;
+    testTaxId: string;
+    testSku: string;
+    validBadge: string;
+    invalidBadge: string;
+    logsTitle: string;
+    downloadLogs: string;
+    clearLogs: string;
+    serializationTitle: string;
+    exportJson: string;
+    importJson: string;
+    exportBinary: string;
+    importBinary: string;
+    binaryPreview: string;
+    importSuccess: string;
+    importError: string;
+    bytesLabel: string;
+  };
+  footer: {
+    tagline: string;
+    copyright: string;
+  };
+}
+
+/**
+ * Runtime localization map backed by external JSON resources in `/resources/i18n/`.
+ * Turkish (`TR`) resource strictly contains zero Russian / Cyrillic characters.
+ */
+export const TRANSLATIONS: Record<Language, TranslationDictionary> = {
+  [Language.EN]: enJson as TranslationDictionary,
+  [Language.TR]: trJson as TranslationDictionary,
+  [Language.RU]: ruJson as TranslationDictionary,
+};

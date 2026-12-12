@@ -1,0 +1,23 @@
+{
+  "storeName": "Titanz Ambalaj",
+  "version": "2.0.0",
+  "currency": "USD",
+  "currencySymbol": "$",
+  "vatRate": 0.2,
+  "defaultLanguage": "en",
+  "supportedLanguages": ["en", "tr", "ru"],
+  "pricingTiers": {
+    "retail": { "minPacks": 1, "maxPacks": 9 },
+    "wholesale": { "minPacks": 10, "maxPacks": 49 },
+    "wholesale_tier2": { "minPacks": 50, "maxPacks": null }
+  },
+  "ports": {
+    "publicStorefront": 3000,
+    "localAdminPanel": 3001
+  },
+  "resources": {
+    "i18nDir": "resources/i18n",
+    "iconsDir": "resources/icons",
+    "configPath": "resources/config/app.config.json"
+  }
+}

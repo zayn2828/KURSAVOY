@@ -1,0 +1,19 @@
+services:
+  titanz-ambalaj:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: titanz-ambalaj-system
+    ports:
+      - "3000:3000"
+      - "127.0.0.1:3001:3001"
+    volumes:
+      - ./data:/app/data
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - ADMIN_PORT=3001
+      - ADMIN_HOST=0.0.0.0
+      - ALLOW_DOCKER_BRIDGE_ADMIN=true
+      - ADMIN_PASSCODE=${ADMIN_PASSCODE:-}
+    restart: unless-stopped

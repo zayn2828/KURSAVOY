@@ -1,0 +1,24 @@
+{
+  "name": "@titanz/core",
+  "version": "1.0.0",
+  "description": "Reusable TypeScript domain library for Titanz Ambalaj (OOP User/Product/Order models, 3-tier Strategy pricing, Repository & Observer inventory, Regex validators, SystemLogger, and JSON/TTNZ Binary serializer).",
+  "type": "module",
+  "main": "./dist/index.js",
+  "exports": {
+    ".": "./dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "keywords": [
+    "titanz-ambalaj",
+    "ecommerce",
+    "b2b",
+    "b2c",
+    "oop",
+    "strategy-pattern",
+    "observer-pattern"
+  ],
+  "license": "Apache-2.0"
+}

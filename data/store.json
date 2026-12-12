@@ -1,0 +1,1055 @@
+{
+  "schemaVersion": 1,
+  "exportedAt": "2026-12-11T12:07:18.925Z",
+  "storeName": "Titanz Ambalaj",
+  "products": [
+    {
+      "id": "prod-1",
+      "sku": "TIT-FC-101",
+      "name": {
+        "en": "1-Compartment Microwave PP Meal Prep Box",
+        "tr": "Tek Bölmeli Mikrodalga PP Yemek Kabı",
+        "ru": "Односекционный контейнер PP для СВЧ"
+      },
+      "description": {
+        "en": "Leak-resistant black polypropylene meal prep base with crystal clear snap-lock lid for hot takeaway meals.",
+        "tr": "Sıcak paket servis yemekleri için sızdırmaz siyah polipropilen taban ve şeffaf kilitli kapak.",
+        "ru": "Герметичное черное полипропиленовое основание с прозрачной крышкой для горячих блюд."
+      },
+      "category": "food_containers",
+      "material": "PP",
+      "sizeVolume": "750 ml · 22 x 15 x 5 cm",
+      "color": "Black / Clear",
+      "packQuantity": 50,
+      "cartonQuantity": 10,
+      "safetyRating": "-20°C to +120°C · Microwave & BPA-Free",
+      "retailPrice": 16.5,
+      "wholesalePrice": 12.8,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 11.2,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 34,
+      "lowStockThreshold": 20,
+      "imageUrl": "/src/assets/images/prod_food_container_1796600656338.jpg"
+    },
+    {
+      "id": "prod-2",
+      "sku": "TIT-FC-102",
+      "name": {
+        "en": "2-Compartment PP Bento Meal Box",
+        "tr": "İki Bölmeli PP Bento Yemek Kabı",
+        "ru": "Двухсекционный контейнер PP Бенто"
+      },
+      "description": {
+        "en": "Heavy-gauge two-section takeaway box engineered for restaurant mains and side dishes without flavor mixing.",
+        "tr": "Ana yemek ve garnitürleri karıştırmadan servis etmek için kalın gövdeli iki bölmeli yemek kabı.",
+        "ru": "Прочный двухсекционный контейнер для доставки основных блюд и гарниров."
+      },
+      "category": "food_containers",
+      "material": "PP",
+      "sizeVolume": "1000 ml · 23 x 17 x 5 cm",
+      "color": "Matte Black",
+      "packQuantity": 50,
+      "cartonQuantity": 8,
+      "safetyRating": "-20°C to +120°C · Microwave Safe",
+      "retailPrice": 21,
+      "wholesalePrice": 16.5,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 14.4,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 16,
+      "lowStockThreshold": 20,
+      "imageUrl": "/src/assets/images/prod_food_container_1796600656338.jpg"
+    },
+    {
+      "id": "prod-13",
+      "sku": "TIT-FC-103",
+      "name": {
+        "en": "3-Compartment PP Catering Meal Box",
+        "tr": "Üç Bölmeli PP Catering Yemek Kabı",
+        "ru": "Трехсекционный ланч-бокс PP для кейтеринга"
+      },
+      "description": {
+        "en": "Stackable three-compartment hot meal container with anti-fog clear dome lid built for high-volume catering.",
+        "tr": "Yoğun catering servisi için buğu önleyici şeffaf kapaklı, istiflenebilir üç bölmeli sıcak yemek kabı.",
+        "ru": "Штабелируемый трехсекционный контейнер с прозрачной антизапотевающей крышкой."
+      },
+      "category": "food_containers",
+      "material": "PP",
+      "sizeVolume": "1200 ml · 25 x 19 x 5.5 cm",
+      "color": "Black / Clear",
+      "packQuantity": 50,
+      "cartonQuantity": 8,
+      "safetyRating": "-20°C to +120°C · Microwave & Dishwasher Safe",
+      "retailPrice": 24.5,
+      "wholesalePrice": 19.2,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 16.8,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 68,
+      "lowStockThreshold": 20,
+      "imageUrl": "/src/assets/images/prod_food_container_1796600656338.jpg"
+    },
+    {
+      "id": "prod-14",
+      "sku": "TIT-FC-104",
+      "name": {
+        "en": "Clear PET Deli Salad Bowl with Hinged Lid",
+        "tr": "Kapaklı Şeffaf PET Salata ve Meze Kasesi",
+        "ru": "Прозрачный салатник PET с крышкой"
+      },
+      "description": {
+        "en": "Crystal-clear cold food salad and deli bowl featuring an airtight perimeter seal for chilled displays.",
+        "tr": "Soğuk meze ve salata sunumları için hava sızdırmaz kenar kilitli kristal şeffaf PET kase.",
+        "ru": "Кристально прозрачный контейнер для салатов и холодных закусок с герметичной крышкой."
+      },
+      "category": "food_containers",
+      "material": "PET",
+      "sizeVolume": "750 ml · Ø165 x 65 mm",
+      "color": "Clear",
+      "packQuantity": 50,
+      "cartonQuantity": 10,
+      "safetyRating": "-10°C to +55°C · Cold Food Grade",
+      "retailPrice": 14.8,
+      "wholesalePrice": 11.4,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 9.8,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 92,
+      "lowStockThreshold": 20,
+      "imageUrl": "/src/assets/images/prod_salad_foil_soup_1796603602911.jpg"
+    },
+    {
+      "id": "prod-15",
+      "sku": "TIT-FC-105",
+      "name": {
+        "en": "Aluminum Foil Takeaway Tray with Board Lid",
+        "tr": "Karton Kapaklı Alüminyum Folyo Paket Kabı",
+        "ru": "Алюминиевый контейнер для еды с крышкой"
+      },
+      "description": {
+        "en": "Oven-ready rectangular aluminum takeaway container with heat-retaining laminated board lid.",
+        "tr": "Fırına dayanıklı, ısıyı koruyan lamine karton kapaklı dikdörtgen alüminyum paket kabı.",
+        "ru": "Прямоугольный алюминиевый лоток для запекания и доставки горячих блюд с крышкой."
+      },
+      "category": "food_containers",
+      "material": "Aluminum Foil",
+      "sizeVolume": "850 ml · 20 x 14 x 5 cm",
+      "color": "Silver",
+      "packQuantity": 100,
+      "cartonQuantity": 10,
+      "safetyRating": "-40°C to +250°C · Oven & Freezer Safe",
+      "retailPrice": 19.2,
+      "wholesalePrice": 15.1,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 13.2,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 110,
+      "lowStockThreshold": 25,
+      "imageUrl": "/src/assets/images/prod_salad_foil_soup_1796603602911.jpg"
+    },
+    {
+      "id": "prod-16",
+      "sku": "TIT-FC-106",
+      "name": {
+        "en": "Kraft Hot Soup Bowl with Vented Lid",
+        "tr": "Buhar Delikli Kapaklı Kraft Çorba Kasesi",
+        "ru": "Крафт-супница с вентилируемой крышкой"
+      },
+      "description": {
+        "en": "Double-poly coated natural kraft soup container with steam-release lid for piping hot broths and stews.",
+        "tr": "Sıcak çorba ve sulu yemekler için çift PE kaplamalı, buhar tahliye delikli kraft kase.",
+        "ru": "Плотная крафт-супница с двойной ламинацией и крышкой для горячих супов и рагу."
+      },
+      "category": "food_containers",
+      "material": "Kraft Paperboard",
+      "sizeVolume": "500 ml · 16 oz",
+      "color": "Natural Kraft",
+      "packQuantity": 50,
+      "cartonQuantity": 10,
+      "safetyRating": "Up to +100°C · Leak-Proof Food Grade",
+      "retailPrice": 15.6,
+      "wholesalePrice": 12.1,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 10.5,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 77,
+      "lowStockThreshold": 20,
+      "imageUrl": "/src/assets/images/prod_salad_foil_soup_1796603602911.jpg"
+    },
+    {
+      "id": "prod-3",
+      "sku": "TIT-PC-201",
+      "name": {
+        "en": "Double-Wall Ripple Kraft Coffee Cup 8 oz",
+        "tr": "Çift Katmanlı Oluklu Karton Kahve Bardağı 8 oz",
+        "ru": "Гофрированный двухслойный стакан 8 oz"
+      },
+      "description": {
+        "en": "Heat-insulated matte black and kraft ripple coffee cup engineered for hot specialty espresso beverages.",
+        "tr": "Sıcak espresso ve filtre kahveler için ısı yalıtımlı oluklu çift katmanlı karton bardak.",
+        "ru": "Теплоизолированный гофрированный стакан с двойной стенкой для горячего кофе."
+      },
+      "category": "paper_cups",
+      "material": "FSC Paperboard",
+      "sizeVolume": "250 ml · 8 oz",
+      "color": "Matte Black",
+      "packQuantity": 50,
+      "cartonQuantity": 20,
+      "safetyRating": "Up to +95°C · Insulated Double-Wall",
+      "retailPrice": 9.8,
+      "wholesalePrice": 7.4,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 6.4,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 140,
+      "lowStockThreshold": 25,
+      "imageUrl": "/src/assets/images/prod_paper_cups_1796600656544.jpg"
+    },
+    {
+      "id": "prod-4",
+      "sku": "TIT-PC-202",
+      "name": {
+        "en": "Double-Wall Kraft Coffee Cup 12 oz & Lid Set",
+        "tr": "Çift Katmanlı Kraft Kahve Bardağı 12 oz Set",
+        "ru": "Крафт-стакан 12 oz с двойной стенкой и крышкой"
+      },
+      "description": {
+        "en": "Unbleached double-wall kraft hot beverage cup paired with precision-fit black sipping lids.",
+        "tr": "Doğal kraft çift katmanlı sıcak içecek bardağı ve tam oturan siyah içme kapakları.",
+        "ru": "Небеленый крафт-стакан с двойной стенкой в комплекте с черными крышками для кофе."
+      },
+      "category": "paper_cups",
+      "material": "Kraft Paper",
+      "sizeVolume": "350 ml · 12 oz",
+      "color": "Natural Kraft",
+      "packQuantity": 50,
+      "cartonQuantity": 20,
+      "safetyRating": "Up to +95°C · FSC Certified",
+      "retailPrice": 13.2,
+      "wholesalePrice": 10.1,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 8.8,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 62,
+      "lowStockThreshold": 20,
+      "imageUrl": "/src/assets/images/prod_paper_cups_1796600656544.jpg"
+    },
+    {
+      "id": "prod-17",
+      "sku": "TIT-PC-203",
+      "name": {
+        "en": "Single-Wall Kraft Espresso Paper Cup 4 oz",
+        "tr": "Tek Katmanlı Kraft Espresso Karton Bardağı 4 oz",
+        "ru": "Однослойный крафт-стакан для эспрессо 4 oz"
+      },
+      "description": {
+        "en": "Compact single-wall kraft paper cup ideal for espresso shots, Turkish coffee, and tasting stations.",
+        "tr": "Espresso, Türk kahvesi ve tadım sunumları için kompakt tek katmanlı kraft karton bardak.",
+        "ru": "Компактный однослойный крафт-стакан для эспрессо, кофе и дегустаций."
+      },
+      "category": "paper_cups",
+      "material": "Kraft Paper",
+      "sizeVolume": "115 ml · 4 oz",
+      "color": "Natural Kraft",
+      "packQuantity": 50,
+      "cartonQuantity": 40,
+      "safetyRating": "Up to +90°C · Food-Contact Certified",
+      "retailPrice": 5.9,
+      "wholesalePrice": 4.5,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 3.9,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 165,
+      "lowStockThreshold": 30,
+      "imageUrl": "/src/assets/images/prod_paper_cups_1796600656544.jpg"
+    },
+    {
+      "id": "prod-18",
+      "sku": "TIT-PC-204",
+      "name": {
+        "en": "Clear PET Cold Drink Cup with Dome Lid 16 oz",
+        "tr": "Bombe Kapaklı Şeffaf PET Soğuk İçecek Bardağı 16 oz",
+        "ru": "Прозрачный стакан PET с купольной крышкой 16 oz"
+      },
+      "description": {
+        "en": "Crack-resistant high-clarity PET iced coffee and smoothie cup paired with straw-slot dome lids.",
+        "tr": "Buzlu kahve ve smoothie servisi için çatlamaya dayanıklı şeffaf PET bardak ve bombe kapak.",
+        "ru": "Прочный прозрачный стакан PET для холодного кофе и смузи с купольной крышкой."
+      },
+      "category": "paper_cups",
+      "material": "PET",
+      "sizeVolume": "475 ml · 16 oz",
+      "color": "Clear",
+      "packQuantity": 50,
+      "cartonQuantity": 20,
+      "safetyRating": "-10°C to +50°C · Recyclable Cold Grade",
+      "retailPrice": 12.6,
+      "wholesalePrice": 9.6,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 8.3,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 104,
+      "lowStockThreshold": 25,
+      "imageUrl": "/src/assets/images/prod_cold_cups_lids_1796603603856.jpg"
+    },
+    {
+      "id": "prod-19",
+      "sku": "TIT-PC-205",
+      "name": {
+        "en": "Universal Flat Sip Coffee Cup Lids",
+        "tr": "Üniversal Düz İçme Ağızlı Karton Bardak Kapağı",
+        "ru": "Универсальные плоские крышки для кофейных стаканов"
+      },
+      "description": {
+        "en": "Splash-resistant matte black snap-on sip lids compatible with 8 oz and 12 oz hot coffee cups.",
+        "tr": "8 oz ve 12 oz sıcak kahve bardaklarıyla uyumlu sıçrama önleyici mat siyah geçmeli kapaklar.",
+        "ru": "Плотные черные крышки с питейником для горячих стаканов объемом 8 и 12 oz."
+      },
+      "category": "paper_cups",
+      "material": "PS",
+      "sizeVolume": "Ø90 mm",
+      "color": "Matte Black",
+      "packQuantity": 100,
+      "cartonQuantity": 10,
+      "safetyRating": "Up to +95°C · BPA-Free Food Grade",
+      "retailPrice": 6.4,
+      "wholesalePrice": 4.8,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 4.1,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 150,
+      "lowStockThreshold": 30,
+      "imageUrl": "/src/assets/images/prod_cold_cups_lids_1796603603856.jpg"
+    },
+    {
+      "id": "prod-20",
+      "sku": "TIT-PC-206",
+      "name": {
+        "en": "Natural Birch Wooden Beverage Stirrers",
+        "tr": "Doğal Huş Ağacı Ahşap Kahve Karıştırıcı",
+        "ru": "Деревянные палочки-размешиватели из березы"
+      },
+      "description": {
+        "en": "Splinter-free rounded-end birchwood coffee and tea stirrers packed in hygienic dispenser boxes.",
+        "tr": "Kıymıksız yuvarlatılmış uçlu, hijyenik kutulu doğal huş ağacı kahve ve çay karıştırıcıları.",
+        "ru": "Гладкие деревянные размешиватели с закругленными краями из натуральной березы."
+      },
+      "category": "paper_cups",
+      "material": "Birchwood",
+      "sizeVolume": "140 mm",
+      "color": "Natural Wood",
+      "packQuantity": 500,
+      "cartonQuantity": 20,
+      "safetyRating": "100% Compostable · Food Safe",
+      "retailPrice": 7.2,
+      "wholesalePrice": 5.5,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 4.7,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 132,
+      "lowStockThreshold": 25,
+      "imageUrl": "/src/assets/images/prod_cold_cups_lids_1796603603856.jpg"
+    },
+    {
+      "id": "prod-5",
+      "sku": "TIT-MG-301",
+      "name": {
+        "en": "Powder-Free Black Nitrile Examination Gloves",
+        "tr": "Pudrasız Siyah Nitril Muayene Eldiveni",
+        "ru": "Неопудренные черные нитриловые перчатки"
+      },
+      "description": {
+        "en": "Textured fingertip nitrile gloves certified for food handling, clinical examination, and sanitation.",
+        "tr": "Gıda hazırlama, klinik muayene ve hijyen işlemleri için sertifikalı dokulu parmak ucu nitril eldiven.",
+        "ru": "Текстурированные нитриловые перчатки для медицины, пищевого производства и гигиены."
+      },
+      "category": "medical_gloves",
+      "material": "Nitrile",
+      "sizeVolume": "Size L · 4.5g",
+      "color": "Black",
+      "packQuantity": 100,
+      "cartonQuantity": 10,
+      "safetyRating": "EN 455 / AQL 1.5 · Powder & Latex Free",
+      "retailPrice": 11.5,
+      "wholesalePrice": 8.6,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 7.5,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 14,
+      "lowStockThreshold": 20,
+      "imageUrl": "/src/assets/images/prod_nitrile_gloves_1796600657393.jpg"
+    },
+    {
+      "id": "prod-6",
+      "sku": "TIT-MG-302",
+      "name": {
+        "en": "Powder-Free Blue Nitrile Examination Gloves",
+        "tr": "Pudrasız Mavi Nitril Muayene Eldiveni",
+        "ru": "Неопудренные синие нитриловые перчатки"
+      },
+      "description": {
+        "en": "Latex-free EN 455 clinical blue nitrile gloves offering high puncture resistance and tactile control.",
+        "tr": "Yüksek delinme direnci ve hassas tutuş sunan lateks içermeyen EN 455 mavi nitril eldiven.",
+        "ru": "Безлатексные медицинские перчатки стандарта EN 455 с высокой прочностью на прокол."
+      },
+      "category": "medical_gloves",
+      "material": "Nitrile",
+      "sizeVolume": "Size M · 4.0g",
+      "color": "Cobalt Blue",
+      "packQuantity": 100,
+      "cartonQuantity": 10,
+      "safetyRating": "EN 455 / ISO 13485 · Clinical Grade",
+      "retailPrice": 10.9,
+      "wholesalePrice": 8.2,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 7.1,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 95,
+      "lowStockThreshold": 25,
+      "imageUrl": "/src/assets/images/prod_nitrile_gloves_1796600657393.jpg"
+    },
+    {
+      "id": "prod-21",
+      "sku": "TIT-MG-303",
+      "name": {
+        "en": "3-Ply Surgical Face Masks Type IIR",
+        "tr": "3 Katlı Meltblown Cerrahi Yüz Maskesi",
+        "ru": "Трехслойные хирургические маски Type IIR"
+      },
+      "description": {
+        "en": "Breathable 3-layer meltblown medical face masks with soft elastic earloops and moldable nose bridge.",
+        "tr": "Yumuşak kulak lastikli, şekillendirilebilir burun telli, yüksek filtrasyonlu 3 katlı cerrahi maske.",
+        "ru": "Трехслойные медицинские маски с фильтром мельтблаун и гибким носовым фиксатором."
+      },
+      "category": "medical_gloves",
+      "material": "Spunbond + Meltblown",
+      "sizeVolume": "17.5 x 9.5 cm",
+      "color": "Medical Blue",
+      "packQuantity": 50,
+      "cartonQuantity": 40,
+      "safetyRating": "EN 14683 Type IIR · BFE >= 98%",
+      "retailPrice": 6.8,
+      "wholesalePrice": 5.1,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 4.3,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 180,
+      "lowStockThreshold": 30,
+      "imageUrl": "/src/assets/images/prod_medical_ppe_1796603605359.jpg"
+    },
+    {
+      "id": "prod-22",
+      "sku": "TIT-MG-304",
+      "name": {
+        "en": "Disposable Non-Woven Bouffant Hairnets",
+        "tr": "Tek Kullanımlık Tela Akordeon Bone",
+        "ru": "Одноразовые нетканые шапочки-береты"
+      },
+      "description": {
+        "en": "Lightweight breathable polypropylene pleated hairnets designed for commercial kitchens and clinics.",
+        "tr": "Endüstriyel mutfak, gıda tesisi ve klinikler için hafif ve nefes alan akordeon tela bone.",
+        "ru": "Легкие дышащие шапочки из спанбонда для пищевых производств, кухонь и клиник."
+      },
+      "category": "medical_gloves",
+      "material": "Non-Woven PP",
+      "sizeVolume": "53 cm · 21 in",
+      "color": "White",
+      "packQuantity": 100,
+      "cartonQuantity": 20,
+      "safetyRating": "HACCP & ISO 13485 Compliant",
+      "retailPrice": 5.4,
+      "wholesalePrice": 4.1,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 3.5,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 125,
+      "lowStockThreshold": 25,
+      "imageUrl": "/src/assets/images/prod_medical_ppe_1796603605359.jpg"
+    },
+    {
+      "id": "prod-23",
+      "sku": "TIT-MG-305",
+      "name": {
+        "en": "Waterproof CPE Disposable Shoe Covers",
+        "tr": "Su Geçirmez Kaydırmaz CPE Galoş",
+        "ru": "Водонепроницаемые одноразовые бахилы CPE"
+      },
+      "description": {
+        "en": "Embossed anti-slip waterproof polyethylene overshoes with double-elastic ankles for cleanroom entry.",
+        "tr": "Temiz oda ve klinik girişleri için kaydırmaz dokulu, çift lastikli su geçirmez CPE galoş.",
+        "ru": "Противоскользящие водонепроницаемые бахилы из полиэтилена для чистых помещений."
+      },
+      "category": "medical_gloves",
+      "material": "CPE",
+      "sizeVolume": "15 x 41 cm",
+      "color": "Blue",
+      "packQuantity": 100,
+      "cartonQuantity": 20,
+      "safetyRating": "Waterproof · Anti-Slip Textured",
+      "retailPrice": 5.8,
+      "wholesalePrice": 4.4,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 3.8,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 144,
+      "lowStockThreshold": 25,
+      "imageUrl": "/src/assets/images/prod_medical_ppe_1796603605359.jpg"
+    },
+    {
+      "id": "prod-7",
+      "sku": "TIT-HY-401",
+      "name": {
+        "en": "Embossed Z-Fold Paper Hand Towels",
+        "tr": "Gofrajlı Z-Katlama Kağıt Havlu",
+        "ru": "Бумажные полотенца Z-сложения с тиснением"
+      },
+      "description": {
+        "en": "Two-ply virgin cellulose interfold hand towels compatible with universal commercial wall dispensers.",
+        "tr": "Tüm ticari dispenserlerle uyumlu çift katlı saf selüloz Z-katlama kağıt havlu.",
+        "ru": "Двухслойные полотенца из первичной целлюлозы для коммерческих диспенсеров."
+      },
+      "category": "hygiene_cleaning",
+      "material": "Virgin Cellulose",
+      "sizeVolume": "21 x 23 cm",
+      "color": "White",
+      "packQuantity": 200,
+      "cartonQuantity": 12,
+      "safetyRating": "Dermatologically Tested · 2-Ply",
+      "retailPrice": 7.5,
+      "wholesalePrice": 5.6,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 4.8,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 118,
+      "lowStockThreshold": 30,
+      "imageUrl": "/src/assets/images/prod_hygiene_cleaning_1796600658148.jpg"
+    },
+    {
+      "id": "prod-8",
+      "sku": "TIT-HY-402",
+      "name": {
+        "en": "Commercial Jumbo Toilet Paper Rolls",
+        "tr": "Endüstriyel Jumbo Tuvalet Kağıdı Rulosu",
+        "ru": "Промышленная туалетная бумага Джамбо"
+      },
+      "description": {
+        "en": "High-capacity 2-ply embossed jumbo bath tissue rolls engineered for high-traffic washrooms and hotels.",
+        "tr": "Yoğun kullanımlı işletme ve otel lavaboları için yüksek kapasiteli çift katlı jumbo tuvalet kağıdı.",
+        "ru": "Двухслойная туалетная бумага большой намотки для общественных и коммерческих санузлов."
+      },
+      "category": "hygiene_cleaning",
+      "material": "Virgin Cellulose",
+      "sizeVolume": "250 m · 2-Ply",
+      "color": "White",
+      "packQuantity": 12,
+      "cartonQuantity": 6,
+      "safetyRating": "Rapid-Dissolve · Septic Safe",
+      "retailPrice": 24,
+      "wholesalePrice": 18.9,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 16.5,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 44,
+      "lowStockThreshold": 15,
+      "imageUrl": "/src/assets/images/prod_hygiene_rolls_1796603605040.jpg"
+    },
+    {
+      "id": "prod-24",
+      "sku": "TIT-HY-403",
+      "name": {
+        "en": "Commercial Sanitizing Wet Wipes Canister",
+        "tr": "Ticari Hijyenik Islak Temizlik Mendili",
+        "ru": "Коммерческие влажные антибактериальные салфетки"
+      },
+      "description": {
+        "en": "Resealable flip-top canister of alcohol-free antibacterial wipes for food prep counters and hands.",
+        "tr": "Mutfak tezgahları ve el hijyeni için kapaklı kutuda alkolsüz antibakteriyel ıslak mendil.",
+        "ru": "Банка с плотной крышкой и антибактериальными салфетками для поверхностей и рук."
+      },
+      "category": "hygiene_cleaning",
+      "material": "Spunlace Non-Woven",
+      "sizeVolume": "18 x 20 cm",
+      "color": "White",
+      "packQuantity": 100,
+      "cartonQuantity": 12,
+      "safetyRating": "pH Balanced · Dermatologically Safe",
+      "retailPrice": 8.4,
+      "wholesalePrice": 6.4,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 5.5,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 86,
+      "lowStockThreshold": 20,
+      "imageUrl": "/src/assets/images/prod_hygiene_rolls_1796603605040.jpg"
+    },
+    {
+      "id": "prod-25",
+      "sku": "TIT-HY-404",
+      "name": {
+        "en": "Disposable Waterproof PE Hygiene Aprons",
+        "tr": "Tek Kullanımlık Su Geçirmez PE Hijyen Önlüğü",
+        "ru": "Одноразовые водонепроницаемые фартуки PE"
+      },
+      "description": {
+        "en": "Fluid-barrier polyethylene aprons with halter neck and waist ties for catering, cleaning, and labs.",
+        "tr": "Gıda hazırlama, temizlik ve laboratuvarlar için bağcıklı sıvı geçirmez polietilen önlük.",
+        "ru": "Влагонепроницаемые полиэтиленовые фартуки для кухонь, уборки и лабораторий."
+      },
+      "category": "hygiene_cleaning",
+      "material": "LDPE",
+      "sizeVolume": "70 x 120 cm",
+      "color": "White",
+      "packQuantity": 100,
+      "cartonQuantity": 10,
+      "safetyRating": "Waterproof · Food Contact Approved",
+      "retailPrice": 9.2,
+      "wholesalePrice": 7,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 6,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 74,
+      "lowStockThreshold": 20,
+      "imageUrl": "/src/assets/images/prod_hygiene_rolls_1796603605040.jpg"
+    },
+    {
+      "id": "prod-9",
+      "sku": "TIT-PK-501",
+      "name": {
+        "en": "Twisted-Handle Kraft Takeaway Paper Bags",
+        "tr": "Burgu Saplı Kraft Paket Servis Çantası",
+        "ru": "Крафт-пакеты с кручеными ручками для доставки"
+      },
+      "description": {
+        "en": "Reinforced wide-gusset kraft takeaway carrier bag engineered to hold stacked meal boxes securely.",
+        "tr": "Üst üste dizili yemek kaplarını güvenle taşımak için güçlendirilmiş geniş körüklü kraft çanta.",
+        "ru": "Усиленный крафт-пакет с широким дном для ресторанных контейнеров и розничных заказов."
+      },
+      "category": "packaging",
+      "material": "Kraft Paper 110gsm",
+      "sizeVolume": "32 x 20 x 35 cm",
+      "color": "Natural Kraft",
+      "packQuantity": 100,
+      "cartonQuantity": 5,
+      "safetyRating": "Up to 6 kg Load · 100% Recyclable",
+      "retailPrice": 18.4,
+      "wholesalePrice": 14.2,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 12.4,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 73,
+      "lowStockThreshold": 20,
+      "imageUrl": "/src/assets/images/prod_packaging_bags_1796600658560.jpg"
+    },
+    {
+      "id": "prod-10",
+      "sku": "TIT-PK-502",
+      "name": {
+        "en": "Commercial Catering Stretch Film Roll",
+        "tr": "Endüstriyel Mutfak Streç Film Rulosu",
+        "ru": "Пищевая стрейч-пленка в коммерческом рулоне"
+      },
+      "description": {
+        "en": "High-cling food-grade PVC stretch wrap roll with tear resistance for cold prep pans and catering trays.",
+        "tr": "Gastronomi tepsileri ve soğuk hazırlık kapları için yüksek tutuşlu yırtılmaz gıda streç filmi.",
+        "ru": "Высокоэластичная пищевая стрейч-пленка для гастроемкостей и упаковки продуктов."
+      },
+      "category": "packaging",
+      "material": "Food-Grade PE Film",
+      "sizeVolume": "45 cm x 300 m",
+      "color": "Clear",
+      "packQuantity": 4,
+      "cartonQuantity": 6,
+      "safetyRating": "-30°C to +70°C · BPA & Phthalate Free",
+      "retailPrice": 22.5,
+      "wholesalePrice": 17.6,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 15.2,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 51,
+      "lowStockThreshold": 15,
+      "imageUrl": "/src/assets/images/prod_stretch_vacuum_1796603606036.jpg"
+    },
+    {
+      "id": "prod-12",
+      "sku": "TIT-PK-503",
+      "name": {
+        "en": "Biodegradable Wooden Fork, Knife & Spoon Set",
+        "tr": "Biyobozunur Ahşap Çatal, Bıçak ve Kaşık Seti",
+        "ru": "Биоразлагаемый набор деревянных приборов"
+      },
+      "description": {
+        "en": "Smoothly polished FSC birchwood cutlery set (fork, knife, spoon) wrapped in a hygienic kraft sleeve.",
+        "tr": "Hijyenik kraft kılıf içinde pürüzsüz FSC huş ağacı çatal, bıçak ve kaşık takımı.",
+        "ru": "Экологичный набор из березы в индивидуальной гигиенической крафт-упаковке."
+      },
+      "category": "packaging",
+      "material": "FSC Birchwood",
+      "sizeVolume": "160 mm",
+      "color": "Natural Wood",
+      "packQuantity": 100,
+      "cartonQuantity": 10,
+      "safetyRating": "EN 13432 Compostable · Wax-Free",
+      "retailPrice": 16,
+      "wholesalePrice": 12.2,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 10.6,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 108,
+      "lowStockThreshold": 25,
+      "imageUrl": "/src/assets/images/prod_wooden_cutlery_1796603605913.jpg"
+    },
+    {
+      "id": "prod-26",
+      "sku": "TIT-PK-504",
+      "name": {
+        "en": "Embossed Commercial Vacuum Sealer Bags",
+        "tr": "Tırtıklı Endüstriyel Vakum Poşeti",
+        "ru": "Рифленые пакеты для вакуумной упаковки"
+      },
+      "description": {
+        "en": "Heavy-duty 90-micron PA/PE vacuum pouches designed for sous-vide cooking, meat storage, and freezing.",
+        "tr": "Sous-vide pişirme, et saklama ve derin dondurucu için 90 mikron kalınlığında PA/PE vakum poşeti.",
+        "ru": "Прочные вакуумные пакеты 90 мкм для су-вид, заморозки и длительного хранения."
+      },
+      "category": "packaging",
+      "material": "PA/PE · 90 Mic",
+      "sizeVolume": "20 x 30 cm",
+      "color": "Clear",
+      "packQuantity": 100,
+      "cartonQuantity": 10,
+      "safetyRating": "-40°C to +95°C · Sous-Vide & Boil Safe",
+      "retailPrice": 17.8,
+      "wholesalePrice": 13.8,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 11.9,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 64,
+      "lowStockThreshold": 15,
+      "imageUrl": "/src/assets/images/prod_stretch_vacuum_1796603606036.jpg"
+    },
+    {
+      "id": "prod-11",
+      "sku": "TIT-TB-601",
+      "name": {
+        "en": "Heavy-Duty Industrial Trash Bag Roll",
+        "tr": "Ağır Hizmet Endüstriyel Çöp Torbası Rulosu",
+        "ru": "Сверхпрочные промышленные мешки для мусора"
+      },
+      "description": {
+        "en": "Star-sealed extra-thick 65-micron LDPE refuse liners engineered to resist punctures in commercial kitchens.",
+        "tr": "Ticari mutfaklar için yırtılmaya ve delinmeye dayanıklı yıldız dikişli 65 mikron LDPE çöp torbası.",
+        "ru": "Сверхпрочные мешки из ПВД 65 мкм со звездообразным швом для кухонь и складов."
+      },
+      "category": "trash_bags",
+      "material": "Recycled LDPE · 65 Mic",
+      "sizeVolume": "120 L · 80 x 110 cm",
+      "color": "Matte Black",
+      "packQuantity": 20,
+      "cartonQuantity": 10,
+      "safetyRating": "65 Micron · Star-Seal Leak Proof",
+      "retailPrice": 14,
+      "wholesalePrice": 10.6,
+      "wholesaleMinPacks": 10,
+      "wholesaleTier2Price": 9.1,
+      "wholesaleTier2MinPacks": 50,
+      "stockCount": 12,
+      "lowStockThreshold": 15,
+      "imageUrl": "/src/assets/images/prod_packaging_bags_1796600658560.jpg"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-2026-1046",
+      "invoiceNumber": "INV-TTZ-2026-1046",
+      "createdAt": "2026-12-11T12:06:48.452Z",
+      "confirmedAt": "2026-12-11T12:07:18.923Z",
+      "customerType": "B2C",
+      "customer": {
+        "fullName": "Selin Kaya",
+        "email": "selin.kaya@example.com",
+        "phone": "+905324451120",
+        "deliveryAddress": "Barbaros Bulvari No: 48, Besiktas, Istanbul",
+        "deliveryTimeSlot": "09:00 - 12:00"
+      },
+      "paymentMethod": "credit_card",
+      "status": "confirmed",
+      "items": [
+        {
+          "productId": "prod-1",
+          "sku": "TIT-FC-101",
+          "name": {
+            "en": "1-Compartment Microwave PP Meal Prep Box",
+            "tr": "Tek Bölmeli Mikrodalga PP Yemek Kabı",
+            "ru": "Односекционный контейнер PP для СВЧ"
+          },
+          "packs": 50,
+          "packQuantity": 50,
+          "unitPrice": 11.2,
+          "retailUnitPrice": 16.5,
+          "wholesaleUnitPrice": 12.8,
+          "appliedTier": "wholesale_tier2",
+          "lineTotal": 560,
+          "lineSavings": 265
+        }
+      ],
+      "subtotal": 560,
+      "vatAmount": 112,
+      "total": 672,
+      "totalSavings": 265
+    },
+    {
+      "id": "ORD-2026-1045",
+      "invoiceNumber": "INV-TTZ-2026-1045",
+      "createdAt": "2026-12-11T11:02:56.237Z",
+      "customerType": "B2B",
+      "customer": {
+        "fullName": "Emre Demir",
+        "companyName": "Horizon Hospitality Group",
+        "email": "purchasing@anadolucatering.com",
+        "phone": "+902125550190",
+        "taxId": "HHG-482910",
+        "deliveryAddress": "450 Harbor Commerce Park, Building C, Suite 12",
+        "deliveryTimeSlot": "09:00 - 12:00"
+      },
+      "paymentMethod": "bank_transfer",
+      "status": "pending",
+      "items": [
+        {
+          "productId": "prod-1",
+          "sku": "TIT-FC-101",
+          "name": {
+            "en": "1-Compartment Microwave PP Meal Prep Box",
+            "tr": "Tek Bölmeli Mikrodalga PP Yemek Kabı",
+            "ru": "Односекционный контейнер PP для СВЧ"
+          },
+          "packs": 10,
+          "packQuantity": 50,
+          "unitPrice": 12.16,
+          "retailUnitPrice": 16.5,
+          "wholesaleUnitPrice": 12.8,
+          "appliedTier": "wholesale",
+          "lineTotal": 121.6,
+          "lineSavings": 43.4
+        }
+      ],
+      "subtotal": 121.6,
+      "vatAmount": 24.32,
+      "total": 145.92,
+      "totalSavings": 43.4
+    },
+    {
+      "id": "ORD-2026-1041",
+      "invoiceNumber": "INV-TTZ-2026-1041",
+      "createdAt": "2026-12-04T09:15:00.000Z",
+      "confirmedAt": "2026-12-04T09:42:00.000Z",
+      "customerType": "B2B",
+      "customer": {
+        "fullName": "Emre Demir",
+        "companyName": "Anadolu Catering A.S.",
+        "email": "purchasing@anadolucatering.com",
+        "phone": "+902125550190",
+        "taxId": "4829103746",
+        "deliveryAddress": "Ikitelli OSB, Metal-Is Sanayi Sitesi Blok 4, Istanbul",
+        "deliveryTimeSlot": "09:00 - 12:00"
+      },
+      "paymentMethod": "bank_transfer",
+      "status": "confirmed",
+      "items": [
+        {
+          "productId": "prod-1",
+          "sku": "TIT-FC-101",
+          "name": {
+            "en": "1-Compartment Microwave PP Meal Prep Box",
+            "tr": "Tek Bölmeli Mikrodalga PP Yemek Kabı",
+            "ru": "Односекционный контейнер PP для СВЧ"
+          },
+          "packs": 20,
+          "packQuantity": 50,
+          "unitPrice": 12.16,
+          "retailUnitPrice": 16.5,
+          "wholesaleUnitPrice": 12.8,
+          "appliedTier": "wholesale",
+          "lineTotal": 243.2,
+          "lineSavings": 86.8
+        },
+        {
+          "productId": "prod-3",
+          "sku": "TIT-PC-201",
+          "name": {
+            "en": "Double-Wall Ripple Kraft Coffee Cup 8 oz",
+            "tr": "Çift Katmanlı Oluklu Karton Kahve Bardağı 8 oz",
+            "ru": "Гофрированный двухслойный стакан 8 oz"
+          },
+          "packs": 15,
+          "packQuantity": 50,
+          "unitPrice": 7.03,
+          "retailUnitPrice": 9.8,
+          "wholesaleUnitPrice": 7.4,
+          "appliedTier": "wholesale",
+          "lineTotal": 105.45,
+          "lineSavings": 41.55
+        }
+      ],
+      "subtotal": 348.65,
+      "vatAmount": 69.73,
+      "total": 418.38,
+      "totalSavings": 128.35
+    },
+    {
+      "id": "ORD-2026-1042",
+      "invoiceNumber": "INV-TTZ-2026-1042",
+      "createdAt": "2026-12-05T13:30:00.000Z",
+      "customerType": "B2C",
+      "customer": {
+        "fullName": "Selin Kaya",
+        "email": "selin.kaya@example.com",
+        "phone": "+905324451120",
+        "deliveryAddress": "Barbaros Bulvari No: 48, Besiktas, Istanbul",
+        "deliveryTimeSlot": "14:00 - 18:00"
+      },
+      "paymentMethod": "credit_card",
+      "status": "pending",
+      "items": [
+        {
+          "productId": "prod-5",
+          "sku": "TIT-MG-301",
+          "name": {
+            "en": "Powder-Free Black Nitrile Examination Gloves",
+            "tr": "Pudrasız Siyah Nitril Muayene Eldiveni",
+            "ru": "Неопудренные черные нитриловые перчатки"
+          },
+          "packs": 4,
+          "packQuantity": 100,
+          "unitPrice": 11.5,
+          "retailUnitPrice": 11.5,
+          "wholesaleUnitPrice": 8.6,
+          "appliedTier": "retail",
+          "lineTotal": 46,
+          "lineSavings": 0
+        },
+        {
+          "productId": "prod-9",
+          "sku": "TIT-PK-501",
+          "name": {
+            "en": "Twisted-Handle Kraft Takeaway Paper Bags",
+            "tr": "Burgu Saplı Kraft Paket Servis Çantası",
+            "ru": "Крафт-пакеты с кручеными ручками для доставки"
+          },
+          "packs": 3,
+          "packQuantity": 100,
+          "unitPrice": 18.4,
+          "retailUnitPrice": 18.4,
+          "wholesaleUnitPrice": 14.2,
+          "appliedTier": "retail",
+          "lineTotal": 55.2,
+          "lineSavings": 0
+        }
+      ],
+      "subtotal": 101.2,
+      "vatAmount": 20.24,
+      "total": 121.44,
+      "totalSavings": 0
+    }
+  ],
+  "logs": [
+    {
+      "id": "LOG-1796990838923-IP11",
+      "timestamp": "2026-12-11T12:07:18.923Z",
+      "level": "AUDIT",
+      "module": "ORDER",
+      "action": "ORDER_CONFIRMED",
+      "message": "Admin admin confirmed ORD-2026-1046; warehouse stock deducted automatically.",
+      "metadata": {
+        "orderId": "ORD-2026-1046",
+        "adminUsername": "admin"
+      }
+    },
+    {
+      "id": "LOG-1796990838919-KHGN",
+      "timestamp": "2026-12-11T12:07:18.919Z",
+      "level": "AUDIT",
+      "module": "INVENTORY",
+      "action": "STOCK_DEDUCTED",
+      "message": "TIT-FC-101 stock changed from 84 to 34 · Order ORD-2026-1046 confirmed",
+      "metadata": {
+        "sku": "TIT-FC-101",
+        "previousStock": 84,
+        "newStock": 34
+      }
+    },
+    {
+      "id": "LOG-1796990830118-ALU2",
+      "timestamp": "2026-12-11T12:07:10.118Z",
+      "level": "AUDIT",
+      "module": "AUTH",
+      "action": "LOGIN_SUCCESS",
+      "message": "Local admin \"admin\" signed in."
+    },
+    {
+      "id": "LOG-1796990808453-POTU",
+      "timestamp": "2026-12-11T12:06:48.453Z",
+      "level": "AUDIT",
+      "module": "ORDER",
+      "action": "ORDER_PLACED",
+      "message": "Storefront order ORD-2026-1046 placed (B2C) totaling $672.00 via WholesalePricingStrategy",
+      "metadata": {
+        "orderId": "ORD-2026-1046",
+        "customerType": "B2C",
+        "total": 672
+      }
+    },
+    {
+      "id": "LOG-1796989948522-5CJQ",
+      "timestamp": "2026-12-11T11:52:28.522Z",
+      "level": "AUDIT",
+      "module": "AUTH",
+      "action": "ADMIN_SETUP",
+      "message": "Local admin account \"admin\" initialized."
+    },
+    {
+      "id": "LOG-1796986976237-UHJJ",
+      "timestamp": "2026-12-11T11:02:56.237Z",
+      "level": "AUDIT",
+      "module": "ORDER",
+      "action": "ORDER_PLACED",
+      "message": "Storefront order ORD-2026-1045 placed (B2B) totaling $145.92 via WholesalePricingStrategy",
+      "metadata": {
+        "orderId": "ORD-2026-1045",
+        "customerType": "B2B",
+        "total": 145.92
+      }
+    },
+    {
+      "id": "LOG-1796604347757-K783",
+      "timestamp": "2026-12-07T00:45:47.757Z",
+      "level": "AUDIT",
+      "module": "AUTH",
+      "action": "LOGIN_FAILED",
+      "message": "Failed login attempt on localhost admin panel."
+    },
+    {
+      "id": "LOG-INIT-001",
+      "timestamp": "2026-12-05T08:00:00.000Z",
+      "level": "INFO",
+      "module": "SYSTEM",
+      "action": "BOOTSTRAP",
+      "message": "Titanz Ambalaj core library initialized with 26 commercial SKUs and 2 seed orders.",
+      "metadata": {
+        "products": 26,
+        "orders": 2
+      }
+    },
+    {
+      "id": "LOG-INIT-002",
+      "timestamp": "2026-12-05T08:01:00.000Z",
+      "level": "WARN",
+      "module": "INVENTORY",
+      "action": "LOW_STOCK_ALERT",
+      "message": "3 SKUs are currently below minimum warehouse stock threshold.",
+      "metadata": {
+        "lowStockCount": 3
+      }
+    }
+  ]
+}
