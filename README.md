@@ -106,13 +106,15 @@ titanz-ambalaj/
 
 | Requirement | Implementation Location |
 |---|---|
+| **Git & Branching Strategy (GitFlow)** | `main` (stable releases tagged `v1.0.0`, `v1.1.0`), `develop` (integration), `feature/*` (`feature/i18n-data-formatting`, `feature/app-resources-and-logging`), and `release/*` (`release/v1.1.0`) |
 | **OOP (Abstraction, Encapsulation, Inheritance, Polymorphism)** | `src/core/models/User.ts`, `src/core/models/Product.ts`, `src/core/models/Order.ts` |
 | **Strategy Pattern (3-Tier Pricing)** | `src/core/patterns/PricingStrategy.ts` (`RetailPricingStrategy`, `WholesalePricingStrategy`, `PricingContext`) |
 | **Repository & Observer Patterns** | `src/core/patterns/InventoryRepository.ts` (`InventoryRepository`, `LowStockAlertObserver`, `AuditLogObserver`) |
 | **Code Documentation (JSDoc)** | Complete `@class`, `@param`, `@returns`, `@throws` comments across `src/core/` |
-| **Application Resources** | `resources/i18n/*.json`, `resources/config/app.config.json`, `resources/icons/titanz-mark.svg` |
+| **Application Resources** | `resources/i18n/*.json`, `resources/config/app.config.json` (wired into `server.ts`, `storeService.ts`, `useStorefront.ts`), `resources/icons/titanz-mark.svg` (favicon & header brand mark) |
+| **Localization & Data Internationalization** | `resources/i18n/{en,tr,ru}.json` + `src/core/i18n/formatters.ts` (`Intl.NumberFormat` & `Intl.DateTimeFormat` for `en-US`, `tr-TR`, `ru-RU`) |
 | **Custom Library & Distributable Packaging** | `packages/titanz-core/` + `scripts/build-package.mjs` (`npm run package:dist`) + `Dockerfile` & `docker-compose.yml` |
 | **Regex Validation** | `src/core/validation/validators.ts` (email, phone, tax ID, SKU) |
-| **Structured Logging** | `src/core/logging/Logger.ts` + downloadable `.log` inside Local Admin Panel |
+| **Structured Logging** | `src/core/logging/Logger.ts` + persistent `data/system.log` + downloadable `.log` inside Local Admin Panel |
 | **JSON & Binary Serialization** | `src/core/serialization/StoreSerializer.ts` (JSON + custom `TTNZ` binary header + FNV-1a checksum) |
-| **Automated Unit Tests** | `src/core/__tests__/core.test.ts` (`npm test`) |
+| **Automated Unit Tests** | `src/core/__tests__/core.test.ts` (`npm test` — 9/9 passing) |
