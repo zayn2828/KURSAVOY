@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import {
   BaseUser,
+  formatCurrency,
   Language,
   OrderCustomerDetails,
   OrderRecord,
@@ -229,12 +230,12 @@ export function CartCheckoutView({
             {placedOrder.totalSavings > 0 && (
               <div className="flex justify-between text-orange-600">
                 <span>{t.cart.bulkSavings}</span>
-                <strong>-${placedOrder.totalSavings.toFixed(2)}</strong>
+                <strong>-{formatCurrency(placedOrder.totalSavings, language)}</strong>
               </div>
             )}
             <div className="flex justify-between pt-2 border-t border-neutral-200 text-sm">
               <span className="text-neutral-700 font-semibold">{t.orders.total}</span>
-              <strong className="text-neutral-950">${placedOrder.total.toFixed(2)}</strong>
+              <strong className="text-neutral-950">{formatCurrency(placedOrder.total, language)}</strong>
             </div>
           </div>
 
@@ -315,7 +316,7 @@ export function CartCheckoutView({
                           ? t.cart.wholesaleTier
                           : t.cart.retailTier}
                       </span>{' '}
-                      · ${item.unitPrice.toFixed(2)} / {t.catalog.perPack}
+                      · {formatCurrency(item.unitPrice, language)} / {t.catalog.perPack}
                     </p>
                     <div className="flex items-center gap-2 pt-2">
                       <button
@@ -351,11 +352,11 @@ export function CartCheckoutView({
 
                   <div className="text-right shrink-0">
                     <p className="text-base font-extrabold font-mono tabular-nums text-neutral-950">
-                      ${item.lineTotal.toFixed(2)}
+                      {formatCurrency(item.lineTotal, language)}
                     </p>
                     {item.lineSavings > 0 && (
                       <p className="text-xs font-mono font-semibold tabular-nums text-orange-600 mt-0.5">
-                        -${item.lineSavings.toFixed(2)}
+                        -{formatCurrency(item.lineSavings, language)}
                       </p>
                     )}
                   </div>
@@ -367,23 +368,23 @@ export function CartCheckoutView({
             <div className="p-5 bg-neutral-50 border border-neutral-200 rounded-lg space-y-2.5 text-sm">
               <div className="flex justify-between text-neutral-600">
                 <span>{t.cart.subtotal}</span>
-                <span className="font-mono tabular-nums">${pricing.subtotal.toFixed(2)}</span>
+                <span className="font-mono tabular-nums">{formatCurrency(pricing.subtotal, language)}</span>
               </div>
               {pricing.totalSavings > 0 && (
                 <div className="flex justify-between text-orange-600 font-semibold">
                   <span>{t.cart.bulkSavings}</span>
                   <span className="font-mono tabular-nums">
-                    -${pricing.totalSavings.toFixed(2)}
+                    -{formatCurrency(pricing.totalSavings, language)}
                   </span>
                 </div>
               )}
               <div className="flex justify-between text-neutral-600">
                 <span>{t.cart.vat}</span>
-                <span className="font-mono tabular-nums">${pricing.vatAmount.toFixed(2)}</span>
+                <span className="font-mono tabular-nums">{formatCurrency(pricing.vatAmount, language)}</span>
               </div>
               <div className="flex justify-between text-lg font-extrabold text-neutral-950 pt-3 border-t border-neutral-200">
                 <span>{t.cart.total}</span>
-                <span className="font-mono tabular-nums">${pricing.total.toFixed(2)}</span>
+                <span className="font-mono tabular-nums">{formatCurrency(pricing.total, language)}</span>
               </div>
             </div>
           </div>
@@ -597,7 +598,7 @@ export function CartCheckoutView({
               >
                 {submitting
                   ? t.cart.placingOrder
-                  : `${t.cart.placeOrder} · $${pricing.total.toFixed(2)}`}
+                  : `${t.cart.placeOrder} · ${formatCurrency(pricing.total, language)}`}
               </button>
             </form>
           </div>

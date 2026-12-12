@@ -2,6 +2,7 @@ import { FormEvent, useState } from 'react';
 import { AlertTriangle, Check, Edit3, Plus, Trash2, X } from 'lucide-react';
 import {
   BaseProduct,
+  formatCurrency,
   Language,
   LowStockAlert,
   ProductCategory,
@@ -291,15 +292,15 @@ export function WarehouseView({
                   </td>
                   <td className="py-3.5 px-4 text-right font-mono text-xs tabular-nums whitespace-nowrap">
                     <span className="font-semibold text-neutral-950">
-                      ${product.retailPrice.toFixed(2)}
+                      {formatCurrency(product.retailPrice, language)}
                     </span>{' '}
                     /{' '}
                     <span className="text-orange-600 font-semibold">
-                      ${product.wholesalePrice.toFixed(2)}
+                      {formatCurrency(product.wholesalePrice, language)}
                     </span>{' '}
                     /{' '}
                     <span className="text-neutral-700 font-semibold">
-                      ${product.wholesaleTier2Price.toFixed(2)}
+                      {formatCurrency(product.wholesaleTier2Price, language)}
                     </span>
                   </td>
                   <td

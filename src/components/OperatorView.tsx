@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { AlertCircle, CheckCircle2, Truck, XCircle } from 'lucide-react';
-import { Language, OrderRecord, OrderStatus } from '../core';
+import { formatCurrency, Language, OrderRecord, OrderStatus } from '../core';
 import { TranslationDictionary } from '../i18n/translations';
 
 interface OperatorViewProps {
@@ -124,7 +124,7 @@ export function OperatorView({
                     </div>
                     <p className="text-sm font-bold text-neutral-950">
                       {order.customer.companyName || order.customer.fullName} —{' '}
-                      <span className="font-mono tabular-nums">${order.total.toFixed(2)}</span>
+                      <span className="font-mono tabular-nums">{formatCurrency(order.total, language)}</span>
                     </p>
                     <p className="text-xs text-neutral-600">
                       {order.customer.email} · {order.customer.phone}
@@ -203,7 +203,7 @@ export function OperatorView({
                       {t.statuses[order.status]}
                     </td>
                     <td className="py-3 px-4 text-right font-mono font-bold tabular-nums">
-                      ${order.total.toFixed(2)}
+                      {formatCurrency(order.total, language)}
                     </td>
                     <td className="py-3 px-4 text-right whitespace-nowrap">
                       {order.status === OrderStatus.CONFIRMED && (

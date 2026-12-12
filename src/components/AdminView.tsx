@@ -11,6 +11,8 @@ import {
 } from 'lucide-react';
 import {
   BaseProduct,
+  formatCurrency,
+  formatDate,
   Language,
   LogEntry,
   LogLevel,
@@ -208,7 +210,7 @@ export function AdminView({
             <div className="p-5 bg-white border border-neutral-200 rounded-lg">
               <p className="text-xs font-semibold text-neutral-500">{t.admin.totalRevenue}</p>
               <p className="text-2xl font-extrabold font-mono tabular-nums text-neutral-950 mt-2">
-                ${analytics.totalRevenue.toFixed(2)}
+                {formatCurrency(analytics.totalRevenue, language)}
               </p>
             </div>
             <div className="p-5 bg-white border border-neutral-200 rounded-lg">
@@ -247,7 +249,7 @@ export function AdminView({
                       <div className="flex items-center justify-between text-xs">
                         <span className="font-semibold text-neutral-800">{t.categories[category]}</span>
                         <span className="font-mono font-bold tabular-nums text-neutral-950">
-                          ${amount.toFixed(2)}
+                          {formatCurrency(amount, language)}
                         </span>
                       </div>
                       <div className="w-full h-2.5 bg-neutral-100 rounded-sm overflow-hidden">
@@ -278,7 +280,7 @@ export function AdminView({
                 <div>
                   <p className="text-xs font-semibold text-neutral-600">{t.admin.b2bShare}</p>
                   <p className="text-xl font-bold font-mono tabular-nums text-neutral-950 mt-1">
-                    ${analytics.b2bRevenue.toFixed(2)}
+                    {formatCurrency(analytics.b2bRevenue, language)}
                   </p>
                   <p className="text-xs font-mono text-neutral-500 tabular-nums mt-0.5">
                     {analytics.b2bPercent}%
@@ -287,7 +289,7 @@ export function AdminView({
                 <div className="border-l border-neutral-200 pl-6">
                   <p className="text-xs font-semibold text-orange-600">{t.admin.b2cShare}</p>
                   <p className="text-xl font-bold font-mono tabular-nums text-neutral-950 mt-1">
-                    ${analytics.b2cRevenue.toFixed(2)}
+                    {formatCurrency(analytics.b2cRevenue, language)}
                   </p>
                   <p className="text-xs font-mono text-neutral-500 tabular-nums mt-0.5">
                     {analytics.b2cPercent}%
@@ -358,7 +360,7 @@ export function AdminView({
             ) : (
               logs.map((entry) => (
                 <div key={entry.id} className="leading-relaxed border-b border-neutral-800 pb-1.5">
-                  <span className="text-neutral-400">{entry.timestamp}</span>{' '}
+                  <span className="text-neutral-400">{formatDate(entry.timestamp, language, true)}</span>{' '}
                   <span
                     className={
                       entry.level === LogLevel.ERROR

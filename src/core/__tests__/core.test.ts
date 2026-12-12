@@ -5,6 +5,10 @@ import {
   AdminUser,
   AuditLogObserver,
   createDemoUsers,
+  formatCurrency,
+  formatDate,
+  formatNumber,
+  getLocaleTag,
   INITIAL_LOGS,
   INITIAL_ORDERS,
   INITIAL_PRODUCTS,
@@ -264,4 +268,27 @@ test('Application resources and Turkish localization contain zero Russian Cyrill
       `Cyrillic found in ${product.sku} description.tr`
     );
   }
+});
+
+test('Regional Intl formatters adapt currency, numbers, and dates for EN, TR, and RU locales', () => {
+  assert.equal(getLocaleTag(Language.EN), 'en-US');
+  assert.equal(getLocaleTag(Language.TR), 'tr-TR');
+  assert.equal(getLocaleTag(Language.RU), 'ru-RU');
+
+  const enPrice = formatCurrency(1234.5, Language.EN);
+  const trPrice = formatCurrency(1234.5, Language.TR);
+  const ruPrice = formatCurrency(1234.5, Language.RU);
+  assert.ok(enPrice.includes('1,234.50'), `Expected en-US decimal formatting, got: ${enPrice}`);
+  assert.ok(trPrice.includes('1.234,50'), `Expected tr-TR decimal formatting, got: ${trPrice}`);
+  assert.ok(ruPrice.includes(',50'), `Expected ru-RU decimal formatting, got: ${ruPrice}`);
+
+  assert.equal(formatNumber(12500, Language.EN), '12,500');
+  assert.equal(formatNumber(12500, Language.TR), '12.500');
+
+  const enDate = formatDate('2026-12-08T10:30:00.000Z', Language.EN);
+  const trDate = formatDate('2026-12-08T10:30:00.000Z', Language.TR);
+  const ruDate = formatDate('2026-12-08T10:30:00.000Z', Language.RU);
+  assert.match(enDate, /12\/08\/2026/);
+  assert.match(trDate, /08\.12\.2026/);
+  assert.match(ruDate, /08\.12\.2026/);
 });

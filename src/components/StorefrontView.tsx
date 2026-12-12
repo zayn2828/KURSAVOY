@@ -7,7 +7,7 @@ import {
   Plus,
   Search,
 } from 'lucide-react';
-import { BaseProduct, BaseUser, Language, ProductCategory } from '../core';
+import { BaseProduct, BaseUser, formatCurrency, Language, ProductCategory } from '../core';
 import { TranslationDictionary } from '../i18n/translations';
 import { BuyerType } from '../state/useStorefront';
 import { ProductDetailModal } from './ProductDetailModal';
@@ -410,7 +410,7 @@ export function StorefrontView({
                               {t.catalog.b2bRateLabel}
                             </span>
                             <span className="text-base font-extrabold font-mono tabular-nums text-orange-600">
-                              ${b2bTier1Price.toFixed(2)}
+                              {formatCurrency(b2bTier1Price, language)}
                             </span>
                           </div>
                           <div className="text-right">
@@ -418,7 +418,7 @@ export function StorefrontView({
                               {t.catalog.b2bTier2Hint}
                             </span>
                             <span className="text-sm font-bold font-mono tabular-nums text-neutral-950">
-                              ${b2bTier2Price.toFixed(2)}
+                              {formatCurrency(b2bTier2Price, language)}
                             </span>
                           </div>
                         </div>
@@ -429,7 +429,7 @@ export function StorefrontView({
                               {t.catalog.retailPrice}
                             </span>
                             <span className="text-base font-bold font-mono tabular-nums text-neutral-950">
-                              ${product.retailPrice.toFixed(2)}
+                              {formatCurrency(product.retailPrice, language)}
                             </span>
                           </div>
                           <div className="text-right">
@@ -437,7 +437,7 @@ export function StorefrontView({
                               {t.catalog.wholesalePrice}
                             </span>
                             <span className="text-base font-bold font-mono tabular-nums text-orange-600">
-                              ${product.wholesalePrice.toFixed(2)}
+                              {formatCurrency(product.wholesalePrice, language)}
                             </span>
                           </div>
                         </div>
