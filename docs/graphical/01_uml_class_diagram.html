@@ -6,19 +6,19 @@
 <style>
   @page { size: A4 landscape; margin: 0; }
   * { box-sizing: border-box; margin: 0; padding: 0; }
-  html, body { width: 1400px; height: 990px; background: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; color: #111827; overflow: hidden; }
+  html, body { width: 1400px; height: 990px; background: #ffffff; font-family: 'Segoe UI', Arial, sans-serif; color: #0f172a; overflow: hidden; }
   .sheet { width: 1400px; height: 990px; padding: 24px; display: flex; flex-direction: column; }
-  .frame { flex: 1; border: 2px solid #111827; display: flex; flex-direction: column; background: #fff; }
-  .header { padding: 12px 18px; border-bottom: 2px solid #111827; display: flex; justify-content: space-between; align-items: center; background: #f9fafb; }
-  .header-title { font-size: 18px; font-weight: 700; color: #0a0a0a; }
-  .header-sub { font-size: 12px; color: #4b5563; margin-top: 2px; }
-  .header-badge { font-family: Consolas, monospace; font-size: 12px; font-weight: 700; color: #ea580c; border: 1.5px solid #ea580c; padding: 4px 10px; border-radius: 4px; background: #fff7ed; }
-  .canvas { flex: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 8px; }
-  .footer { height: 44px; border-top: 2px solid #111827; display: grid; grid-template-columns: 2.2fr 1.6fr 1.2fr 0.8fr; font-size: 11px; }
-  .footer > div { padding: 5px 10px; border-right: 1.5px solid #111827; display: flex; flex-direction: column; justify-content: center; }
+  .frame { flex: 1; border: 2px solid #0f172a; display: flex; flex-direction: column; background: #fff; }
+  .header { padding: 14px 20px; border-bottom: 2px solid #0f172a; display: flex; justify-content: space-between; align-items: center; background: #f8fafc; }
+  .header-title { font-size: 20px; font-weight: 700; color: #0f172a; }
+  .header-sub { font-size: 13px; color: #475569; margin-top: 2px; }
+  .header-badge { font-family: Consolas, monospace; font-size: 13px; font-weight: 700; color: #ea580c; border: 1.5px solid #ea580c; padding: 5px 12px; border-radius: 5px; background: #fff7ed; }
+  .canvas { flex: 1; display: flex; align-items: center; justify-content: center; overflow: hidden; padding: 10px; }
+  .footer { height: 46px; border-top: 2px solid #0f172a; display: grid; grid-template-columns: 2.2fr 1.6fr 1.2fr 0.7fr; font-size: 12px; }
+  .footer > div { padding: 5px 12px; border-right: 1.5px solid #0f172a; display: flex; flex-direction: column; justify-content: center; }
   .footer > div:last-child { border-right: none; text-align: center; }
-  .f-lbl { font-size: 9px; text-transform: uppercase; color: #6b7280; letter-spacing: 0.4px; }
-  .f-val { font-weight: 700; color: #111827; margin-top: 1px; }
+  .f-lbl { font-size: 9.5px; text-transform: uppercase; color: #64748b; letter-spacing: 0.4px; }
+  .f-val { font-weight: 700; color: #0f172a; margin-top: 1px; }
 </style>
 </head>
 <body>
@@ -27,315 +27,233 @@
     <div class="header">
       <div>
         <div class="header-title">UML-диаграмма классов предметной области и паттернов проектирования</div>
-        <div class="header-sub">Модели ООП (BaseUser, BaseProduct, Order), Factory, Strategy, Repository, Observer, SystemLogger, StoreSerializer</div>
+        <div class="header-sub">Модели ООП (BaseUser, BaseProduct, Order) и паттерны GoF (Factory, Strategy, Repository, Observer)</div>
       </div>
       <div class="header-badge">TITANZ AMBALAJ · @titanz/core</div>
     </div>
     <div class="canvas">
-      <svg viewBox="0 0 1320 830" width="1320" height="830" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+      <svg viewBox="0 0 1320 820" width="1320" height="820" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
   <defs>
-    <marker id="inherit" viewBox="0 0 12 12" refX="11" refY="6" markerWidth="10" markerHeight="10" orient="auto">
-      <path d="M 1 1 L 11 6 L 1 11 z" fill="#ffffff" stroke="#111827" stroke-width="1.5"/>
+    <marker id="inherit" viewBox="0 0 14 14" refX="13" refY="7" markerWidth="11" markerHeight="11" orient="auto">
+      <path d="M 1 1 L 13 7 L 1 13 z" fill="#ffffff" stroke="#0f172a" stroke-width="1.6"/>
     </marker>
-    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
-      <path d="M 0 1 L 9 5 L 0 9" fill="none" stroke="#374151" stroke-width="1.5"/>
-    </marker>
-    <marker id="diamond" viewBox="0 0 14 10" refX="1" refY="5" markerWidth="12" markerHeight="9" orient="auto">
-      <path d="M 1 5 L 7 1 L 13 5 L 7 9 z" fill="#111827"/>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9" fill="none" stroke="#334155" stroke-width="1.8"/>
     </marker>
   </defs>
 
-  <!-- Section Labels -->
-  <rect x="10" y="8" width="420" height="400" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="5,4"/>
-  <text x="22" y="27" font-size="11" font-weight="700" fill="#475569">ИЕРАРХИЯ ПОЛЬЗОВАТЕЛЕЙ (src/core/models/User.ts)</text>
+  <!-- TOP ROW: OOP DOMAIN HIERARCHIES -->
+  <rect x="14" y="10" width="430" height="390" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="30" y="36" font-size="14" font-weight="700" fill="#334155">1. ИЕРАРХИЯ ПОЛЬЗОВАТЕЛЕЙ (ООП)</text>
 
-  <rect x="445" y="8" width="465" height="400" rx="6" fill="#fff7ed" stroke="#fed7aa" stroke-dasharray="5,4"/>
-  <text x="457" y="27" font-size="11" font-weight="700" fill="#9a3412">ИЕРАРХИЯ ТОВАРОВ И ФАБРИКА (src/core/models/Product.ts)</text>
+  <rect x="462" y="10" width="510" height="390" rx="10" fill="#fff7ed" stroke="#fdba74" stroke-width="1.5"/>
+  <text x="478" y="36" font-size="14" font-weight="700" fill="#9a3412">2. ТОВАРЫ И ПАТТЕРН «ФАБРИКА» (Factory)</text>
 
-  <rect x="925" y="8" width="385" height="400" rx="6" fill="#f8fafc" stroke="#cbd5e1" stroke-dasharray="5,4"/>
-  <text x="937" y="27" font-size="11" font-weight="700" fill="#475569">ЗАКАЗЫ, ЛОГИ И СЕРИАЛИЗАЦИЯ</text>
-
-  <rect x="10" y="422" width="640" height="398" rx="6" fill="#f0fdf4" stroke="#bbf7d0" stroke-dasharray="5,4"/>
-  <text x="22" y="441" font-size="11" font-weight="700" fill="#166534">ПАТТЕРН «СТРАТЕГИЯ» (src/core/patterns/PricingStrategy.ts)</text>
-
-  <rect x="665" y="422" width="645" height="398" rx="6" fill="#eff6ff" stroke="#bfdbfe" stroke-dasharray="5,4"/>
-  <text x="677" y="441" font-size="11" font-weight="700" fill="#1e40af">ПАТТЕРНЫ «РЕПОЗИТОРИЙ» И «НАБЛЮДАТЕЛЬ» (InventoryRepository.ts)</text>
+  <rect x="990" y="10" width="316" height="390" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="1006" y="36" font-size="14" font-weight="700" fill="#334155">3. ЗАКАЗЫ И СЕРВИСЫ</text>
 
   <!-- BaseUser -->
-  <g transform="translate(85,40)">
-    <rect width="270" height="162" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
-    <rect width="270" height="38" fill="#111827"/>
-    <text x="135" y="15" text-anchor="middle" font-size="10" fill="#fb923c" font-style="italic">«abstract»</text>
-    <text x="135" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">BaseUser</text>
-    <line x1="0" y1="88" x2="270" y2="88" stroke="#111827"/>
-    <text x="8" y="54" font-size="10.5" font-family="Consolas, monospace">- _id: string</text>
-    <text x="8" y="68" font-size="10.5" font-family="Consolas, monospace">- _fullName, _email, _phone: string</text>
-    <text x="8" y="82" font-size="10.5" font-family="Consolas, monospace">+ updateContact(email, phone): void</text>
-    <text x="8" y="104" font-size="10.5" font-family="Consolas, monospace" font-style="italic">+ get role(): UserRole</text>
-    <text x="8" y="118" font-size="10.5" font-family="Consolas, monospace" font-style="italic">+ getPermissions(): string[]</text>
-    <text x="8" y="132" font-size="10.5" font-family="Consolas, monospace" font-style="italic">+ getAccountDiscountRate(): number</text>
-    <text x="8" y="146" font-size="10.5" font-family="Consolas, monospace" font-style="italic">+ requiresTaxId(): boolean</text>
-    <text x="8" y="158" font-size="10.5" font-family="Consolas, monospace">+ hasPermission(scope): boolean</text>
+  <g transform="translate(88,56)">
+    <rect width="282" height="122" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+    <rect width="282" height="44" rx="5" fill="#0f172a"/>
+    <text x="141" y="18" text-anchor="middle" font-size="12" fill="#fb923c" font-style="italic">«abstract»</text>
+    <text x="141" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">BaseUser</text>
+    <text x="14" y="68" font-size="13" font-family="Consolas, monospace" fill="#334155">- _id, _email, _phone</text>
+    <line x1="0" y1="80" x2="282" y2="80" stroke="#cbd5e1"/>
+    <text x="14" y="100" font-size="13" font-family="Consolas, monospace" font-style="italic">+ getAccountDiscountRate()</text>
+    <text x="14" y="116" font-size="13" font-family="Consolas, monospace" font-style="italic">+ getPermissions()</text>
   </g>
 
-  <!-- User Subclasses -->
-  <g transform="translate(20,248)">
-    <rect width="124" height="68" fill="#fff" stroke="#111827" stroke-width="1.3"/>
-    <rect width="124" height="22" fill="#e2e8f0"/>
-    <text x="62" y="15" text-anchor="middle" font-size="10.5" font-weight="700">RetailCustomer</text>
-    <text x="6" y="37" font-size="9.5" font-family="Consolas, monospace">- _defaultAddress</text>
-    <text x="6" y="50" font-size="9.5" font-family="Consolas, monospace">+ discount: 0%</text>
-    <text x="6" y="62" font-size="9.5" font-family="Consolas, monospace">+ taxId: false</text>
+  <!-- Inheritance arrows to User roles -->
+  <line x1="229" y1="212" x2="229" y2="180" stroke="#0f172a" stroke-width="1.8" marker-end="url(#inherit)"/>
+  <line x1="112" y1="212" x2="346" y2="212" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="112" y1="212" x2="112" y2="238" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="346" y1="212" x2="346" y2="238" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="229" y1="212" x2="229" y2="322" stroke="#0f172a" stroke-width="1.5" stroke-dasharray="4,3"/>
+
+  <!-- Customer subclasses -->
+  <g transform="translate(28,238)">
+    <rect width="188" height="66" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+    <rect width="188" height="28" rx="5" fill="#e2e8f0"/>
+    <text x="94" y="19" text-anchor="middle" font-size="14" font-weight="700">RetailCustomer</text>
+    <text x="94" y="50" text-anchor="middle" font-size="13" fill="#475569">Розница B2C · 0%</text>
   </g>
-  <g transform="translate(154,248)">
-    <rect width="136" height="68" fill="#fff" stroke="#ea580c" stroke-width="1.5"/>
-    <rect width="136" height="22" fill="#ffedd5"/>
-    <text x="68" y="15" text-anchor="middle" font-size="10.5" font-weight="700" fill="#9a3412">WholesaleCustomer</text>
-    <text x="6" y="37" font-size="9.5" font-family="Consolas, monospace">- _companyName,_taxId</text>
-    <text x="6" y="50" font-size="9.5" font-family="Consolas, monospace">+ discount: 5% (B2B)</text>
-    <text x="6" y="62" font-size="9.5" font-family="Consolas, monospace">+ taxId: true</text>
+  <g transform="translate(234,238)">
+    <rect width="196" height="66" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+    <rect width="196" height="28" rx="5" fill="#ffedd5"/>
+    <text x="98" y="19" text-anchor="middle" font-size="14" font-weight="700" fill="#9a3412">WholesaleCustomer</text>
+    <text x="98" y="50" text-anchor="middle" font-size="13" font-weight="600" fill="#ea580c">Опт B2B · скидка −5%</text>
   </g>
-  <g transform="translate(300,248)">
-    <rect width="120" height="68" fill="#fff" stroke="#111827" stroke-width="1.3"/>
-    <rect width="120" height="22" fill="#e2e8f0"/>
-    <text x="60" y="15" text-anchor="middle" font-size="10.5" font-weight="700">OperatorUser</text>
-    <text x="6" y="37" font-size="9.5" font-family="Consolas, monospace">- _shiftCode</text>
-    <text x="6" y="50" font-size="9.5" font-family="Consolas, monospace">+ orders:confirm</text>
-    <text x="6" y="62" font-size="9.5" font-family="Consolas, monospace">+ orders:ship</text>
-  </g>
-  <g transform="translate(55,332)">
-    <rect width="155" height="62" fill="#fff" stroke="#111827" stroke-width="1.3"/>
-    <rect width="155" height="22" fill="#e2e8f0"/>
-    <text x="77" y="15" text-anchor="middle" font-size="10.5" font-weight="700">WarehouseManagerUser</text>
-    <text x="6" y="37" font-size="9.5" font-family="Consolas, monospace">- _warehouseZone</text>
-    <text x="6" y="52" font-size="9.5" font-family="Consolas, monospace">+ inventory:crud/stock</text>
-  </g>
-  <g transform="translate(230,332)">
-    <rect width="150" height="62" fill="#fff" stroke="#111827" stroke-width="1.3"/>
-    <rect width="150" height="22" fill="#e2e8f0"/>
-    <text x="75" y="15" text-anchor="middle" font-size="10.5" font-weight="700">AdminUser</text>
-    <text x="6" y="37" font-size="9.5" font-family="Consolas, monospace">- _department</text>
-    <text x="6" y="52" font-size="9.5" font-family="Consolas, monospace">+ analytics,logs,export</text>
+  <!-- Staff subclasses grouped cleanly -->
+  <g transform="translate(28,322)">
+    <rect width="402" height="62" rx="6" fill="#ffffff" stroke="#64748b" stroke-width="1.5"/>
+    <rect width="402" height="26" rx="5" fill="#f1f5f9"/>
+    <text x="201" y="18" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Роли персонала (RBAC)</text>
+    <text x="201" y="48" text-anchor="middle" font-size="13" font-family="Consolas, monospace" fill="#334155">OperatorUser · WarehouseManager · AdminUser</text>
   </g>
 
-  <!-- Inheritance arrows for User -->
-  <path d="M 82 248 L 82 224 L 220 224 L 220 202" fill="none" stroke="#111827" stroke-width="1.3" marker-end="url(#inherit)"/>
-  <path d="M 222 248 L 222 202" fill="none" stroke="#111827" stroke-width="1.3" marker-end="url(#inherit)"/>
-  <path d="M 360 248 L 360 224 L 220 224" fill="none" stroke="#111827" stroke-width="1.3"/>
-  <path d="M 132 332 L 132 323 L 149 323 L 149 224" fill="none" stroke="#111827" stroke-width="1.2"/>
-  <path d="M 305 332 L 305 323 L 295 323 L 295 224" fill="none" stroke="#111827" stroke-width="1.2"/>
-
-  <!-- BaseProduct -->
-  <g transform="translate(460,40)">
-    <rect width="265" height="176" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
-    <rect width="265" height="38" fill="#111827"/>
-    <text x="132" y="15" text-anchor="middle" font-size="10" fill="#fb923c" font-style="italic">«abstract»</text>
-    <text x="132" y="31" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">BaseProduct</text>
-    <line x1="0" y1="98" x2="265" y2="98" stroke="#111827"/>
-    <text x="8" y="53" font-size="10" font-family="Consolas, monospace">+ id, sku, category, material: string</text>
-    <text x="8" y="66" font-size="10" font-family="Consolas, monospace">+ retailPrice, wholesalePrice, tier2Price</text>
-    <text x="8" y="79" font-size="10" font-family="Consolas, monospace">- _stockCount: number (инкапсуляция)</text>
-    <text x="8" y="92" font-size="10" font-family="Consolas, monospace">+ lowStockThreshold, cartonQuantity</text>
-    <text x="8" y="113" font-size="10" font-family="Consolas, monospace">+ deductStock(packs): void</text>
-    <text x="8" y="126" font-size="10" font-family="Consolas, monospace">+ restock(packs): void</text>
-    <text x="8" y="139" font-size="10" font-family="Consolas, monospace">+ getPricingTiers(discount): Tier[]</text>
-    <text x="8" y="152" font-size="10" font-family="Consolas, monospace" font-style="italic">+ getComplianceStandard(): string</text>
-    <text x="8" y="165" font-size="10" font-family="Consolas, monospace" font-style="italic">+ getStorageGuideline(): string</text>
+  <!-- BaseProduct + ProductFactory -->
+  <g transform="translate(480,56)">
+    <rect width="276" height="122" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="2"/>
+    <rect width="276" height="44" rx="5" fill="#0f172a"/>
+    <text x="138" y="18" text-anchor="middle" font-size="12" fill="#fb923c" font-style="italic">«abstract»</text>
+    <text x="138" y="36" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">BaseProduct</text>
+    <text x="14" y="68" font-size="13" font-family="Consolas, monospace" fill="#334155">- _stockCount, prices (3 ур.)</text>
+    <line x1="0" y1="80" x2="276" y2="80" stroke="#cbd5e1"/>
+    <text x="14" y="100" font-size="13" font-family="Consolas, monospace">+ deductStock() / restock()</text>
+    <text x="14" y="116" font-size="13" font-family="Consolas, monospace" font-style="italic">+ getComplianceStandard()</text>
   </g>
 
-  <!-- ProductFactory -->
-  <g transform="translate(742,58)">
-    <rect width="156" height="92" fill="#fff" stroke="#ea580c" stroke-width="1.5"/>
-    <rect width="156" height="34" fill="#ea580c"/>
-    <text x="78" y="14" text-anchor="middle" font-size="9.5" fill="#ffedd5" font-style="italic">«Factory»</text>
-    <text x="78" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">ProductFactory</text>
-    <text x="8" y="54" font-size="10" font-family="Consolas, monospace">+ create(dto):</text>
-    <text x="14" y="68" font-size="10" font-family="Consolas, monospace">BaseProduct</text>
-    <text x="8" y="84" font-size="9" fill="#6b7280">Полиморфное создание</text>
+  <g transform="translate(796,70)">
+    <rect width="160" height="92" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+    <rect width="160" height="42" rx="5" fill="#ea580c"/>
+    <text x="80" y="17" text-anchor="middle" font-size="11.5" fill="#ffedd5" font-style="italic">«Factory»</text>
+    <text x="80" y="34" text-anchor="middle" font-size="14.5" font-weight="700" fill="#ffffff">ProductFactory</text>
+    <text x="80" y="64" text-anchor="middle" font-size="13" font-family="Consolas, monospace" font-weight="700">+ create(dto)</text>
+    <text x="80" y="82" text-anchor="middle" font-size="12" fill="#64748b">→ BaseProduct</text>
   </g>
-  <line x1="742" y1="104" x2="725" y2="104" stroke="#ea580c" stroke-width="1.4" stroke-dasharray="4,3" marker-end="url(#arrow)"/>
+  <line x1="796" y1="116" x2="760" y2="116" stroke="#ea580c" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#arrow)"/>
 
-  <!-- 4 Product Subclasses -->
-  <g transform="translate(458,266)">
-    <rect width="106" height="122" fill="#fff" stroke="#111827" stroke-width="1.3"/>
-    <rect width="106" height="32" fill="#fed7aa"/>
-    <text x="53" y="14" text-anchor="middle" font-size="9.5" font-weight="700">FoodContainer</text>
-    <text x="53" y="26" text-anchor="middle" font-size="9.5" font-weight="700">Product</text>
-    <text x="5" y="50" font-size="9" fill="#374151">EU 10/2011</text>
-    <text x="5" y="65" font-size="9" fill="#374151">BPA-Free</text>
-    <text x="5" y="84" font-size="8.5" font-family="Consolas, monospace">+ getCompliance()</text>
-    <text x="5" y="99" font-size="8.5" font-family="Consolas, monospace">+ getStorage()</text>
+  <!-- Inheritance arrows to 4 product subclasses -->
+  <line x1="618" y1="212" x2="618" y2="180" stroke="#0f172a" stroke-width="1.8" marker-end="url(#inherit)"/>
+  <line x1="590" y1="212" x2="844" y2="212" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="590" y1="212" x2="590" y2="238" stroke="#0f172a" stroke-width="1.8"/>
+  <line x1="844" y1="212" x2="844" y2="238" stroke="#0f172a" stroke-width="1.8"/>
+
+  <!-- 4 Product Subclasses in clean 2x2 grid -->
+  <g transform="translate(480,238)">
+    <rect width="230" height="64" rx="6" fill="#ffffff" stroke="#c2410c" stroke-width="1.5"/>
+    <text x="115" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">FoodContainerProduct</text>
+    <text x="115" y="48" text-anchor="middle" font-size="12.5" fill="#64748b">EU 10/2011 · Контейнеры</text>
   </g>
-  <g transform="translate(570,266)">
-    <rect width="106" height="122" fill="#fff" stroke="#111827" stroke-width="1.3"/>
-    <rect width="106" height="32" fill="#fed7aa"/>
-    <text x="53" y="14" text-anchor="middle" font-size="9.5" font-weight="700">BeverageCup</text>
-    <text x="53" y="26" text-anchor="middle" font-size="9.5" font-weight="700">Product</text>
-    <text x="5" y="50" font-size="9" fill="#374151">FSC Certified</text>
-    <text x="5" y="65" font-size="9" fill="#374151">Up to +95°C</text>
-    <text x="5" y="84" font-size="8.5" font-family="Consolas, monospace">+ getCompliance()</text>
-    <text x="5" y="99" font-size="8.5" font-family="Consolas, monospace">+ getStorage()</text>
+  <g transform="translate(726,238)">
+    <rect width="230" height="64" rx="6" fill="#ffffff" stroke="#c2410c" stroke-width="1.5"/>
+    <text x="115" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">BeverageCupProduct</text>
+    <text x="115" y="48" text-anchor="middle" font-size="12.5" fill="#64748b">FSC · Стаканы и крышки</text>
   </g>
-  <g transform="translate(682,266)">
-    <rect width="106" height="122" fill="#fff" stroke="#111827" stroke-width="1.3"/>
-    <rect width="106" height="32" fill="#fed7aa"/>
-    <text x="53" y="14" text-anchor="middle" font-size="9.5" font-weight="700">MedicalHygiene</text>
-    <text x="53" y="26" text-anchor="middle" font-size="9.5" font-weight="700">Product</text>
-    <text x="5" y="50" font-size="9" fill="#374151">EN 455 / ISO</text>
-    <text x="5" y="65" font-size="9" fill="#374151">AQL 1.5 PPE</text>
-    <text x="5" y="84" font-size="8.5" font-family="Consolas, monospace">+ getCompliance()</text>
-    <text x="5" y="99" font-size="8.5" font-family="Consolas, monospace">+ getStorage()</text>
+  <g transform="translate(480,318)">
+    <rect width="230" height="64" rx="6" fill="#ffffff" stroke="#c2410c" stroke-width="1.5"/>
+    <text x="115" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">MedicalHygieneProduct</text>
+    <text x="115" y="48" text-anchor="middle" font-size="12.5" fill="#64748b">EN 455 · Перчатки / СИЗ</text>
   </g>
-  <g transform="translate(794,266)">
-    <rect width="106" height="122" fill="#fff" stroke="#111827" stroke-width="1.3"/>
-    <rect width="106" height="32" fill="#fed7aa"/>
-    <text x="53" y="14" text-anchor="middle" font-size="9.5" font-weight="700">PackagingSupply</text>
-    <text x="53" y="26" text-anchor="middle" font-size="9.5" font-weight="700">Product</text>
-    <text x="5" y="50" font-size="9" fill="#374151">ISO 9001</text>
-    <text x="5" y="65" font-size="9" fill="#374151">Heavy-Duty</text>
-    <text x="5" y="84" font-size="8.5" font-family="Consolas, monospace">+ getCompliance()</text>
-    <text x="5" y="99" font-size="8.5" font-family="Consolas, monospace">+ getStorage()</text>
+  <g transform="translate(726,318)">
+    <rect width="230" height="64" rx="6" fill="#ffffff" stroke="#c2410c" stroke-width="1.5"/>
+    <text x="115" y="26" text-anchor="middle" font-size="14" font-weight="700" fill="#0f172a">PackagingSupplyProduct</text>
+    <text x="115" y="48" text-anchor="middle" font-size="12.5" fill="#64748b">ISO 9001 · Пакеты и плёнка</text>
   </g>
 
-  <path d="M 511 266 L 511 240 L 592 240 L 592 216" fill="none" stroke="#111827" stroke-width="1.3" marker-end="url(#inherit)"/>
-  <path d="M 623 266 L 623 240" fill="none" stroke="#111827" stroke-width="1.3"/>
-  <path d="M 735 266 L 735 240 L 592 240" fill="none" stroke="#111827" stroke-width="1.3"/>
-  <path d="M 847 266 L 847 240 L 735 240" fill="none" stroke="#111827" stroke-width="1.3"/>
-
-  <!-- Order, SystemLogger, StoreSerializer -->
-  <g transform="translate(940,40)">
-    <rect width="355" height="120" fill="#fff" stroke="#111827" stroke-width="1.5"/>
-    <rect width="355" height="28" fill="#111827"/>
-    <text x="177" y="19" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">Order (src/core/models/Order.ts)</text>
-    <line x1="0" y1="68" x2="355" y2="68" stroke="#111827"/>
-    <text x="8" y="44" font-size="10" font-family="Consolas, monospace">+ id, invoiceNumber, customerType, items[]</text>
-    <text x="8" y="59" font-size="10" font-family="Consolas, monospace">- _status: OrderStatus (PENDING→CONFIRMED→SHIPPED)</text>
-    <text x="8" y="84" font-size="10" font-family="Consolas, monospace">+ confirm(): void   + markShipped(): void</text>
-    <text x="8" y="98" font-size="10" font-family="Consolas, monospace">+ cancel(): void    + toRecord() / fromRecord()</text>
-    <text x="8" y="112" font-size="10" font-family="Consolas, monospace">+ subtotal, vatAmount, total, totalSavings</text>
+  <!-- Right Column: Order, SystemLogger, StoreSerializer -->
+  <g transform="translate(1008,56)">
+    <rect width="280" height="96" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+    <rect width="280" height="32" rx="5" fill="#1e293b"/>
+    <text x="140" y="21" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">Order</text>
+    <text x="14" y="56" font-size="13" font-family="Consolas, monospace" fill="#334155">- _status (PENDING→SHIPPED)</text>
+    <text x="14" y="80" font-size="13" font-family="Consolas, monospace">+ confirm() / markShipped()</text>
+  </g>
+  <g transform="translate(1008,168)">
+    <rect width="280" height="96" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+    <rect width="280" height="32" rx="5" fill="#334155"/>
+    <text x="140" y="21" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">SystemLogger</text>
+    <text x="14" y="56" font-size="13" font-family="Consolas, monospace">+ info() / warn() / audit()</text>
+    <text x="14" y="80" font-size="13" font-family="Consolas, monospace">+ exportAsLogFile() → .log</text>
+  </g>
+  <g transform="translate(1008,280)">
+    <rect width="280" height="102" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+    <rect width="280" height="32" rx="5" fill="#334155"/>
+    <text x="140" y="21" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">StoreSerializer</text>
+    <text x="14" y="56" font-size="13" font-family="Consolas, monospace">+ serializeToJson / FromJson</text>
+    <text x="14" y="78" font-size="13" font-family="Consolas, monospace">+ serializeToBinary (TTNZ)</text>
+    <text x="14" y="95" font-size="12" fill="#ea580c" font-weight="600">14-байтный заголовок + FNV-1a</text>
   </g>
 
-  <g transform="translate(940,174)">
-    <rect width="355" height="104" fill="#fff" stroke="#111827" stroke-width="1.4"/>
-    <rect width="355" height="26" fill="#334155"/>
-    <text x="177" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">SystemLogger (logging/Logger.ts)</text>
-    <text x="8" y="42" font-size="10" font-family="Consolas, monospace">- entries: LogEntry[]  - maxEntries: number</text>
-    <text x="8" y="57" font-size="10" font-family="Consolas, monospace">+ info() / warn() / error() / audit()</text>
-    <text x="8" y="72" font-size="10" font-family="Consolas, monospace">+ formatEntry(e): string</text>
-    <text x="8" y="87" font-size="10" font-family="Consolas, monospace">+ exportAsLogFile(): string  (→ data/system.log)</text>
+  <!-- BOTTOM ROW: STRATEGY + REPOSITORY & OBSERVER -->
+  <rect x="14" y="422" width="636" height="384" rx="10" fill="#f0fdf4" stroke="#86efac" stroke-width="1.5"/>
+  <text x="30" y="450" font-size="14" font-weight="700" fill="#166534">4. ПАТТЕРН «СТРАТЕГИЯ» (3-уровневое ценообразование)</text>
+
+  <rect x="668" y="422" width="638" height="384" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="684" y="450" font-size="14" font-weight="700" fill="#1e40af">5. ПАТТЕРНЫ «РЕПОЗИТОРИЙ» И «НАБЛЮДАТЕЛЬ» (Склад)</text>
+
+  <!-- Strategy Pattern -->
+  <g transform="translate(36,474)">
+    <rect width="268" height="114" rx="6" fill="#ffffff" stroke="#166534" stroke-width="2"/>
+    <rect width="268" height="36" rx="5" fill="#166534"/>
+    <text x="134" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">PricingContext</text>
+    <text x="14" y="62" font-size="13" font-family="Consolas, monospace">+ resolveAutomaticStrategy()</text>
+    <text x="14" y="84" font-size="13" font-family="Consolas, monospace">+ calculateCart() + НДС 20%</text>
+    <text x="14" y="104" font-size="12.5" fill="#475569">Автовыбор Retail / Wholesale</text>
   </g>
 
-  <g transform="translate(940,290)">
-    <rect width="355" height="108" fill="#fff" stroke="#111827" stroke-width="1.4"/>
-    <rect width="355" height="26" fill="#334155"/>
-    <text x="177" y="18" text-anchor="middle" font-size="12" font-weight="700" fill="#fff">StoreSerializer (StoreSerializer.ts)</text>
-    <text x="8" y="42" font-size="10" font-family="Consolas, monospace">+ serializeToJson(snapshot): string</text>
-    <text x="8" y="57" font-size="10" font-family="Consolas, monospace">+ deserializeFromJson(text): StoreSnapshot</text>
-    <text x="8" y="72" font-size="10" font-family="Consolas, monospace">+ serializeToBinary(snapshot): Uint8Array (TTNZ)</text>
-    <text x="8" y="87" font-size="10" font-family="Consolas, monospace">+ deserializeFromBinary(bytes): StoreSnapshot</text>
-    <text x="8" y="101" font-size="9.5" font-family="Consolas, monospace" fill="#ea580c">  14-байтный заголовок TTNZ + FNV-1a 32-bit CRC</text>
+  <g transform="translate(358,474)">
+    <rect width="268" height="114" rx="6" fill="#ffffff" stroke="#15803d" stroke-width="2"/>
+    <rect width="268" height="44" rx="5" fill="#dcfce7"/>
+    <text x="134" y="18" text-anchor="middle" font-size="12" fill="#166534" font-style="italic">«interface»</text>
+    <text x="134" y="36" text-anchor="middle" font-size="15" font-weight="700" fill="#14532d">PricingStrategy</text>
+    <text x="14" y="72" font-size="13" font-family="Consolas, monospace">+ calculateUnitPrice(</text>
+    <text x="26" y="94" font-size="13" font-family="Consolas, monospace">product, packs, user)</text>
+  </g>
+  <line x1="304" y1="531" x2="354" y2="531" stroke="#166534" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <line x1="492" y1="628" x2="492" y2="590" stroke="#15803d" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#inherit)"/>
+  <line x1="170" y1="628" x2="492" y2="628" stroke="#15803d" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="170" y1="628" x2="170" y2="656" stroke="#15803d" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="492" y1="628" x2="492" y2="656" stroke="#15803d" stroke-width="1.8" stroke-dasharray="5,3"/>
+
+  <g transform="translate(36,656)">
+    <rect width="268" height="122" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.6"/>
+    <rect width="268" height="34" rx="5" fill="#e2e8f0"/>
+    <text x="134" y="22" text-anchor="middle" font-size="14.5" font-weight="700">RetailPricingStrategy</text>
+    <text x="14" y="60" font-size="13.5" fill="#334155">• 1–9 упак. — розничная цена</text>
+    <text x="14" y="84" font-size="13.5" fill="#334155">• 10–49 упак. — Опт Tier 1</text>
+    <text x="14" y="108" font-size="13.5" fill="#334155">• 50+ упак. — Опт Tier 2</text>
+  </g>
+  <g transform="translate(358,656)">
+    <rect width="268" height="122" rx="6" fill="#ffffff" stroke="#ea580c" stroke-width="2"/>
+    <rect width="268" height="34" rx="5" fill="#ffedd5"/>
+    <text x="134" y="22" text-anchor="middle" font-size="14.5" font-weight="700" fill="#9a3412">WholesalePricingStrategy</text>
+    <text x="14" y="60" font-size="13.5" fill="#334155">• Оптовые цены Tier 1 / Tier 2</text>
+    <text x="14" y="84" font-size="13.5" font-weight="600" fill="#ea580c">• Контрактная скидка B2B −5%</text>
+    <text x="14" y="108" font-size="13.5" fill="#334155">• Автовыбор для B2B и ≥10 уп.</text>
   </g>
 
-  <!-- STRATEGY PATTERN -->
-  <g transform="translate(26,458)">
-    <rect width="265" height="150" fill="#fff" stroke="#166534" stroke-width="1.6"/>
-    <rect width="265" height="32" fill="#166534"/>
-    <text x="132" y="21" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">PricingContext</text>
-    <line x1="0" y1="68" x2="265" y2="68" stroke="#166534"/>
-    <text x="8" y="47" font-size="10" font-family="Consolas, monospace">- strategy: PricingStrategy</text>
-    <text x="8" y="61" font-size="10" font-family="Consolas, monospace">- vatRate: number (из app.config)</text>
-    <text x="8" y="84" font-size="10" font-family="Consolas, monospace">+ setStrategy(s): void</text>
-    <text x="8" y="99" font-size="10" font-family="Consolas, monospace">+ resolveAutomaticStrategy(...)</text>
-    <text x="8" y="114" font-size="10" font-family="Consolas, monospace">+ previewProductLine(...)</text>
-    <text x="8" y="129" font-size="10" font-family="Consolas, monospace">+ calculateCart(...): Summary</text>
+  <!-- Repository & Observer Pattern -->
+  <g transform="translate(690,474)">
+    <rect width="276" height="114" rx="6" fill="#ffffff" stroke="#1e40af" stroke-width="2"/>
+    <rect width="276" height="36" rx="5" fill="#1e40af"/>
+    <text x="138" y="24" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">InventoryRepository</text>
+    <text x="14" y="62" font-size="13" font-family="Consolas, monospace">+ CRUD / findBySku()</text>
+    <text x="14" y="84" font-size="13" font-family="Consolas, monospace">+ deductForOrder() (атомарно)</text>
+    <text x="14" y="104" font-size="13" font-family="Consolas, monospace">+ subscribe() / notify()</text>
   </g>
 
-  <g transform="translate(345,458)">
-    <rect width="290" height="92" fill="#fff" stroke="#166534" stroke-width="1.6"/>
-    <rect width="290" height="36" fill="#dcfce7"/>
-    <text x="145" y="14" text-anchor="middle" font-size="10" font-style="italic" fill="#166534">«interface»</text>
-    <text x="145" y="29" text-anchor="middle" font-size="12.5" font-weight="700" fill="#14532d">PricingStrategy</text>
-    <text x="8" y="54" font-size="10" font-family="Consolas, monospace">+ readonly name: string</text>
-    <text x="8" y="70" font-size="10" font-family="Consolas, monospace">+ calculateUnitPrice(p, packs, u):</text>
-    <text x="14" y="84" font-size="10" font-family="Consolas, monospace">{ unitPrice, appliedTier }</text>
+  <g transform="translate(1014,474)">
+    <rect width="268" height="114" rx="6" fill="#ffffff" stroke="#1d4ed8" stroke-width="2"/>
+    <rect width="268" height="44" rx="5" fill="#dbeafe"/>
+    <text x="134" y="18" text-anchor="middle" font-size="12" fill="#1e40af" font-style="italic">«interface»</text>
+    <text x="134" y="36" text-anchor="middle" font-size="15" font-weight="700" fill="#1e3a8a">InventoryObserver</text>
+    <text x="14" y="76" font-size="13" font-family="Consolas, monospace">+ onInventoryChanged(event)</text>
+    <text x="14" y="100" font-size="12.5" fill="#475569">Оповещение при изменении</text>
   </g>
-  <line x1="291" y1="504" x2="345" y2="504" stroke="#166534" stroke-width="1.5" marker-start="url(#diamond)" marker-end="url(#arrow)"/>
+  <line x1="966" y1="531" x2="1010" y2="531" stroke="#1e40af" stroke-width="2" marker-end="url(#arrow)"/>
 
-  <g transform="translate(30,664)">
-    <rect width="290" height="136" fill="#fff" stroke="#111827" stroke-width="1.4"/>
-    <rect width="290" height="28" fill="#e2e8f0"/>
-    <text x="145" y="19" text-anchor="middle" font-size="11.5" font-weight="700">RetailPricingStrategy</text>
-    <text x="8" y="46" font-size="10" font-family="Consolas, monospace">+ name = 'RetailPricingStrategy'</text>
-    <text x="8" y="64" font-size="10" fill="#374151">• 1–9 уп. → розничная цена (retail)</text>
-    <text x="8" y="82" font-size="10" fill="#374151">• 10–49 уп. → опт Tier 1 (wholesale)</text>
-    <text x="8" y="100" font-size="10" fill="#374151">• 50+ уп. → опт Tier 2 (wholesale_tier2)</text>
-    <text x="8" y="122" font-size="10" font-family="Consolas, monospace">+ calculateUnitPrice(p, packs, u)</text>
+  <line x1="1148" y1="628" x2="1148" y2="590" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="5,3" marker-end="url(#inherit)"/>
+  <line x1="828" y1="628" x2="1148" y2="628" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="828" y1="628" x2="828" y2="656" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="5,3"/>
+  <line x1="1148" y1="628" x2="1148" y2="656" stroke="#1d4ed8" stroke-width="1.8" stroke-dasharray="5,3"/>
+
+  <g transform="translate(690,656)">
+    <rect width="276" height="122" rx="6" fill="#ffffff" stroke="#d97706" stroke-width="1.8"/>
+    <rect width="276" height="34" rx="5" fill="#fef3c7"/>
+    <text x="138" y="22" text-anchor="middle" font-size="14.5" font-weight="700" fill="#92400e">LowStockAlertObserver</text>
+    <text x="14" y="64" font-size="13.5" fill="#334155">• Отслеживает остаток ≤ порога</text>
+    <text x="14" y="92" font-size="13.5" fill="#334155">• Формирует алерты для склада</text>
   </g>
-
-  <g transform="translate(345,664)">
-    <rect width="290" height="136" fill="#fff" stroke="#ea580c" stroke-width="1.5"/>
-    <rect width="290" height="28" fill="#ffedd5"/>
-    <text x="145" y="19" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9a3412">WholesalePricingStrategy</text>
-    <text x="8" y="46" font-size="10" font-family="Consolas, monospace">+ name = 'WholesalePricingStrategy'</text>
-    <text x="8" y="64" font-size="10" fill="#374151">• Оптовые цены Tier 1 и Tier 2</text>
-    <text x="8" y="82" font-size="10" fill="#374151">• Доп. контрактная скидка 5% (B2B)</text>
-    <text x="8" y="100" font-size="10" fill="#374151">• Автовыбор для B2B или 10+ уп.</text>
-    <text x="8" y="122" font-size="10" font-family="Consolas, monospace">+ calculateUnitPrice(p, packs, u)</text>
+  <g transform="translate(1014,656)">
+    <rect width="268" height="122" rx="6" fill="#ffffff" stroke="#2563eb" stroke-width="1.8"/>
+    <rect width="268" height="34" rx="5" fill="#dbeafe"/>
+    <text x="134" y="22" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e40af">AuditLogObserver</text>
+    <text x="14" y="64" font-size="13.5" fill="#334155">• Пишет AUDIT в SystemLogger</text>
+    <text x="14" y="92" font-size="13.5" fill="#334155">• Пишет WARN при низком запасе</text>
   </g>
-
-  <path d="M 175 664 L 175 630 L 490 630 L 490 550" fill="none" stroke="#166534" stroke-width="1.4" stroke-dasharray="5,3" marker-end="url(#inherit)"/>
-  <path d="M 490 664 L 490 550" fill="none" stroke="#166534" stroke-width="1.4" stroke-dasharray="5,3"/>
-
-  <!-- REPOSITORY & OBSERVER PATTERNS -->
-  <g transform="translate(682,458)">
-    <rect width="290" height="202" fill="#fff" stroke="#1e40af" stroke-width="1.6"/>
-    <rect width="290" height="32" fill="#1e40af"/>
-    <text x="145" y="21" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">InventoryRepository</text>
-    <line x1="0" y1="68" x2="290" y2="68" stroke="#1e40af"/>
-    <text x="8" y="47" font-size="10" font-family="Consolas, monospace">- products: Map&lt;string, BaseProduct&gt;</text>
-    <text x="8" y="61" font-size="10" font-family="Consolas, monospace">- observers: InventoryObserver[]</text>
-    <text x="8" y="84" font-size="10" font-family="Consolas, monospace">+ subscribe(observer): void</text>
-    <text x="8" y="99" font-size="10" font-family="Consolas, monospace">- notify(event): void</text>
-    <text x="8" y="114" font-size="10" font-family="Consolas, monospace">+ getAll() / findById() / findBySku()</text>
-    <text x="8" y="129" font-size="10" font-family="Consolas, monospace">+ addProduct / update / deleteProduct</text>
-    <text x="8" y="144" font-size="10" font-family="Consolas, monospace">+ adjustStock(id, delta, reason)</text>
-    <text x="8" y="159" font-size="10" font-family="Consolas, monospace">+ deductForOrder(lines, orderId)</text>
-    <text x="8" y="174" font-size="10" font-family="Consolas, monospace">+ replaceAll(dtos): void</text>
-    <text x="8" y="191" font-size="9.5" fill="#1e40af">Атомарное списание и рассылка событий</text>
-  </g>
-
-  <g transform="translate(1015,458)">
-    <rect width="280" height="86" fill="#fff" stroke="#1e40af" stroke-width="1.6"/>
-    <rect width="280" height="34" fill="#dbeafe"/>
-    <text x="140" y="14" text-anchor="middle" font-size="10" font-style="italic" fill="#1e40af">«interface»</text>
-    <text x="140" y="28" text-anchor="middle" font-size="12" font-weight="700" fill="#1e3a8a">InventoryObserver</text>
-    <text x="8" y="56" font-size="10" font-family="Consolas, monospace">+ onInventoryChanged(</text>
-    <text x="16" y="71" font-size="10" font-family="Consolas, monospace">event: InventoryEvent): void</text>
-  </g>
-  <line x1="972" y1="501" x2="1015" y2="501" stroke="#1e40af" stroke-width="1.5" marker-start="url(#diamond)" marker-end="url(#arrow)"/>
-
-  <g transform="translate(682,690)">
-    <rect width="290" height="114" fill="#fff" stroke="#111827" stroke-width="1.4"/>
-    <rect width="290" height="28" fill="#fef3c7"/>
-    <text x="145" y="19" text-anchor="middle" font-size="11.5" font-weight="700" fill="#92400e">LowStockAlertObserver</text>
-    <text x="8" y="47" font-size="10" font-family="Consolas, monospace">- alerts: LowStockAlert[]</text>
-    <text x="8" y="64" font-size="10" font-family="Consolas, monospace">+ onInventoryChanged(event): void</text>
-    <text x="8" y="80" font-size="10" font-family="Consolas, monospace">+ syncFromProducts(products): void</text>
-    <text x="8" y="96" font-size="10" font-family="Consolas, monospace">+ getAlerts(): LowStockAlert[]</text>
-  </g>
-
-  <g transform="translate(1005,690)">
-    <rect width="290" height="114" fill="#fff" stroke="#111827" stroke-width="1.4"/>
-    <rect width="290" height="28" fill="#dbeafe"/>
-    <text x="145" y="19" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e3a8a">AuditLogObserver</text>
-    <text x="8" y="47" font-size="10" font-family="Consolas, monospace">- logger: SystemLogger</text>
-    <text x="8" y="64" font-size="10" font-family="Consolas, monospace">+ onInventoryChanged(event): void</text>
-    <text x="8" y="84" font-size="9.5" fill="#374151">Записывает AUDIT о движении склада</text>
-    <text x="8" y="99" font-size="9.5" fill="#374151">и WARN при низком остатке SKU</text>
-  </g>
-
-  <path d="M 827 690 L 827 672 L 1155 672 L 1155 544" fill="none" stroke="#1e40af" stroke-width="1.4" stroke-dasharray="5,3" marker-end="url(#inherit)"/>
-  <path d="M 1155 690 L 1155 544" fill="none" stroke="#1e40af" stroke-width="1.4" stroke-dasharray="5,3"/>
 </svg>
     </div>
     <div class="footer">

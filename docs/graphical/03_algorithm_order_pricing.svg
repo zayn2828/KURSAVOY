@@ -1,140 +1,139 @@
-<svg viewBox="0 0 1320 830" width="1320" height="830" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
+<svg viewBox="0 0 1320 820" width="1320" height="820" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, Arial, sans-serif">
   <defs>
-    <marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
-      <path d="M 0 1 L 9 5 L 0 9 z" fill="#111827"/>
+    <marker id="fa" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M 0 1 L 9 5 L 0 9" fill="none" stroke="#0f172a" stroke-width="1.8"/>
     </marker>
   </defs>
 
-  <!-- Left Column Title -->
-  <text x="310" y="28" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">БЛОК 1. ОФОРМЛЕНИЕ ЗАКАЗА И 3-УРОВНЕВОЕ ЦЕНООБРАЗОВАНИЕ (Strategy)</text>
-  <!-- Right Column Title -->
-  <text x="980" y="28" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">БЛОК 2. ПОДТВЕРЖДЕНИЕ ОПЕРАТОРОМ И СПИСАНИЕ СКЛАДА (Observer)</text>
-  <line x1="655" y1="15" x2="655" y2="815" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6,4"/>
+  <line x1="660" y1="16" x2="660" y2="804" stroke="#cbd5e1" stroke-width="1.5" stroke-dasharray="6,6"/>
 
-  <!-- === LEFT FLOWCHART === -->
-  <!-- Start -->
-  <rect x="210" y="46" width="200" height="44" rx="22" fill="#111827"/>
-  <text x="310" y="73" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">НАЧАЛО</text>
-  <line x1="310" y1="90" x2="310" y2="116" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
+  <!-- COLUMN 1 HEADER -->
+  <text x="330" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">1. ОФОРМЛЕНИЕ ЗАКАЗА И ЦЕНООБРАЗОВАНИЕ (Strategy)</text>
 
-  <!-- Input Parallelogram -->
-  <polygon points="150,116 500,116 470,170 120,170" fill="#fff7ed" stroke="#111827" stroke-width="1.6"/>
-  <text x="310" y="139" text-anchor="middle" font-size="11.5" font-weight="700">Ввод корзины (cart), типа клиента (B2C/B2B)</text>
-  <text x="310" y="156" text-anchor="middle" font-size="11">и контактных данных (email, телефон, ИНН)</text>
-  <line x1="310" y1="170" x2="310" y2="196" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
+  <!-- Start 1 -->
+  <rect x="230" y="56" width="200" height="44" rx="22" fill="#0f172a"/>
+  <text x="330" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">НАЧАЛО</text>
+  <line x1="330" y1="100" x2="330" y2="128" stroke="#0f172a" stroke-width="2" marker-end="url(#fa)"/>
+
+  <!-- I/O 1 (Parallelogram) -->
+  <polygon points="150,132 540,132 510,192 120,192" fill="#f8fafc" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="330" y="159" text-anchor="middle" font-size="14.5" font-weight="700">Ввод корзины и контактов</text>
+  <text x="330" y="180" text-anchor="middle" font-size="13" fill="#475569">Тип клиента (B2C / B2B), email, телефон</text>
+  <line x1="330" y1="192" x2="330" y2="224" stroke="#0f172a" stroke-width="2" marker-end="url(#fa)"/>
 
   <!-- Decision 1: Regex -->
-  <polygon points="310,196 475,244 310,292 145,244" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
-  <text x="310" y="239" text-anchor="middle" font-size="11.5" font-weight="700">Regex валидация</text>
-  <text x="310" y="256" text-anchor="middle" font-size="10.5">(email, phone, taxId) и остатки OK?</text>
+  <polygon points="330,228 475,286 330,344 185,286" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="330" y="282" text-anchor="middle" font-size="14.5" font-weight="700">Regex-валидация</text>
+  <text x="330" y="302" text-anchor="middle" font-size="13.5" fill="#475569">и остатки ОК?</text>
 
   <!-- No branch -->
-  <line x1="475" y1="244" x2="520" y2="244" stroke="#dc2626" stroke-width="1.6" marker-end="url(#fa)"/>
-  <text x="492" y="236" font-size="11" font-weight="700" fill="#dc2626">Нет</text>
-  <rect x="520" y="212" width="122" height="64" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
-  <text x="581" y="234" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991b1b">Запись WARN</text>
-  <text x="581" y="250" text-anchor="middle" font-size="10" fill="#991b1b">в SystemLogger</text>
-  <text x="581" y="264" text-anchor="middle" font-size="10" fill="#991b1b">HTTP 400 Error</text>
+  <line x1="475" y1="286" x2="520" y2="286" stroke="#dc2626" stroke-width="2" marker-end="url(#fa)"/>
+  <text x="492" y="276" font-size="13" font-weight="700" fill="#dc2626">Нет</text>
+  <rect x="524" y="256" width="118" height="60" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="583" y="282" text-anchor="middle" font-size="13.5" font-weight="700" fill="#991b1b">Ошибка</text>
+  <text x="583" y="302" text-anchor="middle" font-size="12.5" fill="#7f1d1d">HTTP 400 + лог</text>
 
   <!-- Yes branch -->
-  <line x1="310" y1="292" x2="310" y2="322" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
-  <text x="322" y="311" font-size="11" font-weight="700" fill="#166534">Да</text>
+  <line x1="330" y1="344" x2="330" y2="380" stroke="#0f172a" stroke-width="2" marker-end="url(#fa)"/>
+  <text x="344" y="366" font-size="13.5" font-weight="700" fill="#16a34a">Да</text>
 
-  <!-- Decision 2: Strategy selection -->
-  <polygon points="310,322 485,374 310,426 135,374" fill="#f0fdf4" stroke="#166534" stroke-width="1.6"/>
-  <text x="310" y="369" text-anchor="middle" font-size="11.5" font-weight="700">Клиент B2B или в корзине</text>
-  <text x="310" y="386" text-anchor="middle" font-size="11">есть позиция ≥ 10 упак.?</text>
+  <!-- Decision 2: Strategy -->
+  <polygon points="330,384 490,444 330,504 170,444" fill="#dcfce7" stroke="#16a34a" stroke-width="2"/>
+  <text x="330" y="440" text-anchor="middle" font-size="14.5" font-weight="700">Клиент B2B или</text>
+  <text x="330" y="460" text-anchor="middle" font-size="14" fill="#166534">партия ≥ 10 упак.?</text>
 
-  <!-- Yes -> WholesalePricingStrategy -->
-  <path d="M 485 374 L 545 374 L 545 452" fill="none" stroke="#166534" stroke-width="1.6" marker-end="url(#fa)"/>
-  <text x="502" y="366" font-size="11" font-weight="700" fill="#166534">Да</text>
-  <rect x="330" y="452" width="305" height="92" fill="#fff7ed" stroke="#ea580c" stroke-width="1.6"/>
-  <text x="482" y="472" text-anchor="middle" font-size="11.5" font-weight="700" fill="#9a3412">WholesalePricingStrategy</text>
-  <text x="482" y="490" text-anchor="middle" font-size="10.5">• 10–49 уп. → Tier 1 (wholesalePrice)</text>
-  <text x="482" y="506" text-anchor="middle" font-size="10.5">• 50+ уп. → Tier 2 (wholesaleTier2Price)</text>
-  <text x="482" y="523" text-anchor="middle" font-size="10.5">• Для B2B доп. скидка −5% (контракт)</text>
+  <!-- Left: Retail -->
+  <path d="M 170 444 L 132 444 L 132 528" stroke="#0f172a" stroke-width="2" fill="none" marker-end="url(#fa)"/>
+  <text x="148" y="434" font-size="13" font-weight="700">Нет</text>
+  <rect x="30" y="532" width="244" height="82" rx="6" fill="#ffffff" stroke="#334155" stroke-width="1.8"/>
+  <text x="152" y="560" text-anchor="middle" font-size="14.5" font-weight="700">RetailPricingStrategy</text>
+  <text x="152" y="584" text-anchor="middle" font-size="13.5" fill="#475569">Розничная цена (1–9 уп.)</text>
+  <text x="152" y="604" text-anchor="middle" font-size="13" fill="#64748b">Без оптовой скидки</text>
 
-  <!-- No -> RetailPricingStrategy -->
-  <path d="M 135 374 L 105 374 L 105 452" fill="none" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
-  <text x="108" y="366" font-size="11" font-weight="700">Нет</text>
-  <rect x="24" y="452" width="275" height="92" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
-  <text x="161" y="476" text-anchor="middle" font-size="11.5" font-weight="700">RetailPricingStrategy</text>
-  <text x="161" y="496" text-anchor="middle" font-size="10.5">• 1–9 уп. → розничная цена</text>
-  <text x="161" y="514" text-anchor="middle" font-size="10.5">(retailPrice без опт. скидки)</text>
+  <!-- Right: Wholesale -->
+  <path d="M 490 444 L 516 444 L 516 528" stroke="#ea580c" stroke-width="2" fill="none" marker-end="url(#fa)"/>
+  <text x="498" y="434" font-size="13" font-weight="700" fill="#ea580c">Да</text>
+  <rect x="366" y="532" width="268" height="82" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="500" y="560" text-anchor="middle" font-size="14.5" font-weight="700" fill="#9a3412">WholesalePricingStrategy</text>
+  <text x="500" y="584" text-anchor="middle" font-size="13.5" fill="#334155">Tier 1 (10+) / Tier 2 (50+)</text>
+  <text x="500" y="604" text-anchor="middle" font-size="13" font-weight="600" fill="#ea580c">+ доп. скидка B2B −5%</text>
 
-  <!-- Merge to VAT & Order Creation -->
-  <path d="M 161 544 L 161 568 L 310 568 L 310 584" fill="none" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
-  <path d="M 482 544 L 482 568 L 310 568" fill="none" stroke="#111827" stroke-width="1.6"/>
+  <!-- Merge -->
+  <path d="M 152 614 L 152 642 L 500 642 L 500 614" stroke="#0f172a" stroke-width="2" fill="none"/>
+  <line x1="330" y1="642" x2="330" y2="664" stroke="#0f172a" stroke-width="2" marker-end="url(#fa)"/>
 
-  <rect x="90" y="584" width="440" height="62" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
-  <text x="310" y="606" text-anchor="middle" font-size="11.5" font-weight="700">Расчёт subtotal, НДС (vatRate из app.config.json = 20%), total</text>
-  <text x="310" y="625" text-anchor="middle" font-size="11">Создание экземпляра Order (статус PENDING, номер счёта INV-TTZ)</text>
-  <line x1="310" y1="646" x2="310" y2="672" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
+  <!-- Save Order -->
+  <rect x="115" y="668" width="430" height="66" rx="6" fill="#f8fafc" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="330" y="696" text-anchor="middle" font-size="14.5" font-weight="700">Расчёт НДС 20% и сохранение Order (PENDING)</text>
+  <text x="330" y="718" text-anchor="middle" font-size="13" fill="#475569">Запись в data/store.json и AUDIT в data/system.log</text>
+  <line x1="330" y1="734" x2="330" y2="758" stroke="#0f172a" stroke-width="2" marker-end="url(#fa)"/>
 
-  <rect x="115" y="672" width="390" height="58" fill="#f8fafc" stroke="#111827" stroke-width="1.6"/>
-  <text x="310" y="695" text-anchor="middle" font-size="11.5" font-weight="700">Запись AUDIT в SystemLogger → persist()</text>
-  <text x="310" y="714" text-anchor="middle" font-size="10.5">Сохранение в data/store.json и data/system.log</text>
-  <line x1="310" y1="730" x2="310" y2="758" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
+  <!-- End 1 -->
+  <rect x="230" y="762" width="200" height="44" rx="22" fill="#0f172a"/>
+  <text x="330" y="790" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">КОНЕЦ (HTTP 201)</text>
 
-  <rect x="200" y="758" width="220" height="44" rx="22" fill="#111827"/>
-  <text x="310" y="785" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">КОНЕЦ (HTTP 201)</text>
 
-  <!-- === RIGHT FLOWCHART === -->
-  <rect x="885" y="46" width="200" height="44" rx="22" fill="#111827"/>
-  <text x="985" y="73" text-anchor="middle" font-size="13" font-weight="700" fill="#fff">НАЧАЛО</text>
-  <line x1="985" y1="90" x2="985" y2="116" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
+  <!-- COLUMN 2 HEADER -->
+  <text x="990" y="34" text-anchor="middle" font-size="16" font-weight="700" fill="#0f172a">2. ПОДТВЕРЖДЕНИЕ И СПИСАНИЕ СКЛАДА (Observer)</text>
 
-  <polygon points="825,116 1175,116 1145,168 795,168" fill="#eff6ff" stroke="#111827" stroke-width="1.6"/>
-  <text x="985" y="139" text-anchor="middle" font-size="11.5" font-weight="700">Запрос администратора (localhost:3001)</text>
-  <text x="985" y="156" text-anchor="middle" font-size="10.5">POST /api/admin/orders/:id/confirm + Bearer Token</text>
-  <line x1="985" y1="168" x2="985" y2="196" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
+  <!-- Start 2 -->
+  <rect x="890" y="56" width="200" height="44" rx="22" fill="#0f172a"/>
+  <text x="990" y="84" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">НАЧАЛО</text>
+  <line x1="990" y1="100" x2="990" y2="128" stroke="#0f172a" stroke-width="2" marker-end="url(#fa)"/>
 
-  <polygon points="985,196 1160,246 985,296 810,246" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
-  <text x="985" y="241" text-anchor="middle" font-size="11.5" font-weight="700">Статус PENDING и остатка</text>
-  <text x="985" y="258" text-anchor="middle" font-size="10.5">хватает по всем позициям?</text>
+  <!-- I/O 2 -->
+  <polygon points="810,132 1200,132 1170,192 780,192" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.8"/>
+  <text x="990" y="159" text-anchor="middle" font-size="14.5" font-weight="700" fill="#1e3a8a">Запрос оператора (127.0.0.1:3001)</text>
+  <text x="990" y="180" text-anchor="middle" font-size="13" font-family="Consolas, monospace" fill="#334155">POST /api/admin/orders/:id/confirm</text>
+  <line x1="990" y1="192" x2="990" y2="224" stroke="#0f172a" stroke-width="2" marker-end="url(#fa)"/>
 
-  <line x1="1160" y1="246" x2="1192" y2="246" stroke="#dc2626" stroke-width="1.6" marker-end="url(#fa)"/>
-  <text x="1164" y="238" font-size="10.5" font-weight="700" fill="#dc2626">Нет</text>
-  <rect x="1192" y="214" width="118" height="64" fill="#fef2f2" stroke="#dc2626" stroke-width="1.5"/>
-  <text x="1251" y="236" text-anchor="middle" font-size="10.5" font-weight="700" fill="#991b1b">Отказ без</text>
-  <text x="1251" y="251" text-anchor="middle" font-size="10" fill="#991b1b">изменения</text>
-  <text x="1251" y="266" text-anchor="middle" font-size="10" fill="#991b1b">склада (400)</text>
+  <!-- Decision 3: Stock Check -->
+  <polygon points="990,228 1140,286 990,344 840,286" fill="#eff6ff" stroke="#1d4ed8" stroke-width="2"/>
+  <text x="990" y="282" text-anchor="middle" font-size="14.5" font-weight="700">Статус PENDING и</text>
+  <text x="990" y="302" text-anchor="middle" font-size="13.5" fill="#1e3a8a">остатков хватает?</text>
 
-  <line x1="985" y1="296" x2="985" y2="326" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
-  <text x="996" y="315" font-size="11" font-weight="700" fill="#166534">Да</text>
+  <!-- No branch -->
+  <line x1="1140" y1="286" x2="1178" y2="286" stroke="#dc2626" stroke-width="2" marker-end="url(#fa)"/>
+  <text x="1152" y="276" font-size="13" font-weight="700" fill="#dc2626">Нет</text>
+  <rect x="1182" y="256" width="122" height="60" rx="6" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>
+  <text x="1243" y="282" text-anchor="middle" font-size="13.5" font-weight="700" fill="#991b1b">Отказ (400)</text>
+  <text x="1243" y="302" text-anchor="middle" font-size="12" fill="#7f1d1d">Склад не изменён</text>
 
-  <!-- Loop block -->
-  <polygon points="785,326 1185,326 1205,346 1205,376 765,376 765,346" fill="#dbeafe" stroke="#1e40af" stroke-width="1.6"/>
-  <text x="985" y="356" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e3a8a">Цикл по позициям: для каждого item в order.items</text>
-  <line x1="985" y1="376" x2="985" y2="400" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
+  <!-- Yes branch -->
+  <line x1="990" y1="344" x2="990" y2="378" stroke="#0f172a" stroke-width="2" marker-end="url(#fa)"/>
+  <text x="1004" y="366" font-size="13.5" font-weight="700" fill="#16a34a">Да</text>
 
-  <rect x="775" y="400" width="420" height="58" fill="#ffffff" stroke="#111827" stroke-width="1.6"/>
-  <text x="985" y="422" text-anchor="middle" font-size="11.5" font-weight="700">product.deductStock(item.packs)</text>
-  <text x="985" y="442" text-anchor="middle" font-size="10.5">repo.notify(STOCK_DEDUCTED) → все наблюдатели</text>
-  <line x1="985" y1="458" x2="985" y2="486" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
+  <!-- Process: Deduct stock -->
+  <rect x="780" y="382" width="420" height="68" rx="6" fill="#ffffff" stroke="#0f172a" stroke-width="1.8"/>
+  <text x="990" y="410" text-anchor="middle" font-size="14.5" font-weight="700">Атомарное списание по всем позициям</text>
+  <text x="990" y="434" text-anchor="middle" font-size="13" font-family="Consolas, monospace" fill="#334155">product.deductStock() → notify(Observers)</text>
+  <line x1="990" y1="450" x2="990" y2="480" stroke="#0f172a" stroke-width="2" marker-end="url(#fa)"/>
 
-  <!-- Decision: Low stock -->
-  <polygon points="985,486 1150,532 985,578 820,532" fill="#fef3c7" stroke="#b45309" stroke-width="1.6"/>
-  <text x="985" y="527" text-anchor="middle" font-size="11.5" font-weight="700">stockCount ≤</text>
-  <text x="985" y="544" text-anchor="middle" font-size="11">lowStockThreshold?</text>
+  <!-- Decision 4: Low stock? -->
+  <polygon points="990,484 1140,536 990,588 840,536" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+  <text x="990" y="532" text-anchor="middle" font-size="14.5" font-weight="700">Остаток ≤ порога</text>
+  <text x="990" y="552" text-anchor="middle" font-size="13" font-family="Consolas, monospace" fill="#92400e">lowStockThreshold?</text>
 
-  <path d="M 1150 532 L 1220 532 L 1220 606 L 1070 606" fill="none" stroke="#b45309" stroke-width="1.6" marker-end="url(#fa)"/>
-  <text x="1164" y="524" font-size="11" font-weight="700" fill="#b45309">Да</text>
+  <!-- Yes: Observer alert -->
+  <line x1="990" y1="588" x2="990" y2="612" stroke="#d97706" stroke-width="2" marker-end="url(#fa)"/>
+  <text x="1004" y="605" font-size="13" font-weight="700" fill="#d97706">Да</text>
+  <rect x="780" y="616" width="420" height="54" rx="6" fill="#fff7ed" stroke="#ea580c" stroke-width="2"/>
+  <text x="990" y="640" text-anchor="middle" font-size="14" font-weight="700" fill="#9a3412">LowStockAlertObserver + AuditLogObserver</text>
+  <text x="990" y="660" text-anchor="middle" font-size="13" fill="#475569">Баннер низкого остатка и запись WARN в лог</text>
 
-  <rect x="765" y="592" width="305" height="60" fill="#fffbeb" stroke="#b45309" stroke-width="1.5"/>
-  <text x="917" y="613" text-anchor="middle" font-size="11" font-weight="700" fill="#92400e">LowStockAlertObserver + AuditLogObserver</text>
-  <text x="917" y="631" text-anchor="middle" font-size="10">Генерация ALERT-SKU и запись WARN в лог</text>
+  <!-- No bypass -->
+  <path d="M 840 536 L 732 536 L 732 710 L 776 710" stroke="#0f172a" stroke-width="1.8" fill="none" marker-end="url(#fa)"/>
+  <text x="774" y="526" font-size="13" font-weight="700">Нет</text>
 
-  <path d="M 820 532 L 730 532 L 730 676 L 985 676" fill="none" stroke="#111827" stroke-width="1.5"/>
-  <text x="772" y="524" font-size="11" font-weight="700">Нет</text>
-  <line x1="917" y1="652" x2="917" y2="676" stroke="#111827" stroke-width="1.5"/>
-  <line x1="985" y1="676" x2="985" y2="692" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
+  <line x1="990" y1="670" x2="990" y2="684" stroke="#0f172a" stroke-width="2" marker-end="url(#fa)"/>
 
-  <rect x="780" y="692" width="410" height="48" fill="#f0fdf4" stroke="#166534" stroke-width="1.6"/>
-  <text x="985" y="713" text-anchor="middle" font-size="11.5" font-weight="700" fill="#166534">order.confirm() → статус CONFIRMED</text>
-  <text x="985" y="731" text-anchor="middle" font-size="10.5">Синхронизация data/store.json и data/system.log</text>
-  <line x1="985" y1="740" x2="985" y2="758" stroke="#111827" stroke-width="1.6" marker-end="url(#fa)"/>
+  <!-- Confirmed -->
+  <rect x="780" y="688" width="420" height="52" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.8"/>
+  <text x="990" y="712" text-anchor="middle" font-size="14.5" font-weight="700" fill="#166534">order.confirm() → статус CONFIRMED</text>
+  <text x="990" y="732" text-anchor="middle" font-size="13" fill="#15803d">Сохранение store.json и system.log</text>
+  <line x1="990" y1="740" x2="990" y2="758" stroke="#0f172a" stroke-width="2" marker-end="url(#fa)"/>
 
-  <rect x="875" y="758" width="220" height="44" rx="22" fill="#111827"/>
-  <text x="985" y="785" text-anchor="middle" font-size="12.5" font-weight="700" fill="#fff">КОНЕЦ (HTTP 200)</text>
+  <!-- End 2 -->
+  <rect x="890" y="762" width="200" height="44" rx="22" fill="#0f172a"/>
+  <text x="990" y="790" text-anchor="middle" font-size="15" font-weight="700" fill="#ffffff">КОНЕЦ (HTTP 200)</text>
 </svg>

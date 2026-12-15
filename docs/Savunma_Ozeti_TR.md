@@ -46,3 +46,27 @@ Bu dosya yalnızca **senin savunmaya hızlı hazırlanman** için Türkçe hazı
 ### Soru 7: Birim testler (Unit tests) neyi test ediyor?
 - **Rusça kısa cevap:**
   > «В `src/core/__tests__/core.test.ts` написано 9 автоматических тестов на базе `node:test`. Они проверяют ООП, каталог, переходы статусов заказа, 3-уровневую стратегию цен, списание склада и алерты, Regex, JSON и TTNZ Binary с проверкой порчи байта, внешние ресурсы и `Intl`-форматтеры. Все 9 тестов проходят командой `npm test`.»
+
+---
+
+## 3. VS Code Savunma Hızlı Kod Navigasyonu (`Ctrl+P` Dosya / `Ctrl+G` Satır)
+
+Hoca savunmada *"Kodu aç göster"* dediğinde VS Code'da **`Ctrl+P`** ile dosya adını, **`Ctrl+G`** ile satır numarasını yazıp saniyesinde açabilirsin:
+
+| Hoca Konusu | VS Code Dosyası | Satır | Göstereceğin Yer |
+|---|---|---|---|
+| **OOP (Soyutlama, Kapsülleme, Kalıtım, Çok Biçimlilik)** | `src/core/models/User.ts` | `12` | `abstract class BaseUser`, `private` alanlar ve 5 rol alt sınıfı |
+| **OOP Ürünler & Factory Deseni** | `src/core/models/Product.ts` | `13` / `302` | `abstract class BaseProduct` (`_stockCount`) ve `ProductFactory.create()` |
+| **Sipariş Yaşam Döngüsü** | `src/core/models/Order.ts` | `1` | `PENDING → CONFIRMED → SHIPPED / CANCELLED` geçiş korumaları |
+| **Strategy Deseni (3 Kademeli Fiyat)** | `src/core/patterns/PricingStrategy.ts` | `12` / `131` | `PricingStrategy`, `RetailPricingStrategy`, `WholesalePricingStrategy`, `PricingContext` |
+| **Repository & Observer Desenleri** | `src/core/patterns/InventoryRepository.ts` | `29` / `158` | `InventoryObserver`, `LowStockAlertObserver`, `AuditLogObserver`, `InventoryRepository` |
+| **JSDoc & HTML Dokümantasyon** | `scripts/generate-docs.mjs` & `docs/api/index.html` | `1` | `npm run docs` → 56 sembollü otomatik HTML API dokümantasyonu |
+| **Uygulama Kaynakları (`resources/`)** | `resources/config/app.config.json` | `1` | Portlar (`3000/3001`), KDV (`0.2`), 3 kademeli eşikler + `resources/icons/titanz-mark.svg` |
+| **Özel Kütüphane (`@titanz/core`)** | `packages/titanz-core/package.json` | `1` | Bağımlılıksız iş mantığı kütüphanesi + `scripts/build-package.mjs` (`npm run package:dist`) |
+| **Loglama (`SystemLogger`)** | `src/core/logging/Logger.ts` | `10` | `INFO/WARN/ERROR/AUDIT` seviyeleri + `server/storeService.ts` (`data/system.log`) |
+| **Binary (`TTNZ`) & JSON Serileştirme** | `src/core/serialization/StoreSerializer.ts` | `58` / `93` | 14-bayt Big-Endian `TTNZ` başlığı + FNV-1a 32-bit checksum doğrulama |
+| **Yerelleştirme & `Intl` Formatlama** | `src/core/i18n/formatters.ts` | `1` | `Intl.NumberFormat` / `Intl.DateTimeFormat` (`en-US`, `tr-TR`, `ru-RU`) + `resources/i18n/*.json` |
+| **Regex Doğrulama** | `src/core/validation/validators.ts` | `10` | `email`, `phone` (+normalizasyon), `taxId`, `sku` düzenli ifadeleri |
+| **Çift Port Güvenlik & İzolasyon** | `server.ts` & `server/auth.ts` | `55` / `164` | `:3000` portunda `/admin` → HTTP 403; `:3001` portunda `requireLoopback` + `scrypt` |
+| **Docker & Konteynerleştirme** | `Dockerfile` & `docker-compose.yml` | `1` | Çok aşamalı `node:22-alpine` build + `127.0.0.1:3001` izolasyonu |
+| **Unit Testler (9/9)** | `src/core/__tests__/core.test.ts` | `1` | `npm test` — 9 otomatik test (tüm modüller + FNV-1a bozulma testi + `Intl`) |

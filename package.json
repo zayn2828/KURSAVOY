@@ -9,6 +9,7 @@
     "preview": "NODE_ENV=production tsx server.ts",
     "start": "NODE_ENV=production tsx server.ts",
     "test": "tsx --test src/core/__tests__/core.test.ts",
+    "docs": "node scripts/generate-docs.mjs",
     "package:dist": "node scripts/build-package.mjs",
     "clean": "rm -rf dist release packages/titanz-core/dist server.js",
     "lint": "tsc --noEmit"

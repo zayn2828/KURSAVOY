@@ -1,0 +1,617 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>@titanz/core — JSDoc API Reference</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: 'Segoe UI', system-ui, sans-serif; background: #0f1117; color: #e5e7eb; display: flex; min-height: 100vh; }
+  aside { width: 290px; background: #161922; border-right: 1px solid #262b38; padding: 18px 14px; flex-shrink: 0; }
+  .brand { font-size: 16px; font-weight: 800; color: #ffffff; margin-bottom: 4px; }
+  .brand span { color: #f97316; }
+  .sub { font-size: 11px; color: #9ca3af; font-family: Consolas, monospace; margin-bottom: 16px; }
+  .nav-group { font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.6px; color: #6b7280; margin: 14px 0 6px; }
+  .nav-item { display: flex; align-items: center; gap: 8px; padding: 5px 8px; border-radius: 5px; font-size: 12.5px; color: #d1d5db; text-decoration: none; }
+  .nav-item:hover { background: #1f2430; color: #ffffff; }
+  .badge { width: 18px; height: 18px; border-radius: 4px; font-size: 10.5px; font-weight: 700; font-family: Consolas, monospace; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .b-class { background: #1e3a8a; color: #93c5fd; }
+  .b-iface { background: #14532d; color: #86efac; }
+  .b-enum { background: #78350f; color: #fde68a; }
+  .b-fn { background: #581c87; color: #e9d5ff; }
+  .b-var { background: #374151; color: #d1d5db; }
+  main { flex: 1; padding: 28px 36px; max-width: 1080px; }
+  h1 { font-size: 26px; font-weight: 800; color: #ffffff; margin-bottom: 6px; }
+  .lead { color: #9ca3af; font-size: 14px; line-height: 1.6; margin-bottom: 22px; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 24px; }
+  .stat { background: #161922; border: 1px solid #262b38; border-radius: 8px; padding: 12px 14px; }
+  .stat-v { font-size: 20px; font-weight: 800; font-family: Consolas, monospace; color: #fb923c; }
+  .stat-k { font-size: 11px; color: #9ca3af; margin-top: 2px; }
+  .card { background: #161922; border: 1px solid #262b38; border-radius: 8px; padding: 14px 18px; margin-bottom: 12px; }
+  .card-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-bottom: 6px; }
+  .sym-name { font-size: 15px; font-weight: 700; color: #ffffff; display: flex; align-items: center; gap: 8px; }
+  .sym-file { font-size: 11px; font-family: Consolas, monospace; color: #9ca3af; }
+  .sig { font-family: Consolas, monospace; font-size: 12px; color: #fb923c; background: #0f1117; padding: 6px 10px; border-radius: 5px; margin-bottom: 8px; border: 1px solid #262b38; }
+  .desc { font-size: 13px; color: #d1d5db; line-height: 1.5; }
+  .tags { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 6px; }
+  .tag { font-family: Consolas, monospace; font-size: 11px; color: #93c5fd; background: #1e293b; padding: 2px 7px; border-radius: 4px; }
+</style>
+</head>
+<body>
+  <aside>
+    <div class="brand">Titanz <span>Ambalaj</span></div>
+    <div class="sub">@titanz/core v1.0.0 · JSDoc</div>
+    <div class="nav-group">Exported Symbols (56)</div>
+    <a class="nav-item" href="#sym-STORE_IMAGES"><span class="badge b-var">V</span><span>STORE_IMAGES</span></a>
+    <a class="nav-item" href="#sym-createDemoUsers"><span class="badge b-fn">F</span><span>createDemoUsers</span></a>
+    <a class="nav-item" href="#sym-INITIAL_PRODUCTS"><span class="badge b-var">V</span><span>INITIAL_PRODUCTS</span></a>
+    <a class="nav-item" href="#sym-INITIAL_ORDERS"><span class="badge b-var">V</span><span>INITIAL_ORDERS</span></a>
+    <a class="nav-item" href="#sym-INITIAL_LOGS"><span class="badge b-var">V</span><span>INITIAL_LOGS</span></a>
+    <a class="nav-item" href="#sym-getLocaleTag"><span class="badge b-fn">F</span><span>getLocaleTag</span></a>
+    <a class="nav-item" href="#sym-formatCurrency"><span class="badge b-fn">F</span><span>formatCurrency</span></a>
+    <a class="nav-item" href="#sym-formatNumber"><span class="badge b-fn">F</span><span>formatNumber</span></a>
+    <a class="nav-item" href="#sym-formatDate"><span class="badge b-fn">F</span><span>formatDate</span></a>
+    <a class="nav-item" href="#sym-SystemLogger"><span class="badge b-class">C</span><span>SystemLogger</span></a>
+    <a class="nav-item" href="#sym-Order"><span class="badge b-class">C</span><span>Order</span></a>
+    <a class="nav-item" href="#sym-BaseProduct"><span class="badge b-class">C</span><span>BaseProduct</span></a>
+    <a class="nav-item" href="#sym-FoodContainerProduct"><span class="badge b-class">C</span><span>FoodContainerProduct</span></a>
+    <a class="nav-item" href="#sym-BeverageCupProduct"><span class="badge b-class">C</span><span>BeverageCupProduct</span></a>
+    <a class="nav-item" href="#sym-MedicalHygieneProduct"><span class="badge b-class">C</span><span>MedicalHygieneProduct</span></a>
+    <a class="nav-item" href="#sym-PackagingSupplyProduct"><span class="badge b-class">C</span><span>PackagingSupplyProduct</span></a>
+    <a class="nav-item" href="#sym-ProductFactory"><span class="badge b-class">C</span><span>ProductFactory</span></a>
+    <a class="nav-item" href="#sym-BaseUser"><span class="badge b-class">C</span><span>BaseUser</span></a>
+    <a class="nav-item" href="#sym-RetailCustomer"><span class="badge b-class">C</span><span>RetailCustomer</span></a>
+    <a class="nav-item" href="#sym-WholesaleCustomer"><span class="badge b-class">C</span><span>WholesaleCustomer</span></a>
+    <a class="nav-item" href="#sym-OperatorUser"><span class="badge b-class">C</span><span>OperatorUser</span></a>
+    <a class="nav-item" href="#sym-WarehouseManagerUser"><span class="badge b-class">C</span><span>WarehouseManagerUser</span></a>
+    <a class="nav-item" href="#sym-AdminUser"><span class="badge b-class">C</span><span>AdminUser</span></a>
+    <a class="nav-item" href="#sym-InventoryEvent"><span class="badge b-iface">I</span><span>InventoryEvent</span></a>
+    <a class="nav-item" href="#sym-InventoryObserver"><span class="badge b-iface">I</span><span>InventoryObserver</span></a>
+    <a class="nav-item" href="#sym-LowStockAlertObserver"><span class="badge b-class">C</span><span>LowStockAlertObserver</span></a>
+    <a class="nav-item" href="#sym-AuditLogObserver"><span class="badge b-class">C</span><span>AuditLogObserver</span></a>
+    <a class="nav-item" href="#sym-InventoryRepository"><span class="badge b-class">C</span><span>InventoryRepository</span></a>
+    <a class="nav-item" href="#sym-PricingStrategy"><span class="badge b-iface">I</span><span>PricingStrategy</span></a>
+    <a class="nav-item" href="#sym-RetailPricingStrategy"><span class="badge b-class">C</span><span>RetailPricingStrategy</span></a>
+    <a class="nav-item" href="#sym-WholesalePricingStrategy"><span class="badge b-class">C</span><span>WholesalePricingStrategy</span></a>
+    <a class="nav-item" href="#sym-PricingContext"><span class="badge b-class">C</span><span>PricingContext</span></a>
+    <a class="nav-item" href="#sym-Language"><span class="badge b-enum">E</span><span>Language</span></a>
+    <a class="nav-item" href="#sym-UserRole"><span class="badge b-enum">E</span><span>UserRole</span></a>
+    <a class="nav-item" href="#sym-ProductCategory"><span class="badge b-enum">E</span><span>ProductCategory</span></a>
+    <a class="nav-item" href="#sym-OrderStatus"><span class="badge b-enum">E</span><span>OrderStatus</span></a>
+    <a class="nav-item" href="#sym-PaymentMethod"><span class="badge b-enum">E</span><span>PaymentMethod</span></a>
+    <a class="nav-item" href="#sym-LogLevel"><span class="badge b-enum">E</span><span>LogLevel</span></a>
+    <a class="nav-item" href="#sym-LocalizedText"><span class="badge b-iface">I</span><span>LocalizedText</span></a>
+    <a class="nav-item" href="#sym-PricingTierInfo"><span class="badge b-iface">I</span><span>PricingTierInfo</span></a>
+    <a class="nav-item" href="#sym-ProductDTO"><span class="badge b-iface">I</span><span>ProductDTO</span></a>
+    <a class="nav-item" href="#sym-CartItem"><span class="badge b-iface">I</span><span>CartItem</span></a>
+    <a class="nav-item" href="#sym-PricedLineItem"><span class="badge b-iface">I</span><span>PricedLineItem</span></a>
+    <a class="nav-item" href="#sym-PricingSummary"><span class="badge b-iface">I</span><span>PricingSummary</span></a>
+    <a class="nav-item" href="#sym-OrderCustomerDetails"><span class="badge b-iface">I</span><span>OrderCustomerDetails</span></a>
+    <a class="nav-item" href="#sym-OrderRecord"><span class="badge b-iface">I</span><span>OrderRecord</span></a>
+    <a class="nav-item" href="#sym-LowStockAlert"><span class="badge b-iface">I</span><span>LowStockAlert</span></a>
+    <a class="nav-item" href="#sym-LogEntry"><span class="badge b-iface">I</span><span>LogEntry</span></a>
+    <a class="nav-item" href="#sym-StoreSnapshot"><span class="badge b-iface">I</span><span>StoreSnapshot</span></a>
+    <a class="nav-item" href="#sym-VALIDATION_PATTERNS"><span class="badge b-var">V</span><span>VALIDATION_PATTERNS</span></a>
+    <a class="nav-item" href="#sym-ValidationResult"><span class="badge b-iface">I</span><span>ValidationResult</span></a>
+    <a class="nav-item" href="#sym-normalizePhoneInput"><span class="badge b-fn">F</span><span>normalizePhoneInput</span></a>
+    <a class="nav-item" href="#sym-validateEmail"><span class="badge b-fn">F</span><span>validateEmail</span></a>
+    <a class="nav-item" href="#sym-validatePhone"><span class="badge b-fn">F</span><span>validatePhone</span></a>
+    <a class="nav-item" href="#sym-validateTaxId"><span class="badge b-fn">F</span><span>validateTaxId</span></a>
+    <a class="nav-item" href="#sym-validateSku"><span class="badge b-fn">F</span><span>validateSku</span></a>
+  </aside>
+  <main>
+    <h1>@titanz/core — API Documentation</h1>
+    <p class="lead">Auto-generated technical reference from JSDoc annotations in <code>src/core/</code> (OOP User &amp; Product models, Order aggregate, Strategy/Factory/Repository/Observer patterns, Regex validators, Intl i18n formatters, SystemLogger, and StoreSerializer).</p>
+    <div class="stats">
+      <div class="stat"><div class="stat-v">10</div><div class="stat-k">Documented Modules</div></div>
+      <div class="stat"><div class="stat-v">56</div><div class="stat-k">Exported Symbols</div></div>
+      <div class="stat"><div class="stat-v">4 OOP / 4 GoF</div><div class="stat-k">Design Patterns</div></div>
+      <div class="stat"><div class="stat-v">9 / 9</div><div class="stat-k">Unit Tests Passed</div></div>
+    </div>
+    <section class="card" id="sym-STORE_IMAGES">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-var">V</span>STORE_IMAGES</div>
+        <div class="sym-file">src/core/data/seedData.ts</div>
+      </div>
+      <div class="sig">export const STORE_IMAGES =</div>
+      <p class="desc">Static studio image URL registry shared across the Storefront and Local Admin Panel. Referenced as URL strings so Node.js (`tsx`) backend services never import binary `.jpg` files.</p>
+      
+    </section>
+    <section class="card" id="sym-createDemoUsers">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-fn">F</span>createDemoUsers</div>
+        <div class="sym-file">src/core/data/seedData.ts</div>
+      </div>
+      <div class="sig">export function createDemoUsers(): Record&lt;UserRole, BaseUser&gt;</div>
+      <p class="desc">Instantiates deterministic OOP actor personas for B2C, B2B, Operator, Warehouse, and Admin roles.</p>
+      <div class="tags"><span class="tag">@returns {Record&lt;UserRole, BaseUser&gt;} Map of role identifiers to concrete `BaseUser` subclasses.</span></div>
+    </section>
+    <section class="card" id="sym-INITIAL_PRODUCTS">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-var">V</span>INITIAL_PRODUCTS</div>
+        <div class="sym-file">src/core/data/seedData.ts</div>
+      </div>
+      <div class="sig">export const INITIAL_PRODUCTS: ProductDTO[] = [</div>
+      <p class="desc">Complete 26-SKU commercial disposable catalog spanning Food Containers, Cups &amp; Lids, Medical &amp; Protective Supplies, Hygiene &amp; Cleaning, Packaging &amp; Cutlery, and Trash Bags. Every Turkish (`tr`) string is strictly free of Russian/Cyrillic characters.</p>
+      
+    </section>
+    <section class="card" id="sym-INITIAL_ORDERS">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-var">V</span>INITIAL_ORDERS</div>
+        <div class="sym-file">src/core/data/seedData.ts</div>
+      </div>
+      <div class="sig">export const INITIAL_ORDERS: OrderRecord[] = [</div>
+      <p class="desc">Deterministic initial orders demonstrating confirmed B2B wholesale and pending B2C retail flows.</p>
+      
+    </section>
+    <section class="card" id="sym-INITIAL_LOGS">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-var">V</span>INITIAL_LOGS</div>
+        <div class="sym-file">src/core/data/seedData.ts</div>
+      </div>
+      <div class="sig">export const INITIAL_LOGS: LogEntry[] = [</div>
+      <p class="desc">Initial structured log entries surfaced in the Local Admin Panel on first boot.</p>
+      
+    </section>
+    <section class="card" id="sym-getLocaleTag">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-fn">F</span>getLocaleTag</div>
+        <div class="sym-file">src/core/i18n/formatters.ts</div>
+      </div>
+      <div class="sig">export function getLocaleTag(lang: Language): string</div>
+      <p class="desc">Regional Data Internationalization (i18n) Formatting Helpers for Titanz Ambalaj. Formats currency amounts, numbers, and ISO dates according to the active locale (`en-US`, `tr-TR`, `ru-RU`) using the standard ECMAScript `Intl` API. / const LOCALE_MAP: Record&lt;Language, string&gt; = {   [Language.EN]: 'en-US',   [Language.TR]: 'tr-TR',   [Language.RU]: 'ru-RU', }; /** Resolves the BCP 47 locale tag for an application language.</p>
+      <div class="tags"><span class="tag">@module @titanz/core/i18n</span><span class="tag">@param {Language} lang - Active UI language.</span><span class="tag">@returns {string} BCP 47 locale identifier (`en-US`, `tr-TR`, or `ru-RU`).</span></div>
+    </section>
+    <section class="card" id="sym-formatCurrency">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-fn">F</span>formatCurrency</div>
+        <div class="sym-file">src/core/i18n/formatters.ts</div>
+      </div>
+      <div class="sig">export function formatCurrency(</div>
+      <p class="desc">Formats a monetary value according to the active locale's grouping, decimal separator, and currency symbol placement rules.</p>
+      <div class="tags"><span class="tag">@param {number} amount - Monetary amount to format.</span><span class="tag">@param {Language} [lang=Language.EN] - Active UI language.</span><span class="tag">@param {string} [currency='USD'] - ISO 4217 currency code.</span><span class="tag">@returns {string} Locale-formatted currency string.</span></div>
+    </section>
+    <section class="card" id="sym-formatNumber">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-fn">F</span>formatNumber</div>
+        <div class="sym-file">src/core/i18n/formatters.ts</div>
+      </div>
+      <div class="sig">export function formatNumber(value: number, lang: Language = Language.EN): string</div>
+      <p class="desc">Formats a numeric quantity using the active locale's thousands and decimal separators.</p>
+      <div class="tags"><span class="tag">@param {number} value - Numeric value to format.</span><span class="tag">@param {Language} [lang=Language.EN] - Active UI language.</span><span class="tag">@returns {string} Locale-formatted number string.</span></div>
+    </section>
+    <section class="card" id="sym-formatDate">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-fn">F</span>formatDate</div>
+        <div class="sym-file">src/core/i18n/formatters.ts</div>
+      </div>
+      <div class="sig">export function formatDate(</div>
+      <p class="desc">Formats an ISO timestamp or `Date` object according to regional date (and optional time) conventions.</p>
+      <div class="tags"><span class="tag">@param {string | Date} value - ISO 8601 date string or `Date` instance.</span><span class="tag">@param {Language} [lang=Language.EN] - Active UI language.</span><span class="tag">@param {boolean} [includeTime=false] - Whether to include hours and minutes.</span><span class="tag">@returns {string} Locale-formatted date/time string, or the original string if invalid.</span></div>
+    </section>
+    <section class="card" id="sym-SystemLogger">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>SystemLogger</div>
+        <div class="sym-file">src/core/logging/Logger.ts</div>
+      </div>
+      <div class="sig">export class SystemLogger</div>
+      <p class="desc">Structured Application Logger for Titanz Ambalaj. Captures user actions, order confirmations, stock mutations, validation failures, and serialization events. Outputs structured lines to console and exports `.log` files.</p>
+      <div class="tags"><span class="tag">@class SystemLogger</span></div>
+    </section>
+    <section class="card" id="sym-Order">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>Order</div>
+        <div class="sym-file">src/core/models/Order.ts</div>
+      </div>
+      <div class="sig">export class Order</div>
+      <p class="desc">Encapsulated domain entity representing a B2C or B2B order. Enforces valid lifecycle state transitions (`PENDING -&gt; CONFIRMED -&gt; SHIPPED` or `CANCELLED`) and prevents invalid mutations.</p>
+      <div class="tags"><span class="tag">@class Order</span></div>
+    </section>
+    <section class="card" id="sym-BaseProduct">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>BaseProduct</div>
+        <div class="sym-file">src/core/models/Product.ts</div>
+      </div>
+      <div class="sig">export abstract class BaseProduct</div>
+      <p class="desc">Abstract base class for all disposable catalog products in Titanz Ambalaj. Demonstrates OOP Abstraction, Encapsulation (guarded stock mutations), Inheritance (concrete category subclasses), and Polymorphism (category-specific compliance standards and storage guidelines).</p>
+      <div class="tags"><span class="tag">@abstract</span><span class="tag">@class BaseProduct</span></div>
+    </section>
+    <section class="card" id="sym-FoodContainerProduct">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>FoodContainerProduct</div>
+        <div class="sym-file">src/core/models/Product.ts</div>
+      </div>
+      <div class="sig">export class FoodContainerProduct extends BaseProduct</div>
+      <p class="desc">Initializes a product instance from a serializable `ProductDTO`. Applies safe defaults for optional Tier 2 pricing and carton specs to retain backward compatibility with older snapshots. /   constructor(dto: ProductDTO) {     this.id = dto.id;     this.sku = dto.sku;     this.name = dto.name;     this.description = dto.description;     this.category = dto.category;     this.material = dto.material;     this.sizeVolume = dto.sizeVolume;     this.color = dto.color;     this.packQuantity = dto.packQuantity;     this.cartonQuantity = dto.cartonQuantity &amp;&amp; dto.cartonQuantity &gt; 0 ? dto.cartonQuantity : 10;     this.safetyRating = dto.safetyRating?.trim() || this.getDefaultSafetyRating();     this.retailPrice = dto.retailPrice;     this.wholesalePrice = dto.wholesalePrice;     this.wholesaleMinPacks = dto.wholesaleMinPacks &gt; 0 ? dto.wholesaleMinPacks : 10;     this.wholesaleTier2MinPacks =       dto.wholesaleTier2MinPacks &amp;&amp; dto.wholesaleTier2MinPacks &gt; this.wholesaleMinPacks         ? dto.wholesaleTier2MinPacks         : 50;     this.wholesaleTier2Price =       dto.wholesaleTier2Price &amp;&amp; dto.wholesaleTier2Price &gt; 0         ? dto.wholesaleTier2Price         : Number((dto.wholesalePrice * 0.88).toFixed(2));     this._stockCount = Math.max(0, dto.stockCount);     this.lowStockThreshold = Math.max(0, dto.lowStockThreshold);     this.imageUrl = dto.imageUrl;   }   /** Returns the current available stock measured in packs. /   public get stockCount(): number {     return this._stockCount;   }   /** Checks whether the product has reached or dropped below its reorder alert threshold. /   public isLowStock(): boolean {     return this._stockCount &lt;= this.lowStockThreshold;   }   /** Deducts confirmed order packs from available inventory. /   public deductStock(packs: number): void {     if (packs &lt;= 0) {       throw new Error('Deduction quantity must be positive');     }     if (packs &gt; this._stockCount) {       throw new Error(         `Insufficient stock for ${this.sku}: requested ${packs}, available ${this._stockCount}`       );     }     this._stockCount -= packs;   }   /** Increases warehouse inventory by a positive pack count. /   public restock(packs: number): void {     if (packs &lt;= 0) {       throw new Error('Restock quantity must be positive');     }     this._stockCount += packs;   }   /** Sets warehouse stock directly during a manual stocktake adjustment. /   public setStock(newCount: number): void {     if (newCount &lt; 0) {       throw new Error('Stock count cannot be negative');     }     this._stockCount = Math.floor(newCount);   }   /** Computes the 3-tier volume pricing schedule for this product (Retail 1-9, Wholesale Tier 1 10-49, Wholesale Tier 2 50+). /   public getPricingTiers(accountDiscountRate = 0): PricingTierInfo[] {     const tier1Min = this.wholesaleMinPacks;     const tier2Min = this.wholesaleTier2MinPacks;     const tier1Price = Number((this.wholesalePrice * (1 - accountDiscountRate)).toFixed(2));     const tier2Price = Number((this.wholesaleTier2Price * (1 - accountDiscountRate)).toFixed(2));     const calcSavings = (price: number): number =&gt; {       if (this.retailPrice &lt;= 0) return 0;       return Math.max(0, Math.round(((this.retailPrice - price) / this.retailPrice) * 100));     };     return [       {         tier: 'retail',         minPacks: 1,         maxPacks: Math.max(1, tier1Min - 1),         unitPrice: this.retailPrice,         savingsPercent: 0,       },       {         tier: 'wholesale',         minPacks: tier1Min,         maxPacks: Math.max(tier1Min, tier2Min - 1),         unitPrice: tier1Price,         savingsPercent: calcSavings(tier1Price),       },       {         tier: 'wholesale_tier2',         minPacks: tier2Min,         maxPacks: null,         unitPrice: tier2Price,         savingsPercent: calcSavings(tier2Price),       },     ];   }   /** Returns the regulatory compliance certification applicable to this product class. /   public abstract getComplianceStandard(): string;   /** Returns recommended warehouse storage guidelines for this product class. /   public abstract getStorageGuideline(): string;   /** Returns a category-appropriate fallback safety/temperature rating when omitted from a DTO. /   protected abstract getDefaultSafetyRating(): string;   /** Serializes the encapsulated product entity back into a plain `ProductDTO`. /   public toDTO(): ProductDTO {     return {       id: this.id,       sku: this.sku,       name: { ...this.name },       description: { ...this.description },       category: this.category,       material: this.material,       sizeVolume: this.sizeVolume,       color: this.color,       packQuantity: this.packQuantity,       cartonQuantity: this.cartonQuantity,       safetyRating: this.safetyRating,       retailPrice: this.retailPrice,       wholesalePrice: this.wholesalePrice,       wholesaleMinPacks: this.wholesaleMinPacks,       wholesaleTier2Price: this.wholesaleTier2Price,       wholesaleTier2MinPacks: this.wholesaleTier2MinPacks,       stockCount: this._stockCount,       lowStockThreshold: this.lowStockThreshold,       imageUrl: this.imageUrl,     };   } } /** Concrete product subclass for food-contact meal boxes, salad bowls, foil trays, and soup bowls.</p>
+      <div class="tags"><span class="tag">@param {ProductDTO} dto - Product data transfer object.</span><span class="tag">@returns {number} Non-negative pack count currently in warehouse.</span><span class="tag">@returns {boolean} True when stock is at or below `lowStockThreshold`.</span><span class="tag">@param {number} packs - Positive integer number of packs to deduct.</span><span class="tag">@throws {Error} When `packs` is not positive or exceeds available warehouse stock.</span></div>
+    </section>
+    <section class="card" id="sym-BeverageCupProduct">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>BeverageCupProduct</div>
+        <div class="sym-file">src/core/models/Product.ts</div>
+      </div>
+      <div class="sig">export class BeverageCupProduct extends BaseProduct</div>
+      <p class="desc">Concrete product subclass for hot/cold paper &amp; PET beverage cups, lids, and stirrers.</p>
+      <div class="tags"><span class="tag">@class BeverageCupProduct</span><span class="tag">@extends BaseProduct</span></div>
+    </section>
+    <section class="card" id="sym-MedicalHygieneProduct">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>MedicalHygieneProduct</div>
+        <div class="sym-file">src/core/models/Product.ts</div>
+      </div>
+      <div class="sig">export class MedicalHygieneProduct extends BaseProduct</div>
+      <p class="desc">Concrete product subclass for clinical PPE, medical gloves, masks, and commercial hygiene goods.</p>
+      <div class="tags"><span class="tag">@class MedicalHygieneProduct</span><span class="tag">@extends BaseProduct</span></div>
+    </section>
+    <section class="card" id="sym-PackagingSupplyProduct">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>PackagingSupplyProduct</div>
+        <div class="sym-file">src/core/models/Product.ts</div>
+      </div>
+      <div class="sig">export class PackagingSupplyProduct extends BaseProduct</div>
+      <p class="desc">Concrete product subclass for industrial packaging, bags, cutlery, films, and trash liners.</p>
+      <div class="tags"><span class="tag">@class PackagingSupplyProduct</span><span class="tag">@extends BaseProduct</span></div>
+    </section>
+    <section class="card" id="sym-ProductFactory">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>ProductFactory</div>
+        <div class="sym-file">src/core/models/Product.ts</div>
+      </div>
+      <div class="sig">export class ProductFactory</div>
+      <p class="desc">Polymorphic Factory creating the concrete `BaseProduct` subclass matching a DTO's category.</p>
+      <div class="tags"><span class="tag">@class ProductFactory</span></div>
+    </section>
+    <section class="card" id="sym-BaseUser">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>BaseUser</div>
+        <div class="sym-file">src/core/models/User.ts</div>
+      </div>
+      <div class="sig">export abstract class BaseUser</div>
+      <p class="desc">Abstract base class representing every actor in Titanz Ambalaj. Demonstrates OOP Pillar 1 (Abstraction) and Pillar 2 (Encapsulation): internal contact fields are private and updated only through validated methods.</p>
+      <div class="tags"><span class="tag">@abstract</span><span class="tag">@class BaseUser</span></div>
+    </section>
+    <section class="card" id="sym-RetailCustomer">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>RetailCustomer</div>
+        <div class="sym-file">src/core/models/User.ts</div>
+      </div>
+      <div class="sig">export class RetailCustomer extends BaseUser</div>
+      <p class="desc">Creates a base user identity. /   constructor(id: string, fullName: string, email: string, phone: string) {     this._id = id;     this._fullName = fullName;     this._email = email;     this._phone = phone;   }   /** @returns {string} Immutable user ID. */   public get id(): string {     return this._id;   }   /** @returns {string} Full name of the user. */   public get fullName(): string {     return this._fullName;   }   /** @returns {string} Primary email address. */   public get email(): string {     return this._email;   }   /** @returns {string} Primary phone number. */   public get phone(): string {     return this._phone;   }   /** Validates and updates the user's contact details. /   public updateContact(email: string, phone: string): void {     if (!email.trim() || !phone.trim()) {       throw new Error('Email and phone cannot be empty');     }     this._email = email.trim();     this._phone = phone.trim();   }   /** @abstract @returns {UserRole} Role identifier for RBAC checks. */   public abstract get role(): UserRole;   /** @abstract @returns {string[]} List of permission scopes granted to this role. */   public abstract getPermissions(): string[];   /** @abstract @returns {number} Additional contract discount rate (0 to 1). */   public abstract getAccountDiscountRate(): number;   /** @abstract @returns {boolean} Whether checkout requires a corporate tax ID. */   public abstract requiresTaxId(): boolean;   /** Checks whether this actor possesses a specific permission scope. /   public hasPermission(permission: string): boolean {     return this.getPermissions().includes(permission);   } } /** Concrete B2C retail shopper subclass extending `BaseUser`.</p>
+      <div class="tags"><span class="tag">@param {string} id - Unique actor identifier.</span><span class="tag">@param {string} fullName - Display name of the user.</span><span class="tag">@param {string} email - Contact email address.</span><span class="tag">@param {string} phone - Contact telephone number.</span><span class="tag">@param {string} email - Non-empty email address.</span></div>
+    </section>
+    <section class="card" id="sym-WholesaleCustomer">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>WholesaleCustomer</div>
+        <div class="sym-file">src/core/models/User.ts</div>
+      </div>
+      <div class="sig">export class WholesaleCustomer extends BaseUser</div>
+      <p class="desc">/   constructor(     id: string,     fullName: string,     email: string,     phone: string,     defaultAddress: string   ) {     super(id, fullName, email, phone);     this._defaultAddress = defaultAddress;   }   /** @returns {string} Default residential delivery address. */   public get defaultAddress(): string {     return this._defaultAddress;   }   public get role(): UserRole {     return UserRole.RETAIL_CUSTOMER;   }   public getPermissions(): string[] {     return ['catalog:browse', 'cart:checkout', 'orders:view_own', 'orders:reorder'];   }   public getAccountDiscountRate(): number {     return 0;   }   public requiresTaxId(): boolean {     return false;   } } /** Concrete B2B wholesale buyer subclass with corporate tax ID and 5% contract discount.</p>
+      <div class="tags"><span class="tag">@param {string} id - Unique customer ID.</span><span class="tag">@param {string} fullName - Shopper full name.</span><span class="tag">@param {string} email - Shopper email address.</span><span class="tag">@param {string} phone - Shopper phone number.</span><span class="tag">@param {string} defaultAddress - Default delivery address.</span></div>
+    </section>
+    <section class="card" id="sym-OperatorUser">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>OperatorUser</div>
+        <div class="sym-file">src/core/models/User.ts</div>
+      </div>
+      <div class="sig">export class OperatorUser extends BaseUser</div>
+      <p class="desc">/   constructor(     id: string,     fullName: string,     email: string,     phone: string,     companyName: string,     taxId: string,     defaultAddress: string   ) {     super(id, fullName, email, phone);     this._companyName = companyName;     this._taxId = taxId;     this._defaultAddress = defaultAddress;   }   /** @returns {string} Registered business name. */   public get companyName(): string {     return this._companyName;   }   /** @returns {string} Corporate tax identification number. */   public get taxId(): string {     return this._taxId;   }   /** @returns {string} Primary commercial delivery address. */   public get defaultAddress(): string {     return this._defaultAddress;   }   public get role(): UserRole {     return UserRole.WHOLESALE_CUSTOMER;   }   public getPermissions(): string[] {     return [       'catalog:browse',       'cart:checkout',       'pricing:wholesale_tier',       'orders:view_own',       'orders:invoice_b2b',       'orders:reorder',     ];   }   public getAccountDiscountRate(): number {     return 0.05;   }   public requiresTaxId(): boolean {     return true;   } } /** Internal fulfillment operator responsible for validating, confirming, and shipping orders.</p>
+      <div class="tags"><span class="tag">@param {string} id - Unique business account ID.</span><span class="tag">@param {string} fullName - Procurement contact name.</span><span class="tag">@param {string} email - Corporate email address.</span><span class="tag">@param {string} phone - Corporate phone number.</span><span class="tag">@param {string} companyName - Registered legal company name.</span></div>
+    </section>
+    <section class="card" id="sym-WarehouseManagerUser">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>WarehouseManagerUser</div>
+        <div class="sym-file">src/core/models/User.ts</div>
+      </div>
+      <div class="sig">export class WarehouseManagerUser extends BaseUser</div>
+      <p class="desc">/   constructor(     id: string,     fullName: string,     email: string,     phone: string,     shiftCode: string   ) {     super(id, fullName, email, phone);     this._shiftCode = shiftCode;   }   /** @returns {string} Operator shift identifier. */   public get shiftCode(): string {     return this._shiftCode;   }   public get role(): UserRole {     return UserRole.OPERATOR;   }   public getPermissions(): string[] {     return ['orders:view_all', 'orders:confirm', 'orders:ship', 'orders:cancel'];   }   public getAccountDiscountRate(): number {     return 0;   }   public requiresTaxId(): boolean {     return false;   } } /** Internal warehouse manager responsible for catalog SKUs, restocking, and inventory thresholds.</p>
+      <div class="tags"><span class="tag">@param {string} id - Staff identifier.</span><span class="tag">@param {string} fullName - Operator full name.</span><span class="tag">@param {string} email - Internal staff email.</span><span class="tag">@param {string} phone - Internal contact number.</span><span class="tag">@param {string} shiftCode - Assigned dispatch shift code.</span></div>
+    </section>
+    <section class="card" id="sym-AdminUser">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>AdminUser</div>
+        <div class="sym-file">src/core/models/User.ts</div>
+      </div>
+      <div class="sig">export class AdminUser extends BaseUser</div>
+      <p class="desc">/   constructor(     id: string,     fullName: string,     email: string,     phone: string,     warehouseZone: string   ) {     super(id, fullName, email, phone);     this._warehouseZone = warehouseZone;   }   /** @returns {string} Warehouse zone managed by this user. */   public get warehouseZone(): string {     return this._warehouseZone;   }   public get role(): UserRole {     return UserRole.WAREHOUSE_MANAGER;   }   public getPermissions(): string[] {     return [       'inventory:view',       'inventory:create_product',       'inventory:edit_product',       'inventory:adjust_stock',       'alerts:view_low_stock',     ];   }   public getAccountDiscountRate(): number {     return 0;   }   public requiresTaxId(): boolean {     return false;   } } /** System administrator with full analytics, audit logging, and JSON/Binary serialization access.</p>
+      <div class="tags"><span class="tag">@param {string} id - Staff identifier.</span><span class="tag">@param {string} fullName - Manager full name.</span><span class="tag">@param {string} email - Internal staff email.</span><span class="tag">@param {string} phone - Internal contact number.</span><span class="tag">@param {string} warehouseZone - Assigned warehouse zone identifier.</span></div>
+    </section>
+    <section class="card" id="sym-InventoryEvent">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>InventoryEvent</div>
+        <div class="sym-file">src/core/patterns/InventoryRepository.ts</div>
+      </div>
+      <div class="sig">export interface InventoryEvent</div>
+      <p class="desc">Payload emitted to subscribed `InventoryObserver` instances whenever warehouse state changes.</p>
+      <div class="tags"><span class="tag">@interface InventoryEvent</span></div>
+    </section>
+    <section class="card" id="sym-InventoryObserver">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>InventoryObserver</div>
+        <div class="sym-file">src/core/patterns/InventoryRepository.ts</div>
+      </div>
+      <div class="sig">export interface InventoryObserver</div>
+      <p class="desc">Design Pattern #2 — Observer Pattern: Subscriber contract notified synchronously whenever inventory changes.</p>
+      <div class="tags"><span class="tag">@interface InventoryObserver</span></div>
+    </section>
+    <section class="card" id="sym-LowStockAlertObserver">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>LowStockAlertObserver</div>
+        <div class="sym-file">src/core/patterns/InventoryRepository.ts</div>
+      </div>
+      <div class="sig">export class LowStockAlertObserver implements InventoryObserver</div>
+      <p class="desc">Reacts to an inventory state transition event. /   onInventoryChanged(event: InventoryEvent): void; } /** Concrete observer maintaining real-time low-stock warning alerts when SKUs cross thresholds.</p>
+      <div class="tags"><span class="tag">@param {InventoryEvent} event - Event details including before/after stock levels.</span><span class="tag">@class LowStockAlertObserver</span><span class="tag">@implements {InventoryObserver}</span></div>
+    </section>
+    <section class="card" id="sym-AuditLogObserver">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>AuditLogObserver</div>
+        <div class="sym-file">src/core/patterns/InventoryRepository.ts</div>
+      </div>
+      <div class="sig">export class AuditLogObserver implements InventoryObserver</div>
+      <p class="desc">Updates or clears the alert entry for the affected product. /   public onInventoryChanged(event: InventoryEvent): void {     const { product } = event;     if (event.type === 'PRODUCT_DELETED') {       this.alerts = this.alerts.filter((a) =&gt; a.productId !== product.id);       return;     }     if (product.isLowStock()) {       const existingIndex = this.alerts.findIndex((a) =&gt; a.productId === product.id);       const alert: LowStockAlert = {         id: `ALERT-${product.sku}`,         productId: product.id,         sku: product.sku,         productName: product.name,         remainingStock: product.stockCount,         threshold: product.lowStockThreshold,         triggeredAt: new Date().toISOString(),       };       if (existingIndex &gt;= 0) {         this.alerts[existingIndex] = alert;       } else {         this.alerts.unshift(alert);       }     } else {       this.alerts = this.alerts.filter((a) =&gt; a.productId !== product.id);     }   }   /** Rebuilds the active alert collection from a full product snapshot. /   public syncFromProducts(products: BaseProduct[]): void {     this.alerts = products       .filter((product) =&gt; product.isLowStock())       .map((product) =&gt; ({         id: `ALERT-${product.sku}`,         productId: product.id,         sku: product.sku,         productName: product.name,         remainingStock: product.stockCount,         threshold: product.lowStockThreshold,         triggeredAt: new Date().toISOString(),       }));   }   /** Returns a defensive copy of all active low-stock alerts. /   public getAlerts(): LowStockAlert[] {     return [...this.alerts];   } } /** Concrete observer writing every stock mutation and low-stock warning to `SystemLogger`.</p>
+      <div class="tags"><span class="tag">@param {InventoryEvent} event - Inventory mutation event.</span><span class="tag">@param {BaseProduct[]} products - Current warehouse product entities.</span><span class="tag">@returns {LowStockAlert[]} Active low-stock alerts.</span><span class="tag">@class AuditLogObserver</span><span class="tag">@implements {InventoryObserver}</span></div>
+    </section>
+    <section class="card" id="sym-InventoryRepository">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>InventoryRepository</div>
+        <div class="sym-file">src/core/patterns/InventoryRepository.ts</div>
+      </div>
+      <div class="sig">export class InventoryRepository</div>
+      <p class="desc">/   constructor(logger: SystemLogger) {     this.logger = logger;   }   /** Logs an `AUDIT` record for the stock change and a `WARN` entry if stock is low. /   public onInventoryChanged(event: InventoryEvent): void {     this.logger.audit(       'INVENTORY',       event.type,       `${event.product.sku} stock changed from ${event.previousStock} to ${event.newStock} · ${event.reason}`,       {         sku: event.product.sku,         previousStock: event.previousStock,         newStock: event.newStock,       }     );     if (event.type !== 'PRODUCT_DELETED' &amp;&amp; event.product.isLowStock()) {       this.logger.warn(         'INVENTORY',         'LOW_STOCK_ALERT',         `Low stock threshold reached for ${event.product.sku}: ${event.newStock} packs remaining`,         {           sku: event.product.sku,           remainingStock: event.newStock,           threshold: event.product.lowStockThreshold,         }       );     }   } } /** Design Pattern #3 — Repository Pattern: Encapsulates catalog storage, lookup, CRUD mutations, and atomic order stock deductions while broadcasting events to registered `InventoryObserver` subscribers.</p>
+      <div class="tags"><span class="tag">@param {SystemLogger} logger - Structured logger receiving audit trails.</span><span class="tag">@param {InventoryEvent} event - Inventory mutation event.</span><span class="tag">@class InventoryRepository</span></div>
+    </section>
+    <section class="card" id="sym-PricingStrategy">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>PricingStrategy</div>
+        <div class="sym-file">src/core/patterns/PricingStrategy.ts</div>
+      </div>
+      <div class="sig">export interface PricingStrategy</div>
+      <p class="desc">Design Pattern #1 — Strategy Pattern: Decouples retail and tiered wholesale pricing algorithms from the storefront cart, Product Detail Modal previews, and server-side checkout calculation.</p>
+      <div class="tags"><span class="tag">@interface PricingStrategy</span></div>
+    </section>
+    <section class="card" id="sym-RetailPricingStrategy">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>RetailPricingStrategy</div>
+        <div class="sym-file">src/core/patterns/PricingStrategy.ts</div>
+      </div>
+      <div class="sig">export class RetailPricingStrategy implements PricingStrategy</div>
+      <p class="desc">Human-readable strategy identifier surfaced in diagnostics and receipts. */   readonly name: string;   /** Calculates the effective unit price per pack and active tier for a single product line. /   calculateUnitPrice(     product: BaseProduct,     packs: number,     user: BaseUser   ): {     unitPrice: number;     appliedTier: PricingTier;   }; } /** Standard retail pricing strategy that automatically upgrades high-quantity lines into Wholesale Tier 1 (10-49 packs) or Wholesale Tier 2 (50+ packs).</p>
+      <div class="tags"><span class="tag">@param {BaseProduct} product - Product being priced.</span><span class="tag">@param {number} packs - Requested quantity in packs.</span><span class="tag">@param {BaseUser} user - Active customer or operator entity.</span><span class="tag">@returns {{ unitPrice: number; appliedTier: PricingTier }} Evaluated unit price and tier.</span><span class="tag">@class RetailPricingStrategy</span></div>
+    </section>
+    <section class="card" id="sym-WholesalePricingStrategy">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>WholesalePricingStrategy</div>
+        <div class="sym-file">src/core/patterns/PricingStrategy.ts</div>
+      </div>
+      <div class="sig">export class WholesalePricingStrategy implements PricingStrategy</div>
+      <p class="desc">Computes unit price for retail orders with automatic volume tier upgrades. /   public calculateUnitPrice(     product: BaseProduct,     packs: number,     _user: BaseUser   ): { unitPrice: number; appliedTier: PricingTier } {     if (packs &gt;= product.wholesaleTier2MinPacks) {       return {         unitPrice: product.wholesaleTier2Price,         appliedTier: 'wholesale_tier2',       };     }     if (packs &gt;= product.wholesaleMinPacks) {       return {         unitPrice: product.wholesalePrice,         appliedTier: 'wholesale',       };     }     return {       unitPrice: product.retailPrice,       appliedTier: 'retail',     };   } } /** Wholesale pricing strategy for B2B accounts and bulk orders (10+ / 50+ packs). Applies Tier 1 and Tier 2 wholesale brackets plus any verified B2B contract discount.</p>
+      <div class="tags"><span class="tag">@param {BaseProduct} product - Product entity.</span><span class="tag">@param {number} packs - Quantity in packs.</span><span class="tag">@param {BaseUser} _user - Active user (unused for standard retail baseline).</span><span class="tag">@returns {{ unitPrice: number; appliedTier: PricingTier }} Unit price and tier.</span><span class="tag">@class WholesalePricingStrategy</span></div>
+    </section>
+    <section class="card" id="sym-PricingContext">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-class">C</span>PricingContext</div>
+        <div class="sym-file">src/core/patterns/PricingStrategy.ts</div>
+      </div>
+      <div class="sig">export class PricingContext</div>
+      <p class="desc">Computes unit price for wholesale customers or bulk lines across all 3 tiers. /   public calculateUnitPrice(     product: BaseProduct,     packs: number,     user: BaseUser   ): { unitPrice: number; appliedTier: PricingTier } {     const isWholesaleAccount = user.role === UserRole.WHOLESALE_CUSTOMER;     const extraDiscount = packs &gt;= product.wholesaleMinPacks ? user.getAccountDiscountRate() : 0;     if (packs &gt;= product.wholesaleTier2MinPacks) {       const discounted = Number((product.wholesaleTier2Price * (1 - extraDiscount)).toFixed(2));       return {         unitPrice: discounted,         appliedTier: 'wholesale_tier2',       };     }     if (packs &gt;= product.wholesaleMinPacks || isWholesaleAccount) {       const discounted = Number((product.wholesalePrice * (1 - extraDiscount)).toFixed(2));       return {         unitPrice: discounted,         appliedTier: 'wholesale',       };     }     return {       unitPrice: product.retailPrice,       appliedTier: 'retail',     };   } } /** Context class coordinating automatic Strategy selection, cart totals, VAT calculation, and live single-product modal price previews.</p>
+      <div class="tags"><span class="tag">@param {BaseProduct} product - Product entity.</span><span class="tag">@param {number} packs - Quantity in packs.</span><span class="tag">@param {BaseUser} user - Customer entity providing contract discount rates.</span><span class="tag">@returns {{ unitPrice: number; appliedTier: PricingTier }} Discounted unit price and tier.</span><span class="tag">@class PricingContext</span></div>
+    </section>
+    <section class="card" id="sym-Language">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-enum">E</span>Language</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export enum Language</div>
+      <p class="desc">Core domain enums and shared data transfer interfaces for Titanz Ambalaj. Part of the reusable `@titanz/core` business logic library. / /** Supported UI and catalog languages.</p>
+      <div class="tags"><span class="tag">@module @titanz/core/types</span></div>
+    </section>
+    <section class="card" id="sym-UserRole">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-enum">E</span>UserRole</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export enum UserRole</div>
+      <p class="desc">Role identifiers used by the OOP `BaseUser` hierarchy and RBAC checks.</p>
+      
+    </section>
+    <section class="card" id="sym-ProductCategory">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-enum">E</span>ProductCategory</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export enum ProductCategory</div>
+      <p class="desc">Disposable product categories carried by Titanz Ambalaj.</p>
+      
+    </section>
+    <section class="card" id="sym-OrderStatus">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-enum">E</span>OrderStatus</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export enum OrderStatus</div>
+      <p class="desc">Lifecycle states for an order entity.</p>
+      
+    </section>
+    <section class="card" id="sym-PaymentMethod">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-enum">E</span>PaymentMethod</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export enum PaymentMethod</div>
+      <p class="desc">Supported checkout payment methods.</p>
+      
+    </section>
+    <section class="card" id="sym-LogLevel">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-enum">E</span>LogLevel</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export enum LogLevel</div>
+      <p class="desc">Severity levels for structured application logs.</p>
+      
+    </section>
+    <section class="card" id="sym-LocalizedText">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>LocalizedText</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export interface LocalizedText</div>
+      <p class="desc">Pricing tier applied to an individual order or cart line item. */ export type PricingTier = 'retail' | 'wholesale' | 'wholesale_tier2'; /** Localized string bundle for Turkish, English, and Russian.</p>
+      
+    </section>
+    <section class="card" id="sym-PricingTierInfo">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>PricingTierInfo</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export interface PricingTierInfo</div>
+      <p class="desc">Breakdown descriptor for one volume pricing bracket displayed in the catalog UI.</p>
+      
+    </section>
+    <section class="card" id="sym-ProductDTO">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>ProductDTO</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export interface ProductDTO</div>
+      <p class="desc">Serializable Data Transfer Object representing a disposable product SKU.</p>
+      
+    </section>
+    <section class="card" id="sym-CartItem">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>CartItem</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export interface CartItem</div>
+      <p class="desc">Number of retail packs shipped per master wholesale carton/box. */   cartonQuantity?: number;   /** Temperature tolerance or food-safety / medical rating specification. */   safetyRating?: string;   retailPrice: number;   wholesalePrice: number;   wholesaleMinPacks: number;   /** Unit pack price unlocked at wholesale Tier 2 volume (typically 50+ packs). */   wholesaleTier2Price?: number;   /** Minimum packs required to unlock Tier 2 wholesale pricing. */   wholesaleTier2MinPacks?: number;   stockCount: number;   lowStockThreshold: number;   imageUrl: string; } /** Shopping cart line item pairing a product ID with a requested pack count.</p>
+      
+    </section>
+    <section class="card" id="sym-PricedLineItem">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>PricedLineItem</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export interface PricedLineItem</div>
+      <p class="desc">Evaluated line item produced by `PricingContext` using the active `PricingStrategy`.</p>
+      
+    </section>
+    <section class="card" id="sym-PricingSummary">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>PricingSummary</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export interface PricingSummary</div>
+      <p class="desc">Aggregated pricing totals including VAT and bulk discount savings.</p>
+      
+    </section>
+    <section class="card" id="sym-OrderCustomerDetails">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>OrderCustomerDetails</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export interface OrderCustomerDetails</div>
+      <p class="desc">Customer contact, tax, and delivery details attached to an order.</p>
+      
+    </section>
+    <section class="card" id="sym-OrderRecord">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>OrderRecord</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export interface OrderRecord</div>
+      <p class="desc">Serializable record representing a placed customer order.</p>
+      
+    </section>
+    <section class="card" id="sym-LowStockAlert">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>LowStockAlert</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export interface LowStockAlert</div>
+      <p class="desc">Real-time alert emitted by `LowStockAlertObserver` when stock falls below threshold.</p>
+      
+    </section>
+    <section class="card" id="sym-LogEntry">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>LogEntry</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export interface LogEntry</div>
+      <p class="desc">Structured audit/system log entry captured by `SystemLogger`.</p>
+      
+    </section>
+    <section class="card" id="sym-StoreSnapshot">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>StoreSnapshot</div>
+        <div class="sym-file">src/core/types.ts</div>
+      </div>
+      <div class="sig">export interface StoreSnapshot</div>
+      <p class="desc">Full serializable snapshot exported/imported in JSON or TTNZ binary format.</p>
+      
+    </section>
+    <section class="card" id="sym-VALIDATION_PATTERNS">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-var">V</span>VALIDATION_PATTERNS</div>
+        <div class="sym-file">src/core/validation/validators.ts</div>
+      </div>
+      <div class="sig">export const VALIDATION_PATTERNS =</div>
+      <p class="desc">Regular Expression Validation Library for Titanz Ambalaj. Validates customer email addresses, phone numbers, corporate/individual tax IDs, and warehouse SKU codes across Turkish, English, and Russian locales.</p>
+      <div class="tags"><span class="tag">@module @titanz/core/validation</span></div>
+    </section>
+    <section class="card" id="sym-ValidationResult">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-iface">I</span>ValidationResult</div>
+        <div class="sym-file">src/core/validation/validators.ts</div>
+      </div>
+      <div class="sig">export interface ValidationResult</div>
+      <p class="desc">Result object returned by all regex validator helpers.</p>
+      
+    </section>
+    <section class="card" id="sym-normalizePhoneInput">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-fn">F</span>normalizePhoneInput</div>
+        <div class="sym-file">src/core/validation/validators.ts</div>
+      </div>
+      <div class="sig">export function normalizePhoneInput(raw: string): string</div>
+      <p class="desc">Strips spaces, hyphens, parentheses, and dots from a raw phone string before regex testing.</p>
+      <div class="tags"><span class="tag">@param {string} raw - Raw user phone input.</span><span class="tag">@returns {string} Compact normalized phone string.</span></div>
+    </section>
+    <section class="card" id="sym-validateEmail">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-fn">F</span>validateEmail</div>
+        <div class="sym-file">src/core/validation/validators.ts</div>
+      </div>
+      <div class="sig">export function validateEmail(value: string, lang: Language = Language.EN): ValidationResult</div>
+      <p class="desc">Validates an email address against `VALIDATION_PATTERNS.email`.</p>
+      <div class="tags"><span class="tag">@param {string} value - Candidate email address.</span><span class="tag">@param {Language} [lang=Language.EN] - Active UI language for error localization.</span><span class="tag">@returns {ValidationResult} Validation status and localized error message if invalid.</span></div>
+    </section>
+    <section class="card" id="sym-validatePhone">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-fn">F</span>validatePhone</div>
+        <div class="sym-file">src/core/validation/validators.ts</div>
+      </div>
+      <div class="sig">export function validatePhone(value: string, lang: Language = Language.EN): ValidationResult</div>
+      <p class="desc">Validates a phone number (10-15 digits with optional leading `+`).</p>
+      <div class="tags"><span class="tag">@param {string} value - Candidate phone number.</span><span class="tag">@param {Language} [lang=Language.EN] - Active UI language for error localization.</span><span class="tag">@returns {ValidationResult} Validation status and localized error message if invalid.</span></div>
+    </section>
+    <section class="card" id="sym-validateTaxId">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-fn">F</span>validateTaxId</div>
+        <div class="sym-file">src/core/validation/validators.ts</div>
+      </div>
+      <div class="sig">export function validateTaxId(</div>
+      <p class="desc">Validates a lightweight Company or Tax Code (6 to 20 alphanumeric characters or hyphens).</p>
+      <div class="tags"><span class="tag">@param {string} value - Candidate company or tax code.</span><span class="tag">@param {boolean} required - Whether an empty value should be rejected.</span><span class="tag">@param {Language} [lang=Language.EN] - Active UI language for error localization.</span><span class="tag">@returns {ValidationResult} Validation status and localized error message if invalid.</span></div>
+    </section>
+    <section class="card" id="sym-validateSku">
+      <div class="card-top">
+        <div class="sym-name"><span class="badge b-fn">F</span>validateSku</div>
+        <div class="sym-file">src/core/validation/validators.ts</div>
+      </div>
+      <div class="sig">export function validateSku(value: string, lang: Language = Language.EN): ValidationResult</div>
+      <p class="desc">Validates a Titanz warehouse SKU code matching `TIT-XX-000` (e.g. `TIT-FC-101`).</p>
+      <div class="tags"><span class="tag">@param {string} value - Candidate SKU code.</span><span class="tag">@param {Language} [lang=Language.EN] - Active UI language for error localization.</span><span class="tag">@returns {ValidationResult} Validation status and localized error message if invalid.</span></div>
+    </section>
+  </main>
+</body>
+</html>
